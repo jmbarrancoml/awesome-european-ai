@@ -923,6 +923,14 @@
       "country_code": "FI",
       "focus": "Cloud",
       "notes": "GPU cloud with own datacentres, formerly DataCrunch"
+    },
+    {
+      "name": "Vora Compute",
+      "url": "https://voracompute.com/inference",
+      "country": "Denmark",
+      "country_code": "DK",
+      "focus": "Inference",
+      "notes": "Flat-rate OpenAI-compatible API, EU GPUs, prompts not stored"
     }
   ],
   "tools": [
