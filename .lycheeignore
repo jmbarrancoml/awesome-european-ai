@@ -38,6 +38,12 @@ https://www.appliedai.de
 # CHE-275.566.226, active
 https://www.vshn.ch
 
+# Answers 520 to the runner, which is a Cloudflare origin error rather than a
+# status code --accept can cover. Wayve is trading: Wayve Technologies Ltd,
+# Companies House 10924127, active, and a $1.2B Series D at an $8.6B valuation in
+# February 2026 with Nissan, Mercedes-Benz and Stellantis investing
+https://wayve.ai
+
 # Sites with temporary network issues (verified manually)
 https://builder.ai
 https://ellis.eu
