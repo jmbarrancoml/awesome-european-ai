@@ -940,7 +940,7 @@
       "country": "Germany",
       "country_code": "DE",
       "focus": "Embeddings",
-      "notes": "Multimodal AI, neural search"
+      "notes": "Multimodal AI and neural search, owned by Elastic"
     },
     {
       "name": "Lovable",
@@ -1101,6 +1101,38 @@
       "country_code": "CH",
       "focus": "AI governance",
       "notes": "EU AI Act evaluation, creators of COMPL-AI"
+    },
+    {
+      "name": "Syntho",
+      "url": "https://syntho.ai",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Synthetic data",
+      "notes": "Privacy-safe test data, bought MOSTLY AI assets"
+    },
+    {
+      "name": "Aindo",
+      "url": "https://aindo.com",
+      "country": "Italy",
+      "country_code": "IT",
+      "focus": "Synthetic data",
+      "notes": "SyDAi platform for clinical evidence, SISSA spin-out"
+    },
+    {
+      "name": "Octopize",
+      "url": "https://www.octopize.io",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Anonymisation",
+      "notes": "Avatar method for anonymised health data"
+    },
+    {
+      "name": "Synthesized",
+      "url": "https://synthesized.io",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Test data",
+      "notes": "Test data automation for banks and insurers"
     }
   ]
 }
