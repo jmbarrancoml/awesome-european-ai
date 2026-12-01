@@ -1,8 +1,7 @@
 {
-  "comment": "Written by the daily sweep routine. It fires hourly from 08:00 Europe/Madrid and stops as soon as last_success matches today, so a failed run gets retried and a finished one does not repeat. Every create path (gh CLI, curl, GitHub MCP) appends a Claude Code footer to pull request bodies and comments, which this repo does not carry. Strip a pull request body afterwards with the MCP update_pull_request call, which does not re-append; verified on PR 96 on 5 November 2026. A COMMENT cannot be cleaned this way: both the REST PATCH and MCP update_issue_comment re-append the footer to a comment, also verified on PR 96, so a comment that must carry no signature cannot be posted at all. Put what it would have said in the pull request body instead, and delete the comment with DELETE /repos/{owner}/{repo}/issues/comments/{id} if one is already up. Note that a REST PATCH of a pull request body re-appends the footer too, so use the MCP call for that, not gh api. Verify the tail by reading the body back.",
-  "last_success": "2026-11-30",
+  "comment": "Written by the daily sweep routine. It fires hourly from 08:00 Europe/Madrid and stops as soon as last_success matches today, so a failed run gets retried and a finished one does not repeat. PULL REQUEST FOOTERS: every create and update path available to the routine appends a Claude Code footer to pull request bodies and comments, which this repo does not carry. The MCP update_pull_request call that used to strip it has been retired for this organization, so as of 1 December 2026 there is NO route left that removes it; verified on PR 134, where gh api POST appended the footer and a gh api PATCH with a clean body re-appended it. Until another route exists, the routine should open the pull request with a clean body and tell the owner to delete the last two lines by hand. A COMMENT carries the same footer and cannot be cleaned at all, so put what it would have said in the pull request body instead, and delete any comment already up with DELETE /repos/{owner}/{repo}/issues/comments/{id}.",
+  "last_success": "2026-12-01",
   "history": [
-    { "date": "2026-11-01", "checked": 25, "proposed": 4, "angle": "European AI events, communities and learning resources", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/92" },
     { "date": "2026-11-02", "checked": 25, "proposed": 4, "angle": "Malta, Cyprus, Slovakia and Serbia, the countries with no entry", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/93" },
     { "date": "2026-11-03", "checked": 25, "proposed": 4, "angle": "geospatial and Earth observation AI", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/94" },
     { "date": "2026-11-04", "checked": 25, "proposed": 5, "angle": "cybersecurity and financial crime AI outside France", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/95" },
@@ -31,6 +30,7 @@
     { "date": "2026-11-27", "checked": 25, "proposed": 8, "angle": "agriculture and food-systems AI", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/126" },
     { "date": "2026-11-28", "checked": 25, "proposed": 4, "angle": "Ireland, Greece and Bulgaria", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/128" },
     { "date": "2026-11-29", "checked": 25, "proposed": 8, "angle": "energy, grid and utilities AI", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/131" },
-    { "date": "2026-11-30", "checked": 25, "proposed": 5, "angle": "synthetic data and anonymisation", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/133" }
+    { "date": "2026-11-30", "checked": 25, "proposed": 5, "angle": "synthetic data and anonymisation", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/133" },
+    { "date": "2026-12-01", "checked": 25, "proposed": 5, "angle": "accessibility and assistive AI", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/134" }
   ]
 }
