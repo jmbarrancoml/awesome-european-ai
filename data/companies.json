@@ -259,14 +259,6 @@
       "notes": "AI legal assistant, formerly Leya"
     },
     {
-      "name": "Robin AI",
-      "url": "https://robinai.com",
-      "country": "UK",
-      "country_code": "GB",
-      "focus": "Legal",
-      "notes": "AI contract review"
-    },
-    {
       "name": "Noxtua",
       "url": "https://noxtua.com",
       "country": "Germany",
@@ -761,6 +753,38 @@
       "country_code": "DE",
       "focus": "Audio",
       "notes": "Real-time speech enhancement for voice AI"
+    },
+    {
+      "name": "Be My Eyes",
+      "url": "https://www.bemyeyes.com",
+      "country": "Denmark",
+      "country_code": "DK",
+      "focus": "Accessibility",
+      "notes": "AI scene description for blind users"
+    },
+    {
+      "name": "RogerVoice",
+      "url": "https://rogervoice.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Accessibility",
+      "notes": "Real-time call captioning for deaf users"
+    },
+    {
+      "name": ".lumen",
+      "url": "https://www.dotlumen.com",
+      "country": "Romania",
+      "country_code": "RO",
+      "focus": "Accessibility",
+      "notes": "CE-certified guidance glasses for blind users"
+    },
+    {
+      "name": "Tobii",
+      "url": "https://www.tobii.com",
+      "country": "Sweden",
+      "country_code": "SE",
+      "focus": "Eye tracking",
+      "notes": "Gaze interaction and attention computing, Nasdaq listed"
     }
   ],
   "infrastructure": [
