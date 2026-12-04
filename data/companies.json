@@ -853,6 +853,14 @@
       "notes": "European AI gateway, LLM routing"
     },
     {
+      "name": "Decision Models",
+      "url": "https://decisionmodels.io/?utm_source=github&utm_medium=listing&utm_campaign=listing-awesome-european-ai",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Inference",
+      "notes": "Jev-compatible decision API with an EU-hosted tier"
+    },
+    {
       "name": "Axelera AI",
       "url": "https://axelera.ai",
       "country": "Netherlands",
