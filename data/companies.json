@@ -571,6 +571,46 @@
       "notes": "Predictive analytics for grid storage and EVs"
     },
     {
+      "name": "enspired",
+      "url": "https://www.enspired-trading.com",
+      "country": "Austria",
+      "country_code": "AT",
+      "focus": "Energy trading",
+      "notes": "AI trading for grid batteries and flexible power assets"
+    },
+    {
+      "name": "Entrix",
+      "url": "https://www.entrixenergy.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Energy storage",
+      "notes": "Trades grid batteries on balancing and intraday markets"
+    },
+    {
+      "name": "Dexter Energy",
+      "url": "https://dexterenergy.ai",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Energy trading",
+      "notes": "Short-term power trading for wind, solar and batteries"
+    },
+    {
+      "name": "GridBeyond",
+      "url": "https://gridbeyond.com",
+      "country": "Ireland",
+      "country_code": "IE",
+      "focus": "Demand response",
+      "notes": "Flexibility and demand-side management for industrial energy users"
+    },
+    {
+      "name": "Enode",
+      "url": "https://enode.com",
+      "country": "Norway",
+      "country_code": "NO",
+      "focus": "Energy APIs",
+      "notes": "One API for EVs, chargers, inverters and batteries"
+    },
+    {
       "name": "Ecorobotix",
       "url": "https://ecorobotix.com",
       "country": "Switzerland",
@@ -712,7 +752,7 @@
       "country": "Germany",
       "country_code": "DE",
       "focus": "Autonomous driving",
-      "notes": "Certifiable Level 4 software, approved for German roads"
+      "notes": "Certifiable Level 4 software, KBA test permit to 2028"
     },
     {
       "name": "Oxa",
@@ -729,14 +769,6 @@
       "country_code": "ES",
       "focus": "Creative suite",
       "notes": "AI image, video and audio generation, formerly Freepik"
-    },
-    {
-      "name": "Move AI",
-      "url": "https://move.ai",
-      "country": "UK",
-      "country_code": "GB",
-      "focus": "Motion capture",
-      "notes": "Markerless motion capture from ordinary video"
     },
     {
       "name": "Didimo",
