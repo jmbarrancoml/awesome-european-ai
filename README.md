@@ -143,6 +143,11 @@ Companies applying AI to specific domains.
 | [Didimo](https://www.didimo.co) | 🇵🇹 Portugal | Digital humans | Automated 3D avatars and game characters |
 | [modl.ai](https://modl.ai) | 🇩🇰 Denmark | Gaming | AI bots for automated game testing |
 | [ai-coustics](https://ai-coustics.com) | 🇩🇪 Germany | Audio | Real-time speech enhancement for voice AI |
+| [ICEYE](https://www.iceye.com) | 🇫🇮 Finland | Earth observation | SAR satellite constellation with onboard AI processing |
+| [SATIM](https://satim.co) | 🇵🇱 Poland | Defence | OREC engine classifies objects in SAR imagery |
+| [Intelic](https://intelic.ai) | 🇳🇱 Netherlands | Defence | Nexus autonomy layer for unmanned systems, formerly Avalor AI |
+| [Spaceflux](https://spaceflux.io) | 🇬🇧 UK | Space awareness | Cortex platform tracks satellites and debris optically |
+| [Picterra](https://picterra.ai) | 🇨🇭 Switzerland | Earth observation | No-code platform for geospatial machine learning models |
 
 ### AI infrastructure
 
@@ -321,7 +326,7 @@ Alternatives to AWS, Google Cloud, Azure.
 | [Scaleway](https://scaleway.com) | 🇫🇷 France | IaaS | Developer-friendly, open source tools |
 | [Infomaniak](https://infomaniak.com) | 🇨🇭 Switzerland | IaaS | Swiss privacy, eco-friendly |
 | [Exoscale](https://exoscale.com) | 🇨🇭 Switzerland | IaaS | Swiss cloud, simple pricing |
-| [Cyso Cloud](https://cyso.cloud) | 🇳🇱 Netherlands | IaaS | OpenStack-based, formerly Fuga Cloud |
+| [Cyso Cloud](https://cyso.com) | 🇳🇱 Netherlands | IaaS | OpenStack-based, formerly Fuga Cloud |
 | [UpCloud](https://upcloud.com) | 🇫🇮 Finland | IaaS | High-performance cloud |
 | [Ionos](https://ionos.com) | 🇩🇪 Germany | IaaS | Part of United Internet |
 
