@@ -923,6 +923,14 @@
       "country_code": "FI",
       "focus": "Cloud",
       "notes": "GPU cloud with own datacentres, formerly DataCrunch"
+    },
+    {
+      "name": "NEOXIS",
+      "url": "https://neoxis.ai",
+      "country": "Bulgaria",
+      "country_code": "BG",
+      "focus": "Cloud",
+      "notes": "Dedicated 8x RTX PRO 6000 GPU servers near Sofia, rented monthly"
     }
   ],
   "tools": [
