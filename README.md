@@ -262,7 +262,7 @@ Notable open source AI projects from European developers or companies.
 | [Apertus](https://www.apertus-ai.org) | 🇨🇭 Switzerland | Fully open 8B and 70B models from EPFL, ETH and CSCS |
 | [Bielik](https://bielik.ai) | 🇵🇱 Poland | Polish open models by SpeakLeash and Cyfronet AGH |
 | [TildeOpen](https://tilde.ai/tildeopen-llm/) | 🇱🇻 Latvia | Open LLM for 34 European languages |
-| [Teuken-7B](https://opengpt-x.de) | 🇩🇪 Germany | OpenGPT-X model for the 24 EU languages |
+| [Teuken-7B](https://opengpt-x.de) | 🇩🇪 Germany | OpenGPT-X model for 24 EU languages, project ended 2025 |
 | [Salamandra](https://huggingface.co/BSC-LT) | 🇪🇸 Spain | Multilingual open models from Barcelona |
 | [Velvet](https://huggingface.co/Almawave) | 🇮🇹 Italy | Italian open-weight models by Almawave |
 | [Meilisearch](https://github.com/meilisearch/meilisearch) | 🇫🇷 France | Search engine in Rust with hybrid vector search |
@@ -427,6 +427,8 @@ Programmes supporting AI research and startups in Europe.
 | [European Research Council](https://erc.europa.eu) | 🇪🇺 EU | Frontier research grants |
 | [CDTI](https://www.cdti.es) | 🇪🇸 Spain | Spanish R&D grants and soft loans |
 | [Vinnova](https://www.vinnova.se/en/) | 🇸🇪 Sweden | Swedish innovation agency |
+| [Sovereign Tech Agency](https://sovereign.tech) | 🇩🇪 Germany | Public funding for open source infrastructure |
+| [Research Ireland](https://www.researchireland.ie) | 🇮🇪 Ireland | Irish research and innovation grants |
 
 ---
 
@@ -446,6 +448,9 @@ Major AI events in Europe.
 | [World Summit AI](https://worldsummit.ai) | 🇳🇱 Amsterdam | October | Enterprise AI, ethics and policy |
 | [ai-PULSE](https://www.ai-pulse.eu) | 🇫🇷 Paris | October | AI infrastructure, hosted at Station F |
 | [ECML PKDD](https://ecmlpkdd.org) | 🇪🇺 Rotating | September | European machine learning research conference |
+| [EurIPS](https://eurips.cc) | 🇪🇺 Rotating | December | NeurIPS satellite co-developed with ELLIS |
+| [ECAI](https://eurai.org/ecai) | 🇪🇺 Rotating | Varies | EurAI's European AI conference |
+| [ECCV](https://eccv.ecva.net) | 🇪🇺 Rotating | September | European computer vision conference, held biennially |
 
 ---
 
