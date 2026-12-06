@@ -923,6 +923,14 @@
       "country_code": "FI",
       "focus": "Cloud",
       "notes": "GPU cloud with own datacentres, formerly DataCrunch"
+    },
+    {
+      "name": "Gcore",
+      "url": "https://gcore.com",
+      "country": "Luxembourg",
+      "country_code": "LU",
+      "focus": "Inference",
+      "notes": "GPU cloud and serverless inference across 210+ edge locations"
     }
   ],
   "tools": [
