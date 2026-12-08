@@ -157,6 +157,13 @@
       "location": "Rotating, Europe",
       "when": "September",
       "focus": "European machine learning research conference"
+    },
+    {
+      "name": "EEML",
+      "url": "https://www.eeml.eu",
+      "location": "Rotating, Europe",
+      "when": "July",
+      "focus": "Eastern European machine learning summer school"
     }
   ],
   "job_boards": [
@@ -189,6 +196,11 @@
       "name": "EURAXESS",
       "url": "https://euraxess.ec.europa.eu",
       "focus": "Research positions across Europe, run by the Commission"
+    },
+    {
+      "name": "No Fluff Jobs",
+      "url": "https://nofluffjobs.com",
+      "focus": "Polish IT jobs, salary ranges on every listing"
     }
   ],
   "communities": [
@@ -275,6 +287,20 @@
       "country": "Belgium",
       "country_code": "BE",
       "type": "Free course from eleven European universities"
+    },
+    {
+      "name": "KI-Campus",
+      "url": "https://ki-campus.org",
+      "country": "Germany",
+      "country_code": "DE",
+      "type": "Free AI courses from the Stifterverband"
+    },
+    {
+      "name": "Ethics of AI",
+      "url": "https://ethics-of-ai.mooc.fi",
+      "country": "Finland",
+      "country_code": "FI",
+      "type": "Free AI ethics course from Helsinki"
     }
   ]
 }
