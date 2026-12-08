@@ -126,7 +126,7 @@ Companies applying AI to specific domains.
 | [Flexion Robotics](https://flexion.ai) | 🇨🇭 Switzerland | Robotics | Autonomy stack for humanoid robots, $50M Series A |
 | [THEKER](https://theker.ai) | 🇪🇸 Spain | Robotics | AI-native factory robots, $85M Series A |
 | [Mimic Robotics](https://www.mimicrobotics.com) | 🇨🇭 Switzerland | Robotics | Dexterous robot hands for industrial automation |
-| [RobCo](https://www.robco.de) | 🇩🇪 Germany | Robotics | Modular industrial robots for mid-sized manufacturers |
+| [RobCo](https://www.rob.co) | 🇩🇪 Germany | Robotics | Modular industrial robots for mid-sized manufacturers |
 | [Exotec](https://www.exotec.com) | 🇫🇷 France | Warehouse robotics | Skypod picking robots and Deepsky software |
 | [Dexory](https://www.dexory.com) | 🇬🇧 UK | Warehouse robotics | Inventory-scanning robots and digital twin |
 | [Hawk](https://hawk.ai) | 🇩🇪 Germany | Financial crime | AI anti-money laundering and fraud monitoring |
