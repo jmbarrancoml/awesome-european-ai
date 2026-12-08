@@ -88,7 +88,7 @@ Companies applying AI to specific domains.
 | [Wayve](https://wayve.ai) | 🇬🇧 UK | Autonomous driving | End-to-end driving models, $8.6B Series D valuation |
 | [Quantexa](https://www.quantexa.com) | 🇬🇧 UK | Decision intelligence | Entity resolution for banks and government |
 | [PolyAI](https://poly.ai) | 🇬🇧 UK | Voice agents | Customer service assistants over the phone |
-| [Owkin](https://www.owkin.com) | 🇫🇷 France | Biotech | AI for drug discovery and diagnostics |
+| [Owkin](https://www.owkin.com) | 🇫🇷 France | Biotech | AI for drug discovery, diagnostics spun out as Waiv |
 | [Corti](https://corti.ai) | 🇩🇰 Denmark | Healthcare | Real-time AI for clinical conversations |
 | [Veriff](https://www.veriff.com) | 🇪🇪 Estonia | Identity | Automated identity verification |
 | [Feedzai](https://www.feedzai.com) | 🇵🇹 Portugal | Fraud | Real-time financial crime detection |
@@ -125,6 +125,10 @@ Companies applying AI to specific domains.
 | [Humanoid](https://thehumanoid.ai) | 🇬🇧 UK | Robotics | HMND 01 humanoids, Europe's first robotics unicorn |
 | [Flexion Robotics](https://flexion.ai) | 🇨🇭 Switzerland | Robotics | Autonomy stack for humanoid robots, $50M Series A |
 | [THEKER](https://theker.ai) | 🇪🇸 Spain | Robotics | AI-native factory robots, $85M Series A |
+| [Mimic Robotics](https://www.mimicrobotics.com) | 🇨🇭 Switzerland | Robotics | Dexterous robot hands for industrial automation |
+| [RobCo](https://www.robco.de) | 🇩🇪 Germany | Robotics | Modular industrial robots for mid-sized manufacturers |
+| [Exotec](https://www.exotec.com) | 🇫🇷 France | Warehouse robotics | Skypod picking robots and Deepsky software |
+| [Dexory](https://www.dexory.com) | 🇬🇧 UK | Warehouse robotics | Inventory-scanning robots and digital twin |
 | [Hawk](https://hawk.ai) | 🇩🇪 Germany | Financial crime | AI anti-money laundering and fraud monitoring |
 | [Taktile](https://taktile.com) | 🇩🇪 Germany | Risk decisioning | Automated credit, fraud and compliance decisions |
 | [Resistant AI](https://resistant.ai) | 🇨🇿 Czechia | Fraud | Detects document forgery and transaction fraud |
