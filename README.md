@@ -115,7 +115,7 @@ Companies applying AI to specific domains.
 | [Oxipit](https://oxipit.ai) | 🇱🇹 Lithuania | Radiology | First CE-marked autonomous chest X-ray AI, acquired by Sectra |
 | [Turbine](https://turbine.ai) | 🇭🇺 Hungary | Drug discovery | Simulated cell models for virtual experiments |
 | [DoMore Diagnostics](https://www.domorediagnostics.com) | 🇳🇴 Norway | Pathology | Histotype Px predicts colorectal cancer outcomes |
-| [Teton.ai](https://teton.ai) | 🇩🇰 Denmark | Healthcare | Ward computer vision for nursing and elderly care |
+| [Teton.ai](https://www.teton.ai) | 🇩🇰 Denmark | Healthcare | Ward computer vision for nursing and elderly care |
 | [CuspAI](https://cusp.ai) | 🇬🇧 UK | Materials | Search engine for new materials, Cambridge |
 | [Jua](https://jua.ai) | 🇨🇭 Switzerland | Weather | EPT-2 physics model for energy forecasting |
 | [TWAICE](https://www.twaice.com) | 🇩🇪 Germany | Batteries | Predictive analytics for grid storage and EVs |
@@ -144,7 +144,7 @@ Companies applying AI to specific domains.
 | [Move AI](https://move.ai) | 🇬🇧 UK | Motion capture | Markerless motion capture from ordinary video |
 | [Didimo](https://www.didimo.co) | 🇵🇹 Portugal | Digital humans | Automated 3D avatars and game characters |
 | [modl.ai](https://modl.ai) | 🇩🇰 Denmark | Gaming | AI bots for automated game testing |
-| [Veo](https://www.veo.co) | 🇩🇰 Denmark | Sports | Operator-free AI cameras for grassroots sports |
+| [Veo](https://www.veo.com) | 🇩🇰 Denmark | Sports | Operator-free AI cameras for grassroots sports |
 | [ai-coustics](https://ai-coustics.com) | 🇩🇪 Germany | Audio | Real-time speech enhancement for voice AI |
 
 ### AI infrastructure
