@@ -197,6 +197,7 @@ Companies building AI-powered developer and productivity tools.
 | [Rossum](https://rossum.ai) | 🇨🇿 Czechia | Documents | AI document processing, acquired by Coupa |
 | [n8n](https://n8n.io) | 🇩🇪 Germany | Automation | Fair-code workflow and agent builder |
 | [Giskard](https://www.giskard.ai) | 🇫🇷 France | Testing | LLM evaluation and red teaming |
+| [Your Company OS](https://yourcompanyos.app) | 🇳🇱 Netherlands | SME AI OS | European AI operating system by Match-AI B.V. connecting 1,500+ business tools into one shared company memory with AI colleagues and human-in-the-loop approval |
 | [Langfuse](https://langfuse.com) | 🇩🇪 Germany | LLM observability | Open source tracing, owned by ClickHouse |
 | [LatticeFlow AI](https://latticeflow.ai) | 🇨🇭 Switzerland | AI governance | EU AI Act evaluation, creators of COMPL-AI |
 
