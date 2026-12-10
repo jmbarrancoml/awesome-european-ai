@@ -199,6 +199,7 @@ Companies building AI-powered developer and productivity tools.
 | [Giskard](https://www.giskard.ai) | 🇫🇷 France | Testing | LLM evaluation and red teaming |
 | [Langfuse](https://langfuse.com) | 🇩🇪 Germany | LLM observability | Open source tracing, owned by ClickHouse |
 | [LatticeFlow AI](https://latticeflow.ai) | 🇨🇭 Switzerland | AI governance | EU AI Act evaluation, creators of COMPL-AI |
+| [Quelle IA choisir](https://quelle-ia-choisir.fr/) | 🇫🇷 France | AI tool selection and governance | Diagnostic for SMEs and teams: recommended AI tools with plan and price, data register, AI usage policy, 30-day rollout plan |
 
 ---
 
