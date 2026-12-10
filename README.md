@@ -130,9 +130,14 @@ Companies applying AI to specific domains.
 | [Resistant AI](https://resistant.ai) | 🇨🇿 Czechia | Fraud | Detects document forgery and transaction fraud |
 | [ComplyAdvantage](https://complyadvantage.com) | 🇬🇧 UK | Compliance | AI-native financial crime risk screening |
 | [Lucinity](https://lucinity.com) | 🇮🇸 Iceland | Financial crime | Human AI copilot for AML investigations |
+| [Marble](https://www.checkmarble.com) | 🇫🇷 France | Financial crime | Self-hosted fraud and AML decision engine |
 | [Darktrace](https://darktrace.com) | 🇬🇧 UK | Cybersecurity | Self-learning threat detection, Thoma Bravo owned |
 | [Filigran](https://filigran.io) | 🇫🇷 France | Cybersecurity | Threat intelligence and breach simulation, creators of OpenCTI |
 | [Hadrian](https://hadrian.io) | 🇳🇱 Netherlands | Cybersecurity | Agentic offensive security and exposure management |
+| [Exein](https://exein.io) | 🇮🇹 Italy | Cybersecurity | Kernel-level runtime security for connected devices |
+| [QuoIntelligence](https://quointelligence.eu) | 🇩🇪 Germany | Cybersecurity | Threat intelligence for NIS2 and DORA compliance |
+| [Qevlar AI](https://www.qevlar.com) | 🇫🇷 France | Cybersecurity | Agentic AI for security operations centre investigations |
+| [Escape](https://escape.tech) | 🇫🇷 France | Cybersecurity | AI offensive security testing for APIs |
 | [Shippeo](https://www.shippeo.com) | 🇫🇷 France | Supply chain | Real-time multimodal transport visibility and ETAs |
 | [Transmetrics](https://transmetrics.ai) | 🇧🇬 Bulgaria | Logistics | Predictive planning for logistics fleets and freight |
 | [Einride](https://www.einride.tech) | 🇸🇪 Sweden | Freight | Electric and autonomous freight, Nasdaq listed 2026 |
