@@ -328,7 +328,7 @@
       "country": "France",
       "country_code": "FR",
       "focus": "Biotech",
-      "notes": "AI for drug discovery and diagnostics"
+      "notes": "AI for drug discovery, diagnostics spun out as Waiv"
     },
     {
       "name": "Corti",
@@ -617,6 +617,38 @@
       "country_code": "ES",
       "focus": "Robotics",
       "notes": "AI-native factory robots, $85M Series A"
+    },
+    {
+      "name": "Mimic Robotics",
+      "url": "https://www.mimicrobotics.com",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "focus": "Robotics",
+      "notes": "Dexterous robot hands for industrial automation"
+    },
+    {
+      "name": "RobCo",
+      "url": "https://www.rob.co",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Robotics",
+      "notes": "Modular industrial robots for mid-sized manufacturers"
+    },
+    {
+      "name": "Exotec",
+      "url": "https://www.exotec.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Warehouse robotics",
+      "notes": "Skypod picking robots and Deepsky software"
+    },
+    {
+      "name": "Dexory",
+      "url": "https://www.dexory.com",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Warehouse robotics",
+      "notes": "Inventory-scanning robots and digital twin"
     },
     {
       "name": "Hawk",
