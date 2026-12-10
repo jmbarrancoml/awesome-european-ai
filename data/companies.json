@@ -731,14 +731,6 @@
       "notes": "AI image, video and audio generation, formerly Freepik"
     },
     {
-      "name": "Move AI",
-      "url": "https://move.ai",
-      "country": "UK",
-      "country_code": "GB",
-      "focus": "Motion capture",
-      "notes": "Markerless motion capture from ordinary video"
-    },
-    {
       "name": "Didimo",
       "url": "https://www.didimo.co",
       "country": "Portugal",
@@ -753,6 +745,46 @@
       "country_code": "DK",
       "focus": "Gaming",
       "notes": "AI bots for automated game testing"
+    },
+    {
+      "name": "Spiideo",
+      "url": "https://www.spiideo.com",
+      "country": "Sweden",
+      "country_code": "SE",
+      "focus": "Sports",
+      "notes": "Operator-free AI cameras and sports video analysis"
+    },
+    {
+      "name": "SciSports",
+      "url": "https://www.scisports.com",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Sports",
+      "notes": "Football tracking data, scouting and player valuation"
+    },
+    {
+      "name": "Kinexon",
+      "url": "https://kinexon-sports.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Sports",
+      "notes": "In-ball sensors and real-time athlete tracking"
+    },
+    {
+      "name": "Sportlight",
+      "url": "https://sportlight.ai",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Sports",
+      "notes": "LiDAR athlete tracking for Premier League stadiums"
+    },
+    {
+      "name": "Sportradar",
+      "url": "https://sportradar.com",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "focus": "Sports",
+      "notes": "Computer vision tracking and sports data for leagues"
     },
     {
       "name": "ai-coustics",
