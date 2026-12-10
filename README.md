@@ -143,6 +143,7 @@ Companies applying AI to specific domains.
 | [Didimo](https://www.didimo.co) | 🇵🇹 Portugal | Digital humans | Automated 3D avatars and game characters |
 | [modl.ai](https://modl.ai) | 🇩🇰 Denmark | Gaming | AI bots for automated game testing |
 | [ai-coustics](https://ai-coustics.com) | 🇩🇪 Germany | Audio | Real-time speech enhancement for voice AI |
+| [Sinequa](https://www.sinequa.com) | 🇫🇷 France | Enterprise search | RAG-based enterprise search, ChapsVision subsidiary since 2024 |
 
 ### AI infrastructure
 
@@ -170,6 +171,8 @@ Companies building infrastructure for AI workloads.
 | [Qdrant](https://qdrant.tech) | 🇩🇪 Germany | Vector search | Open source vector database in Rust |
 | [Weaviate](https://weaviate.io) | 🇳🇱 Netherlands | Vector search | Vector database with built-in vectorisation |
 | [Verda](https://verda.com) | 🇫🇮 Finland | Cloud | GPU cloud with own datacentres, formerly DataCrunch |
+| [Vespa.ai](https://vespa.ai) | 🇳🇴 Norway | Vector search | Search and ranking engine, spun out of Yahoo |
+| [CrateDB](https://cratedb.com) | 🇦🇹 Austria | Database | Real-time analytics with vector search, Liechtenstein holding since 2026 |
 
 ### AI tools
 
@@ -270,6 +273,7 @@ Notable open source AI projects from European developers or companies.
 | [Rerun](https://github.com/rerun-io/rerun) | 🇸🇪 Sweden | Visualisation and data stack for robotics |
 | [OpenCTI](https://github.com/OpenCTI-Platform/opencti) | 🇫🇷 France | Threat intelligence platform by Filigran |
 | [CrowdSec](https://github.com/crowdsecurity/crowdsec) | 🇫🇷 France | Crowdsourced intrusion prevention and IP reputation |
+| [Lightpanda](https://github.com/lightpanda-io/browser) | 🇫🇷 France | Headless browser for AI agents, written in Zig |
 
 ---
 
