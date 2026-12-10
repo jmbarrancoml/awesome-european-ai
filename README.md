@@ -139,9 +139,13 @@ Companies applying AI to specific domains.
 | [MOTOR Ai](https://motor-ai.com) | 🇩🇪 Germany | Autonomous driving | Certifiable Level 4 software, approved for German roads |
 | [Oxa](https://oxa.tech) | 🇬🇧 UK | Autonomous driving | Self-driving software for industrial and commercial fleets |
 | [Magnific](https://www.magnific.com) | 🇪🇸 Spain | Creative suite | AI image, video and audio generation, formerly Freepik |
-| [Move AI](https://move.ai) | 🇬🇧 UK | Motion capture | Markerless motion capture from ordinary video |
 | [Didimo](https://www.didimo.co) | 🇵🇹 Portugal | Digital humans | Automated 3D avatars and game characters |
 | [modl.ai](https://modl.ai) | 🇩🇰 Denmark | Gaming | AI bots for automated game testing |
+| [Spiideo](https://www.spiideo.com) | 🇸🇪 Sweden | Sports | Operator-free AI cameras and sports video analysis |
+| [SciSports](https://www.scisports.com) | 🇳🇱 Netherlands | Sports | Football tracking data, scouting and player valuation |
+| [Kinexon](https://kinexon-sports.com) | 🇩🇪 Germany | Sports | In-ball sensors and real-time athlete tracking |
+| [Sportlight](https://sportlight.ai) | 🇬🇧 UK | Sports | LiDAR athlete tracking for Premier League stadiums |
+| [Sportradar](https://sportradar.com) | 🇨🇭 Switzerland | Sports | Computer vision tracking and sports data for leagues |
 | [ai-coustics](https://ai-coustics.com) | 🇩🇪 Germany | Audio | Real-time speech enhancement for voice AI |
 
 ### AI infrastructure
