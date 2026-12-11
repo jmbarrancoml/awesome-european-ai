@@ -98,7 +98,7 @@ Companies applying AI to specific domains.
 | [Tekever](https://www.tekever.com) | 🇵🇹 Portugal | Defence | Autonomous surveillance drones, intelligence as a service |
 | [Gideon Brothers](https://www.gideon.ai) | 🇭🇷 Croatia | Robotics | 3D vision autonomous mobile robots |
 | [Robovision](https://robovision.ai) | 🇧🇪 Belgium | Computer vision | No-code vision AI for industrial automation |
-| [EthonAI](https://ethon.ai) | 🇨🇭 Switzerland | Manufacturing | Defect detection and process analytics, ETH spin-off |
+| [Ethon](https://www.ethon.com) | 🇨🇭 Switzerland | Manufacturing | Defect detection and process analytics, formerly EthonAI |
 | [36ZERO Vision](https://36zerovision.com) | 🇩🇪 Germany | Manufacturing | Visual inspection trained on few sample images |
 | [Sensorfact](https://www.sensorfact.eu) | 🇳🇱 Netherlands | Manufacturing | Machine energy monitoring, ABB subsidiary since 2025 |
 | [IDENER](https://idener.ai) | 🇪🇸 Spain | AI agents | Coordinates HIVEMIND, LLM multi-agent framework for software |
