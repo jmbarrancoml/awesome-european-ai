@@ -403,6 +403,30 @@
       "notes": "No-code vision AI for industrial automation"
     },
     {
+      "name": "EthonAI",
+      "url": "https://ethon.ai",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "focus": "Manufacturing",
+      "notes": "Defect detection and process analytics, ETH spin-off"
+    },
+    {
+      "name": "36ZERO Vision",
+      "url": "https://36zerovision.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Manufacturing",
+      "notes": "Visual inspection trained on few sample images"
+    },
+    {
+      "name": "Sensorfact",
+      "url": "https://www.sensorfact.eu",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Manufacturing",
+      "notes": "Machine energy monitoring, ABB subsidiary since 2025"
+    },
+    {
       "name": "IDENER",
       "url": "https://idener.ai",
       "country": "Spain",
@@ -1052,7 +1076,7 @@
       "country": "UK",
       "country_code": "GB",
       "focus": "Identity",
-      "notes": "AI identity verification"
+      "notes": "AI identity verification, Entrust subsidiary since 2024"
     },
     {
       "name": "Mindee",
