@@ -15,7 +15,8 @@
         {"name": "EU AI Act official text", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"},
         {"name": "AI Act Explorer", "url": "https://artificialintelligenceact.eu/"},
         {"name": "European AI Office", "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-office"},
-        {"name": "AI Act compliance checker", "url": "https://artificialintelligenceact.eu/assessment/eu-ai-act-compliance-checker/"}
+        {"name": "AI Act compliance checker", "url": "https://artificialintelligenceact.eu/assessment/eu-ai-act-compliance-checker/"},
+        {"name": "InEUyet", "url": "https://ineuyet.com/"}
       ]
     }
   },
