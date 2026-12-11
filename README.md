@@ -303,6 +303,7 @@ The EU AI Act is the world's first comprehensive AI regulation framework.
 | [AI Act Explorer](https://artificialintelligenceact.eu/) | Searchable database |
 | [European AI Office](https://digital-strategy.ec.europa.eu/en/policies/ai-office) | Enforcement body |
 | [AI Act compliance checker](https://artificialintelligenceact.eu/assessment/eu-ai-act-compliance-checker/) | Self-assessment tool |
+| [InEUyet](https://ineuyet.com/) | Live tracker of which US-launched AI features (OpenAI, Google, Anthropic, Meta, Apple and others) are available in the EU, with the vendor's own source for every status |
 
 ---
 
