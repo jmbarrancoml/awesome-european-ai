@@ -143,6 +143,10 @@ Companies applying AI to specific domains.
 | [Didimo](https://www.didimo.co) | 🇵🇹 Portugal | Digital humans | Automated 3D avatars and game characters |
 | [modl.ai](https://modl.ai) | 🇩🇰 Denmark | Gaming | AI bots for automated game testing |
 | [ai-coustics](https://ai-coustics.com) | 🇩🇪 Germany | Audio | Real-time speech enhancement for voice AI |
+| [Shift Technology](https://www.shift-technology.com) | 🇫🇷 France | Insurance | Fraud detection and claims automation for insurers |
+| [Cleafy](https://www.cleafy.com) | 🇮🇹 Italy | Banking fraud | Detects account takeover and banking malware |
+| [Fourthline](https://www.fourthline.com) | 🇳🇱 Netherlands | Identity | Identity verification and compliance, merged with Veridas |
+| [Gradient Labs](https://gradient-labs.ai) | 🇬🇧 UK | Financial services | Support agents for regulated financial firms |
 
 ### AI infrastructure
 
@@ -244,7 +248,7 @@ Notable open source AI projects from European developers or companies.
 | [spaCy](https://github.com/explosion/spaCy) | 🇩🇪 Germany | NLP library |
 | [Flower](https://github.com/flwrlabs/flower) | 🇩🇪 Germany | Federated learning framework |
 | [Haystack](https://github.com/deepset-ai/haystack) | 🇩🇪 Germany | LLM orchestration framework |
-| [Argilla](https://github.com/argilla-io/argilla) | 🇪🇸 Spain | Data labelling for LLMs, part of Hugging Face |
+| [Argilla](https://github.com/argilla-io/argilla) | 🇪🇸 Spain | Data labelling for LLMs, Hugging Face, maintenance mode |
 | [Docling](https://github.com/docling-project/docling) | 🇨🇭 Switzerland | Document parsing |
 | [Rasa Open Source](https://github.com/RasaHQ/rasa) | 🇩🇪 Germany | Conversational AI framework, now in maintenance mode |
 | [OpenNMT](https://github.com/OpenNMT/OpenNMT-py) | 🇫🇷 France | Neural machine translation, succeeded by Eole |

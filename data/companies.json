@@ -761,6 +761,38 @@
       "country_code": "DE",
       "focus": "Audio",
       "notes": "Real-time speech enhancement for voice AI"
+    },
+    {
+      "name": "Shift Technology",
+      "url": "https://www.shift-technology.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Insurance",
+      "notes": "Fraud detection and claims automation for insurers"
+    },
+    {
+      "name": "Cleafy",
+      "url": "https://www.cleafy.com",
+      "country": "Italy",
+      "country_code": "IT",
+      "focus": "Banking fraud",
+      "notes": "Detects account takeover and banking malware"
+    },
+    {
+      "name": "Fourthline",
+      "url": "https://www.fourthline.com",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Identity",
+      "notes": "Identity verification and compliance, merged with Veridas"
+    },
+    {
+      "name": "Gradient Labs",
+      "url": "https://gradient-labs.ai",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Financial services",
+      "notes": "Support agents for regulated financial firms"
     }
   ],
   "infrastructure": [
