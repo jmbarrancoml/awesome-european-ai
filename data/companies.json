@@ -1101,6 +1101,14 @@
       "country_code": "CH",
       "focus": "AI governance",
       "notes": "EU AI Act evaluation, creators of COMPL-AI"
+    },
+    {
+      "name": "NYMPHAR.AI",
+      "url": "https://lead-scorer.com/mcp-server",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "B2B marketing and sales",
+      "notes": "Lead Scorer connects AI agents to B2B acquisition workflows"
     }
   ]
 }
