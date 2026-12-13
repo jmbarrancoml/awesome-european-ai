@@ -199,6 +199,7 @@ Companies building AI-powered developer and productivity tools.
 | [Giskard](https://www.giskard.ai) | 🇫🇷 France | Testing | LLM evaluation and red teaming |
 | [Langfuse](https://langfuse.com) | 🇩🇪 Germany | LLM observability | Open source tracing, owned by ClickHouse |
 | [LatticeFlow AI](https://latticeflow.ai) | 🇨🇭 Switzerland | AI governance | EU AI Act evaluation, creators of COMPL-AI |
+| [NYMPHAR.AI](https://lead-scorer.com/mcp-server) | 🇫🇷 France | B2B marketing and sales | Lead Scorer connects AI agents to B2B acquisition workflows |
 
 ---
 
