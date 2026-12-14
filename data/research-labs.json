@@ -136,6 +136,22 @@
     "focus": "Leonardo supercomputer, hosts Italian LLMs"
   },
   {
+    "name": "Fondazione Bruno Kessler",
+    "url": "https://www.fbk.eu",
+    "country": "Italy",
+    "country_code": "IT",
+    "affiliation": "Province of Trento",
+    "focus": "Machine learning, digital health and digital industry"
+  },
+  {
+    "name": "Istituto Italiano di Tecnologia",
+    "url": "https://www.iit.it",
+    "country": "Italy",
+    "country_code": "IT",
+    "affiliation": "Government",
+    "focus": "Robotics, humanoids and machine learning"
+  },
+  {
     "name": "EPFL AI Center",
     "url": "https://ai.epfl.ch",
     "country": "Switzerland",

@@ -363,6 +363,14 @@
       "notes": "Lara translation model, adaptive MT"
     },
     {
+      "name": "expert.ai",
+      "url": "https://www.expert.ai",
+      "country": "Italy",
+      "country_code": "IT",
+      "focus": "NLP",
+      "notes": "Hybrid language platform, listed on Euronext Growth Milan"
+    },
+    {
       "name": "Multiverse Computing",
       "url": "https://multiversecomputing.com",
       "country": "Spain",
@@ -425,6 +433,14 @@
       "country_code": "RO",
       "focus": "AI agents",
       "notes": "Conversational AI agents for enterprise workflows"
+    },
+    {
+      "name": "indigo.ai",
+      "url": "https://indigo.ai",
+      "country": "Italy",
+      "country_code": "IT",
+      "focus": "AI agents",
+      "notes": "No-code virtual assistants for enterprise support"
     },
     {
       "name": "LiveEO",
@@ -609,6 +625,14 @@
       "country_code": "CH",
       "focus": "Robotics",
       "notes": "Autonomy stack for humanoid robots, $50M Series A"
+    },
+    {
+      "name": "Generative Bionics",
+      "url": "https://gbionics.ai",
+      "country": "Italy",
+      "country_code": "IT",
+      "focus": "Robotics",
+      "notes": "Gene.01 humanoid with full-body touch sensing, IIT spin-off"
     },
     {
       "name": "THEKER",
