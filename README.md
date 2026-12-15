@@ -143,6 +143,7 @@ Companies applying AI to specific domains.
 | [Didimo](https://www.didimo.co) | 🇵🇹 Portugal | Digital humans | Automated 3D avatars and game characters |
 | [modl.ai](https://modl.ai) | 🇩🇰 Denmark | Gaming | AI bots for automated game testing |
 | [ai-coustics](https://ai-coustics.com) | 🇩🇪 Germany | Audio | Real-time speech enhancement for voice AI |
+| [MimikFlow](https://mimikflow.com) | 🇫🇷 France | Sales | AI SDR that finds buying-signal leads, follows up on LinkedIn, email and WhatsApp, books meetings |
 
 ### AI infrastructure
 
