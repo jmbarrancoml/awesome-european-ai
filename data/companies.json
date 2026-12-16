@@ -761,6 +761,14 @@
       "country_code": "DE",
       "focus": "Audio",
       "notes": "Real-time speech enhancement for voice AI"
+    },
+    {
+      "name": "Endra",
+      "url": "https://endra.ai",
+      "country": "Sweden",
+      "country_code": "SE",
+      "focus": "Construction",
+      "notes": "AI for mechanical, electrical and plumbing design"
     }
   ],
   "infrastructure": [

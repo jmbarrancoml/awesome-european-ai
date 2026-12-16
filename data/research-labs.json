@@ -166,5 +166,29 @@
     "country_code": "GR",
     "affiliation": "Athena Research Center",
     "focus": "AI, data science and algorithms"
+  },
+  {
+    "name": "CSC",
+    "url": "https://csc.fi",
+    "country": "Finland",
+    "country_code": "FI",
+    "affiliation": "Government",
+    "focus": "Runs LUMI and Finland's EuroHPC AI Factory"
+  },
+  {
+    "name": "FCAI",
+    "url": "https://fcai.fi",
+    "country": "Finland",
+    "country_code": "FI",
+    "affiliation": "Aalto, Helsinki and VTT",
+    "focus": "Finland's national AI research flagship"
+  },
+  {
+    "name": "RISE",
+    "url": "https://ri.se",
+    "country": "Sweden",
+    "country_code": "SE",
+    "affiliation": "Government",
+    "focus": "Applied AI centre, co-leads Sweden's AI Factory"
   }
 ]
