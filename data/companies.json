@@ -853,6 +853,14 @@
       "notes": "European AI gateway, LLM routing"
     },
     {
+      "name": "Nextbit",
+      "url": "https://www.nextbit256.com",
+      "country": "Spain",
+      "country_code": "ES",
+      "focus": "Inference",
+      "notes": "Open-weight LLM API with EU-only endpoint"
+    },
+    {
       "name": "Axelera AI",
       "url": "https://axelera.ai",
       "country": "Netherlands",
