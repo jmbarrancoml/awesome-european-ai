@@ -143,6 +143,10 @@ Companies applying AI to specific domains.
 | [Didimo](https://www.didimo.co) | 🇵🇹 Portugal | Digital humans | Automated 3D avatars and game characters |
 | [modl.ai](https://modl.ai) | 🇩🇰 Denmark | Gaming | AI bots for automated game testing |
 | [ai-coustics](https://ai-coustics.com) | 🇩🇪 Germany | Audio | Real-time speech enhancement for voice AI |
+| [Phrase](https://phrase.com) | 🇩🇪 Germany | Localisation | Translation management with automatic MT engine selection |
+| [Supertext](https://www.supertext.com) | 🇨🇭 Switzerland | Translation | Own MT engine for 28 languages, Swiss-hosted |
+| [Crowdin](https://crowdin.com) | 🇪🇪 Estonia | Localisation | AI localisation platform for apps and games |
+| [Interprefy](https://www.interprefy.com) | 🇨🇭 Switzerland | Interpreting | Live captions, interpreting and AI meeting summaries |
 
 ### AI infrastructure
 

@@ -761,6 +761,38 @@
       "country_code": "DE",
       "focus": "Audio",
       "notes": "Real-time speech enhancement for voice AI"
+    },
+    {
+      "name": "Phrase",
+      "url": "https://phrase.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Localisation",
+      "notes": "Translation management with automatic MT engine selection"
+    },
+    {
+      "name": "Supertext",
+      "url": "https://www.supertext.com",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "focus": "Translation",
+      "notes": "Own MT engine for 28 languages, Swiss-hosted"
+    },
+    {
+      "name": "Crowdin",
+      "url": "https://crowdin.com",
+      "country": "Estonia",
+      "country_code": "EE",
+      "focus": "Localisation",
+      "notes": "AI localisation platform for apps and games"
+    },
+    {
+      "name": "Interprefy",
+      "url": "https://www.interprefy.com",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "focus": "Interpreting",
+      "notes": "Live captions, interpreting and AI meeting summaries"
     }
   ],
   "infrastructure": [
