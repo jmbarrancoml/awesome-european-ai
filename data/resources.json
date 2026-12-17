@@ -85,6 +85,18 @@
       "url": "https://www.vinnova.se/en/",
       "scope": "Sweden",
       "focus": "Swedish innovation agency"
+    },
+    {
+      "name": "Sovereign Tech Agency",
+      "url": "https://sovereign.tech",
+      "scope": "Germany",
+      "focus": "Public funding for open source infrastructure"
+    },
+    {
+      "name": "Research Ireland",
+      "url": "https://www.researchireland.ie",
+      "scope": "Ireland",
+      "focus": "Irish research and innovation grants"
     }
   ],
   "events": [
@@ -157,6 +169,27 @@
       "location": "Rotating, Europe",
       "when": "September",
       "focus": "European machine learning research conference"
+    },
+    {
+      "name": "EurIPS",
+      "url": "https://eurips.cc",
+      "location": "Rotating, Europe",
+      "when": "December",
+      "focus": "NeurIPS satellite co-developed with ELLIS"
+    },
+    {
+      "name": "ECAI",
+      "url": "https://eurai.org/ecai",
+      "location": "Rotating, Europe",
+      "when": "Varies",
+      "focus": "EurAI's European AI conference"
+    },
+    {
+      "name": "ECCV",
+      "url": "https://eccv.ecva.net",
+      "location": "Rotating, Europe",
+      "when": "September",
+      "focus": "European computer vision conference, held biennially"
     }
   ],
   "job_boards": [
