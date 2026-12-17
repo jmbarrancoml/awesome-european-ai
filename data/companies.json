@@ -659,6 +659,14 @@
       "notes": "Human AI copilot for AML investigations"
     },
     {
+      "name": "Marble",
+      "url": "https://www.checkmarble.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Financial crime",
+      "notes": "Self-hosted fraud and AML decision engine"
+    },
+    {
       "name": "Darktrace",
       "url": "https://darktrace.com",
       "country": "UK",
@@ -681,6 +689,38 @@
       "country_code": "NL",
       "focus": "Cybersecurity",
       "notes": "Agentic offensive security and exposure management"
+    },
+    {
+      "name": "Exein",
+      "url": "https://exein.io",
+      "country": "Italy",
+      "country_code": "IT",
+      "focus": "Cybersecurity",
+      "notes": "Kernel-level runtime security for connected devices"
+    },
+    {
+      "name": "QuoIntelligence",
+      "url": "https://quointelligence.eu",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Cybersecurity",
+      "notes": "Threat intelligence for NIS2 and DORA compliance"
+    },
+    {
+      "name": "Qevlar AI",
+      "url": "https://www.qevlar.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Cybersecurity",
+      "notes": "Agentic AI for security operations centre investigations"
+    },
+    {
+      "name": "Escape",
+      "url": "https://escape.tech",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Cybersecurity",
+      "notes": "AI offensive security testing for APIs"
     },
     {
       "name": "Shippeo",
