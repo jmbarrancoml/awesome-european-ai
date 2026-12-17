@@ -761,6 +761,46 @@
       "country_code": "DE",
       "focus": "Audio",
       "notes": "Real-time speech enhancement for voice AI"
+    },
+    {
+      "name": "ICEYE",
+      "url": "https://www.iceye.com",
+      "country": "Finland",
+      "country_code": "FI",
+      "focus": "Earth observation",
+      "notes": "SAR satellite constellation with onboard AI processing"
+    },
+    {
+      "name": "SATIM",
+      "url": "https://satim.co",
+      "country": "Poland",
+      "country_code": "PL",
+      "focus": "Defence",
+      "notes": "OREC engine classifies objects in SAR imagery"
+    },
+    {
+      "name": "Intelic",
+      "url": "https://intelic.ai",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Defence",
+      "notes": "Nexus autonomy layer for unmanned systems, formerly Avalor AI"
+    },
+    {
+      "name": "Spaceflux",
+      "url": "https://spaceflux.io",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Space awareness",
+      "notes": "Cortex platform tracks satellites and debris optically"
+    },
+    {
+      "name": "Picterra",
+      "url": "https://picterra.ai",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "focus": "Earth observation",
+      "notes": "No-code platform for geospatial machine learning models"
     }
   ],
   "infrastructure": [
