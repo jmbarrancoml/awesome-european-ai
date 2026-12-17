@@ -761,6 +761,14 @@
       "country_code": "DE",
       "focus": "Audio",
       "notes": "Real-time speech enhancement for voice AI"
+    },
+    {
+      "name": "Sinequa",
+      "url": "https://www.sinequa.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Enterprise search",
+      "notes": "RAG-based enterprise search, ChapsVision subsidiary since 2024"
     }
   ],
   "infrastructure": [
@@ -923,6 +931,22 @@
       "country_code": "FI",
       "focus": "Cloud",
       "notes": "GPU cloud with own datacentres, formerly DataCrunch"
+    },
+    {
+      "name": "Vespa.ai",
+      "url": "https://vespa.ai",
+      "country": "Norway",
+      "country_code": "NO",
+      "focus": "Vector search",
+      "notes": "Search and ranking engine, spun out of Yahoo"
+    },
+    {
+      "name": "CrateDB",
+      "url": "https://cratedb.com",
+      "country": "Austria",
+      "country_code": "AT",
+      "focus": "Database",
+      "notes": "Real-time analytics with vector search, Liechtenstein holding since 2026"
     }
   ],
   "tools": [
