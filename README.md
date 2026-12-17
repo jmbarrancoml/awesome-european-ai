@@ -178,7 +178,7 @@ Companies building AI-powered developer and productivity tools.
 | Company | Country | Focus | Notes |
 |---------|---------|-------|-------|
 | [LangWatch](https://langwatch.ai) | 🇳🇱 Netherlands | LLM observability | Quality and security monitoring for GenAI |
-| [Jina AI](https://jina.ai) | 🇩🇪 Germany | Embeddings | Multimodal AI, neural search |
+| [Jina AI](https://jina.ai) | 🇩🇪 Germany | Embeddings | Multimodal AI and neural search, owned by Elastic |
 | [Lovable](https://lovable.dev) | 🇸🇪 Sweden | Code generation | AI app builder, exports real code |
 | [Framer](https://framer.com) | 🇳🇱 Netherlands | Web design | AI-assisted website builder |
 | [DataSnipper](https://datasnipper.com) | 🇳🇱 Netherlands | Audit | AI-driven audit automation, unicorn |
@@ -199,6 +199,10 @@ Companies building AI-powered developer and productivity tools.
 | [Giskard](https://www.giskard.ai) | 🇫🇷 France | Testing | LLM evaluation and red teaming |
 | [Langfuse](https://langfuse.com) | 🇩🇪 Germany | LLM observability | Open source tracing, owned by ClickHouse |
 | [LatticeFlow AI](https://latticeflow.ai) | 🇨🇭 Switzerland | AI governance | EU AI Act evaluation, creators of COMPL-AI |
+| [Syntho](https://syntho.ai) | 🇳🇱 Netherlands | Synthetic data | Privacy-safe test data, bought MOSTLY AI assets |
+| [Aindo](https://aindo.com) | 🇮🇹 Italy | Synthetic data | SyDAi platform for clinical evidence, SISSA spin-out |
+| [Octopize](https://www.octopize.io) | 🇫🇷 France | Anonymisation | Avatar method for anonymised health data |
+| [Synthesized](https://synthesized.io) | 🇬🇧 UK | Test data | Test data automation for banks and insurers |
 
 ---
 
