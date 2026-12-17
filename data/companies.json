@@ -579,14 +579,6 @@
       "notes": "EPT-2 physics model for energy forecasting"
     },
     {
-      "name": "Skyfora",
-      "url": "https://www.skyfora.com",
-      "country": "Finland",
-      "country_code": "FI",
-      "focus": "Weather",
-      "notes": "Telecom networks as atmospheric sensors for forecasting"
-    },
-    {
       "name": "Rainbow Weather",
       "url": "https://rainbow.ai",
       "country": "Poland",

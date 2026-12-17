@@ -120,7 +120,6 @@ Companies applying AI to specific domains.
 | [DoMore Diagnostics](https://www.domorediagnostics.com) | 🇳🇴 Norway | Pathology | Histotype Px predicts colorectal cancer outcomes |
 | [CuspAI](https://cusp.ai) | 🇬🇧 UK | Materials | Search engine for new materials, Cambridge |
 | [Jua](https://jua.ai) | 🇨🇭 Switzerland | Weather | EPT-2 physics model for energy forecasting |
-| [Skyfora](https://www.skyfora.com) | 🇫🇮 Finland | Weather | Telecom networks as atmospheric sensors for forecasting |
 | [Rainbow Weather](https://rainbow.ai) | 🇵🇱 Poland | Weather | Minute-level nowcasting from radar and satellite |
 | [TWAICE](https://www.twaice.com) | 🇩🇪 Germany | Batteries | Predictive analytics for grid storage and EVs |
 | [Ecorobotix](https://ecorobotix.com) | 🇨🇭 Switzerland | Agriculture | Vision-guided ultra-high precision spraying |
