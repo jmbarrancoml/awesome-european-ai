@@ -446,6 +446,7 @@ Major AI events in Europe.
 | [World Summit AI](https://worldsummit.ai) | 🇳🇱 Amsterdam | October | Enterprise AI, ethics and policy |
 | [ai-PULSE](https://www.ai-pulse.eu) | 🇫🇷 Paris | October | AI infrastructure, hosted at Station F |
 | [ECML PKDD](https://ecmlpkdd.org) | 🇪🇺 Rotating | September | European machine learning research conference |
+| [EEML](https://www.eeml.eu) | 🇪🇺 Rotating | July | Eastern European machine learning summer school |
 
 ---
 
@@ -461,6 +462,7 @@ Places to find AI jobs in Europe.
 | [Landing.jobs](https://landing.jobs) | European tech jobs |
 | [EU Data Jobs](https://eudatajobs.com) | AI and data jobs in Europe |
 | [EURAXESS](https://euraxess.ec.europa.eu) | Research positions across Europe, run by the Commission |
+| [No Fluff Jobs](https://nofluffjobs.com) | Polish IT jobs, salary ranges on every listing |
 
 ---
 
@@ -492,6 +494,8 @@ European-originated courses and materials.
 | [scikit-learn MOOC](https://inria.github.io/scikit-learn-mooc/) | 🇫🇷 France | Free machine learning course from Inria |
 | [UvA Deep Learning Tutorials](https://uvadlc-notebooks.readthedocs.io) | 🇳🇱 Netherlands | Course notebooks from Amsterdam |
 | [Una Europa AI in Society](https://www.una-europa.eu/study/mooc-ai-society) | 🇧🇪 Belgium | Free course from eleven European universities |
+| [KI-Campus](https://ki-campus.org) | 🇩🇪 Germany | Free AI courses from the Stifterverband |
+| [Ethics of AI](https://ethics-of-ai.mooc.fi) | 🇫🇮 Finland | Free AI ethics course from Helsinki |
 
 ---
 
