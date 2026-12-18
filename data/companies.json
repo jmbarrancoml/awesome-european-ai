@@ -723,6 +723,38 @@
       "notes": "Self-driving software for industrial and commercial fleets"
     },
     {
+      "name": "Fernride",
+      "url": "https://fernride.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Logistics",
+      "notes": "Driverless terminal tractors for ports and yards"
+    },
+    {
+      "name": "PortXchange",
+      "url": "https://port-xchange.com",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Shipping",
+      "notes": "AI port call predictions for just-in-time arrivals"
+    },
+    {
+      "name": "Portchain",
+      "url": "https://portchain.com",
+      "country": "Denmark",
+      "country_code": "DK",
+      "focus": "Shipping",
+      "notes": "Berth and crane planning, StormGeo owned"
+    },
+    {
+      "name": "Conlio",
+      "url": "https://conlio.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Logistics",
+      "notes": "Checks road freight documents before payment"
+    },
+    {
       "name": "Magnific",
       "url": "https://www.magnific.com",
       "country": "Spain",

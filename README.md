@@ -138,6 +138,10 @@ Companies applying AI to specific domains.
 | [Einride](https://www.einride.tech) | 🇸🇪 Sweden | Freight | Electric and autonomous freight, Nasdaq listed 2026 |
 | [MOTOR Ai](https://motor-ai.com) | 🇩🇪 Germany | Autonomous driving | Certifiable Level 4 software, approved for German roads |
 | [Oxa](https://oxa.tech) | 🇬🇧 UK | Autonomous driving | Self-driving software for industrial and commercial fleets |
+| [Fernride](https://fernride.com) | 🇩🇪 Germany | Logistics | Driverless terminal tractors for ports and yards |
+| [PortXchange](https://port-xchange.com) | 🇳🇱 Netherlands | Shipping | AI port call predictions for just-in-time arrivals |
+| [Portchain](https://portchain.com) | 🇩🇰 Denmark | Shipping | Berth and crane planning, StormGeo owned |
+| [Conlio](https://conlio.com) | 🇩🇪 Germany | Logistics | Checks road freight documents before payment |
 | [Magnific](https://www.magnific.com) | 🇪🇸 Spain | Creative suite | AI image, video and audio generation, formerly Freepik |
 | [Move AI](https://move.ai) | 🇬🇧 UK | Motion capture | Markerless motion capture from ordinary video |
 | [Didimo](https://www.didimo.co) | 🇵🇹 Portugal | Digital humans | Automated 3D avatars and game characters |
