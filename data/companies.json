@@ -1063,14 +1063,6 @@
       "notes": "AI document parsing API"
     },
     {
-      "name": "Rossum",
-      "url": "https://rossum.ai",
-      "country": "Czechia",
-      "country_code": "CZ",
-      "focus": "Documents",
-      "notes": "AI document processing, acquired by Coupa"
-    },
-    {
       "name": "n8n",
       "url": "https://n8n.io",
       "country": "Germany",
@@ -1101,6 +1093,46 @@
       "country_code": "CH",
       "focus": "AI governance",
       "notes": "EU AI Act evaluation, creators of COMPL-AI"
+    },
+    {
+      "name": "JetBrains",
+      "url": "https://www.jetbrains.com",
+      "country": "Czechia",
+      "country_code": "CZ",
+      "focus": "Coding agents",
+      "notes": "Junie IDE agent and Mellum open-weight code model"
+    },
+    {
+      "name": "Codacy",
+      "url": "https://www.codacy.com",
+      "country": "Portugal",
+      "country_code": "PT",
+      "focus": "Code quality",
+      "notes": "AI code review and guardrails for generated code"
+    },
+    {
+      "name": "CodeScene",
+      "url": "https://codescene.com",
+      "country": "Sweden",
+      "country_code": "SE",
+      "focus": "Code health",
+      "notes": "Code health analysis with AI refactoring"
+    },
+    {
+      "name": "Diffblue",
+      "url": "https://www.diffblue.com",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Test generation",
+      "notes": "Autonomous Java and Python unit tests, Oxford spin-out"
+    },
+    {
+      "name": "Tessl",
+      "url": "https://tessl.io",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Spec-driven coding",
+      "notes": "Spec-first AI development, $125M raised before launch"
     }
   ]
 }
