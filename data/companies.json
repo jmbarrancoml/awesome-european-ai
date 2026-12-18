@@ -379,6 +379,38 @@
       "notes": "Speech-to-text APIs for voice AI"
     },
     {
+      "name": "Gladia",
+      "url": "https://www.gladia.io",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Speech",
+      "notes": "Speech-to-text API, acquired by OVH Groupe"
+    },
+    {
+      "name": "Synthflow",
+      "url": "https://synthflow.ai",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Voice agents",
+      "notes": "No-code phone agents for enterprises"
+    },
+    {
+      "name": "Phonexia",
+      "url": "https://phonexia.com",
+      "country": "Czechia",
+      "country_code": "CZ",
+      "focus": "Voice biometrics",
+      "notes": "Speaker identification and deepfake detection"
+    },
+    {
+      "name": "Voicemod",
+      "url": "https://www.voicemod.net",
+      "country": "Spain",
+      "country_code": "ES",
+      "focus": "Voice AI",
+      "notes": "Real-time voice changer and soundboard"
+    },
+    {
       "name": "Tekever",
       "url": "https://www.tekever.com",
       "country": "Portugal",

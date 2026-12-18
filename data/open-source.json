@@ -105,6 +105,13 @@
     "description": "LLM inference in C/C++, by Georgi Gerganov"
   },
   {
+    "name": "faster-whisper",
+    "url": "https://github.com/SYSTRAN/faster-whisper",
+    "country": "France",
+    "country_code": "FR",
+    "description": "Whisper speech recognition on CTranslate2, by SYSTRAN"
+  },
+  {
     "name": "Qdrant",
     "url": "https://github.com/qdrant/qdrant",
     "country": "Germany",
@@ -183,7 +190,7 @@
   },
   {
     "name": "Velvet",
-    "url": "https://huggingface.co/Almawave",
+    "url": "https://huggingface.co/AlmawaveLabs",
     "country": "Italy",
     "country_code": "IT",
     "description": "Italian open-weight models by Almawave"
