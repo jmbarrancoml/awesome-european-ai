@@ -233,7 +233,7 @@ Academic and corporate research institutions.
 | [CeADAR](https://ceadar.ie) | 🇮🇪 Ireland | UCD | Ireland's national centre for applied AI |
 | [ARCHIMEDES](https://archimedesai.gr) | 🇬🇷 Greece | Athena Research Center | AI, data science and algorithms |
 | [Simula](https://www.simula.no) | 🇳🇴 Norway | Government | Oslo lab hosting Norway's SURE-AI centre |
-| [FARI](https://fari.brussels) | 🇧🇪 Belgium | VUB and ULB | AI for the Common Good, Brussels |
+| [FARI](https://www.fari.brussels) | 🇧🇪 Belgium | VUB and ULB | AI for the Common Good, Brussels |
 
 ---
 
