@@ -194,11 +194,15 @@ Companies building AI-powered developer and productivity tools.
 | [ElevenLabs](https://elevenlabs.io) | 🇵🇱/🇬🇧 Poland/UK | Voice AI | Text-to-speech, voice cloning |
 | [Onfido](https://onfido.com) | 🇬🇧 UK | Identity | AI identity verification |
 | [Mindee](https://mindee.com) | 🇫🇷 France | Documents | AI document parsing API |
-| [Rossum](https://rossum.ai) | 🇨🇿 Czechia | Documents | AI document processing, acquired by Coupa |
 | [n8n](https://n8n.io) | 🇩🇪 Germany | Automation | Fair-code workflow and agent builder |
 | [Giskard](https://www.giskard.ai) | 🇫🇷 France | Testing | LLM evaluation and red teaming |
 | [Langfuse](https://langfuse.com) | 🇩🇪 Germany | LLM observability | Open source tracing, owned by ClickHouse |
 | [LatticeFlow AI](https://latticeflow.ai) | 🇨🇭 Switzerland | AI governance | EU AI Act evaluation, creators of COMPL-AI |
+| [JetBrains](https://www.jetbrains.com) | 🇨🇿 Czechia | Coding agents | Junie IDE agent and Mellum open-weight code model |
+| [Codacy](https://www.codacy.com) | 🇵🇹 Portugal | Code quality | AI code review and guardrails for generated code |
+| [CodeScene](https://codescene.com) | 🇸🇪 Sweden | Code health | Code health analysis with AI refactoring |
+| [Diffblue](https://www.diffblue.com) | 🇬🇧 UK | Test generation | Autonomous Java and Python unit tests, Oxford spin-out |
+| [Tessl](https://tessl.io) | 🇬🇧 UK | Spec-driven coding | Spec-first AI development, $125M raised before launch |
 
 ---
 
