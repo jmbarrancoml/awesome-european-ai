@@ -166,5 +166,21 @@
     "country_code": "GR",
     "affiliation": "Athena Research Center",
     "focus": "AI, data science and algorithms"
+  },
+  {
+    "name": "Simula",
+    "url": "https://www.simula.no",
+    "country": "Norway",
+    "country_code": "NO",
+    "affiliation": "Government",
+    "focus": "Oslo lab hosting Norway's SURE-AI centre"
+  },
+  {
+    "name": "FARI",
+    "url": "https://www.fari.brussels",
+    "country": "Belgium",
+    "country_code": "BE",
+    "affiliation": "VUB and ULB",
+    "focus": "AI for the Common Good, Brussels"
   }
 ]

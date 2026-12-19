@@ -403,6 +403,14 @@
       "notes": "No-code vision AI for industrial automation"
     },
     {
+      "name": "Maritime Robotics",
+      "url": "https://www.maritimerobotics.com",
+      "country": "Norway",
+      "country_code": "NO",
+      "focus": "Maritime autonomy",
+      "notes": "Uncrewed surface vessels with autonomous navigation"
+    },
+    {
       "name": "IDENER",
       "url": "https://idener.ai",
       "country": "Spain",
@@ -683,6 +691,14 @@
       "notes": "Agentic offensive security and exposure management"
     },
     {
+      "name": "Aikido Security",
+      "url": "https://www.aikido.dev",
+      "country": "Belgium",
+      "country_code": "BE",
+      "focus": "Cybersecurity",
+      "notes": "Developer-first scanning with AI AutoFix pull requests"
+    },
+    {
       "name": "Shippeo",
       "url": "https://www.shippeo.com",
       "country": "France",
@@ -761,6 +777,14 @@
       "country_code": "DE",
       "focus": "Audio",
       "notes": "Real-time speech enhancement for voice AI"
+    },
+    {
+      "name": "Conveo",
+      "url": "https://conveo.ai",
+      "country": "Belgium",
+      "country_code": "BE",
+      "focus": "Consumer research",
+      "notes": "AI-moderated video interviews at survey scale"
     }
   ],
   "infrastructure": [
