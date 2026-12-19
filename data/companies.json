@@ -459,6 +459,22 @@
       "notes": "Methane and wildfire monitoring, acquired by Energy Aspects"
     },
     {
+      "name": "Mitiga Solutions",
+      "url": "https://www.mitigasolutions.com",
+      "country": "Spain",
+      "country_code": "ES",
+      "focus": "Climate risk",
+      "notes": "EarthScan climate risk platform, BSC spin-off"
+    },
+    {
+      "name": "Greenly",
+      "url": "https://greenly.earth",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Carbon accounting",
+      "notes": "EcoPilot assistant for emissions reporting, acquired Normative"
+    },
+    {
       "name": "Whispp",
       "url": "https://whispp.com",
       "country": "Netherlands",
@@ -561,6 +577,14 @@
       "country_code": "CH",
       "focus": "Weather",
       "notes": "EPT-2 physics model for energy forecasting"
+    },
+    {
+      "name": "Rainbow Weather",
+      "url": "https://rainbow.ai",
+      "country": "Poland",
+      "country_code": "PL",
+      "focus": "Weather",
+      "notes": "Minute-level nowcasting from radar and satellite"
     },
     {
       "name": "TWAICE",
