@@ -143,6 +143,7 @@ Companies applying AI to specific domains.
 | [Didimo](https://www.didimo.co) | 🇵🇹 Portugal | Digital humans | Automated 3D avatars and game characters |
 | [modl.ai](https://modl.ai) | 🇩🇰 Denmark | Gaming | AI bots for automated game testing |
 | [ai-coustics](https://ai-coustics.com) | 🇩🇪 Germany | Audio | Real-time speech enhancement for voice AI |
+| [Endra](https://endra.ai) | 🇸🇪 Sweden | Construction | AI for mechanical, electrical and plumbing design |
 
 ### AI infrastructure
 
@@ -229,6 +230,9 @@ Academic and corporate research institutions.
 | [INSAIT](https://insait.ai) | 🇧🇬 Bulgaria | Sofia University | Founded with ETH Zurich and EPFL |
 | [CeADAR](https://ceadar.ie) | 🇮🇪 Ireland | UCD | Ireland's national centre for applied AI |
 | [ARCHIMEDES](https://archimedesai.gr) | 🇬🇷 Greece | Athena Research Center | AI, data science and algorithms |
+| [CSC](https://csc.fi) | 🇫🇮 Finland | Government | Runs LUMI and Finland's EuroHPC AI Factory |
+| [FCAI](https://fcai.fi) | 🇫🇮 Finland | Aalto, Helsinki and VTT | Finland's national AI research flagship |
+| [RISE](https://ri.se) | 🇸🇪 Sweden | Government | Applied AI centre, co-leads Sweden's AI Factory |
 
 ---
 
@@ -333,7 +337,7 @@ Alternatives to Google Workspace, Microsoft 365.
 |---------|---------|------|-------|
 | [Nextcloud](https://nextcloud.com) | 🇩🇪 Germany | Open source | File sync, calendar, office suite |
 | [ONLYOFFICE](https://onlyoffice.com) | 🇱🇻 Latvia | Open source | Full office suite, MS Office compatible |
-| [Collabora Online](https://collaboraonline.com) | 🇬🇧 UK | Open source | LibreOffice-based, self-hosted |
+| [Collabora Office for Web](https://www.collaboraoffice.com) | 🇬🇧 UK | Open source | LibreOffice-based, self-hosted, formerly Collabora Online |
 | [CryptPad](https://cryptpad.org) | 🇫🇷 France | Open source | End-to-end encrypted collaboration |
 | [Open-Xchange](https://ox.io) | 🇩🇪 Germany | Open source | Email, calendar, groupware |
 | [Grommunio](https://grommunio.com) | 🇦🇹 Austria | Open source | Exchange/Outlook replacement |
@@ -427,6 +431,7 @@ Programmes supporting AI research and startups in Europe.
 | [European Research Council](https://erc.europa.eu) | 🇪🇺 EU | Frontier research grants |
 | [CDTI](https://www.cdti.es) | 🇪🇸 Spain | Spanish R&D grants and soft loans |
 | [Vinnova](https://www.vinnova.se/en/) | 🇸🇪 Sweden | Swedish innovation agency |
+| [WASP](https://wasp-sweden.org) | 🇸🇪 Sweden | Wallenberg AI and autonomous systems research programme |
 
 ---
 

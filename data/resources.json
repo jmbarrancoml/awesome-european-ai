@@ -85,6 +85,12 @@
       "url": "https://www.vinnova.se/en/",
       "scope": "Sweden",
       "focus": "Swedish innovation agency"
+    },
+    {
+      "name": "WASP",
+      "url": "https://wasp-sweden.org",
+      "scope": "Sweden",
+      "focus": "Wallenberg AI and autonomous systems research programme"
     }
   ],
   "events": [
