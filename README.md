@@ -407,6 +407,7 @@ Alternatives to Google Search.
 | [Mullvad](https://mullvad.net) | 🇸🇪 Sweden | Paid | Anonymous accounts, WireGuard |
 | [IVPN](https://ivpn.net) | 🇬🇮 Gibraltar | Paid | Privacy-focused, audited |
 | [Passbolt](https://passbolt.com) | 🇱🇺 Luxembourg | Open source | Team password manager |
+| [Titanward](https://titanward.eu) | 🇧🇬 Bulgaria | Freemium | Zero-secret website/server security checks, NIS2 supplier monitoring & PQC readiness (EU-hosted) |
 
 ---
 
