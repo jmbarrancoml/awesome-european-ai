@@ -143,6 +143,7 @@ Companies applying AI to specific domains.
 | [Didimo](https://www.didimo.co) | 🇵🇹 Portugal | Digital humans | Automated 3D avatars and game characters |
 | [modl.ai](https://modl.ai) | 🇩🇰 Denmark | Gaming | AI bots for automated game testing |
 | [ai-coustics](https://ai-coustics.com) | 🇩🇪 Germany | Audio | Real-time speech enhancement for voice AI |
+| [Indaga AI](https://indaga.ai) | 🇳🇱 Netherlands | Genomics | Reads a DNA test file or a whole genome into a cited wellness report, held on a server in the Netherlands |
 
 ### AI infrastructure
 
