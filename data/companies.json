@@ -761,6 +761,14 @@
       "country_code": "DE",
       "focus": "Audio",
       "notes": "Real-time speech enhancement for voice AI"
+    },
+    {
+      "name": "Indaga AI",
+      "url": "https://indaga.ai",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Genomics",
+      "notes": "Reads a DNA test file or a whole genome into a cited wellness report, held on a server in the Netherlands"
     }
   ],
   "infrastructure": [
