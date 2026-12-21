@@ -451,6 +451,14 @@
       "notes": "Land surface temperature from thermal infrared satellites"
     },
     {
+      "name": "Blackshark.ai",
+      "url": "https://blackshark.ai",
+      "country": "Austria",
+      "country_code": "AT",
+      "focus": "Geospatial",
+      "notes": "3D digital twin of Earth from satellite imagery"
+    },
+    {
       "name": "Kayrros",
       "url": "https://www.kayrros.com",
       "country": "France",
@@ -643,6 +651,14 @@
       "notes": "Detects document forgery and transaction fraud"
     },
     {
+      "name": "ThreatMark",
+      "url": "https://www.threatmark.com",
+      "country": "Czechia",
+      "country_code": "CZ",
+      "focus": "Fraud",
+      "notes": "Behavioural biometrics against account takeover and scams"
+    },
+    {
       "name": "ComplyAdvantage",
       "url": "https://complyadvantage.com",
       "country": "UK",
@@ -683,12 +699,28 @@
       "notes": "Agentic offensive security and exposure management"
     },
     {
+      "name": "Innovatrics",
+      "url": "https://www.innovatrics.com",
+      "country": "Slovakia",
+      "country_code": "SK",
+      "focus": "Biometrics",
+      "notes": "Fingerprint, face and iris recognition, ABIS platform"
+    },
+    {
       "name": "Shippeo",
       "url": "https://www.shippeo.com",
       "country": "France",
       "country_code": "FR",
       "focus": "Supply chain",
       "notes": "Real-time multimodal transport visibility and ETAs"
+    },
+    {
+      "name": "Prewave",
+      "url": "https://www.prewave.com",
+      "country": "Austria",
+      "country_code": "AT",
+      "focus": "Supply chain risk",
+      "notes": "Monitors supplier networks for disruption and compliance risk"
     },
     {
       "name": "Transmetrics",
@@ -736,7 +768,7 @@
       "country": "UK",
       "country_code": "GB",
       "focus": "Motion capture",
-      "notes": "Markerless motion capture from ordinary video"
+      "notes": "Markerless motion capture, assets bought by Vicon 2026"
     },
     {
       "name": "Didimo",
@@ -745,6 +777,14 @@
       "country_code": "PT",
       "focus": "Digital humans",
       "notes": "Automated 3D avatars and game characters"
+    },
+    {
+      "name": "Ximilar",
+      "url": "https://www.ximilar.com",
+      "country": "Czechia",
+      "country_code": "CZ",
+      "focus": "Computer vision",
+      "notes": "Visual search and custom image recognition models"
     },
     {
       "name": "modl.ai",
@@ -847,8 +887,8 @@
     {
       "name": "Cortecs",
       "url": "https://cortecs.ai",
-      "country": "EU",
-      "country_code": "EU",
+      "country": "Austria",
+      "country_code": "AT",
       "focus": "Inference",
       "notes": "European AI gateway, LLM routing"
     },
