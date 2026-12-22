@@ -166,5 +166,21 @@
     "country_code": "GR",
     "affiliation": "Athena Research Center",
     "focus": "AI, data science and algorithms"
+  },
+  {
+    "name": "EXAI",
+    "url": "https://exai.ee",
+    "country": "Estonia",
+    "country_code": "EE",
+    "affiliation": "University of Tartu",
+    "focus": "Estonian centre of excellence for trustworthy AI"
+  },
+  {
+    "name": "IMCS AI Lab",
+    "url": "https://www.ailab.lv/en/",
+    "country": "Latvia",
+    "country_code": "LV",
+    "affiliation": "University of Latvia",
+    "focus": "Latvian language technology and machine learning"
   }
 ]

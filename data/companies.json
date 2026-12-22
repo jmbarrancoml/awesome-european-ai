@@ -761,6 +761,14 @@
       "country_code": "DE",
       "focus": "Audio",
       "notes": "Real-time speech enhancement for voice AI"
+    },
+    {
+      "name": "Neurotechnology",
+      "url": "https://www.neurotechnology.com",
+      "country": "Lithuania",
+      "country_code": "LT",
+      "focus": "Biometrics",
+      "notes": "Deep learning fingerprint, face and iris identification"
     }
   ],
   "infrastructure": [
@@ -886,7 +894,7 @@
     },
     {
       "name": "Fractile",
-      "url": "https://fractile.ai",
+      "url": "https://fractile.com",
       "country": "UK",
       "country_code": "GB",
       "focus": "Hardware",
@@ -923,6 +931,22 @@
       "country_code": "FI",
       "focus": "Cloud",
       "notes": "GPU cloud with own datacentres, formerly DataCrunch"
+    },
+    {
+      "name": "Oxylabs",
+      "url": "https://oxylabs.io",
+      "country": "Lithuania",
+      "country_code": "LT",
+      "focus": "Web data",
+      "notes": "Public web data collection for AI training"
+    },
+    {
+      "name": "nexos.ai",
+      "url": "https://nexos.ai",
+      "country": "Lithuania",
+      "country_code": "LT",
+      "focus": "Gateway",
+      "notes": "Enterprise AI gateway to over 200 models"
     }
   ],
   "tools": [
@@ -991,14 +1015,6 @@
       "notes": "Enterprise NLP, creators of Haystack"
     },
     {
-      "name": "Rasa",
-      "url": "https://rasa.com",
-      "country": "Germany",
-      "country_code": "DE",
-      "focus": "Chatbots",
-      "notes": "Open source conversational AI"
-    },
-    {
       "name": "LightOn",
       "url": "https://lighton.ai",
       "country": "France",
@@ -1052,7 +1068,7 @@
       "country": "UK",
       "country_code": "GB",
       "focus": "Identity",
-      "notes": "AI identity verification"
+      "notes": "AI identity verification, acquired by Entrust"
     },
     {
       "name": "Mindee",
