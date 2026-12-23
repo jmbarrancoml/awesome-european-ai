@@ -479,6 +479,7 @@ Online communities focused on European AI.
 | [ADRA](https://adr-association.eu) | Website | European AI, data and robotics partnership |
 | [AI Sweden](https://www.ai.se/en) | Website | Swedish national centre for applied AI |
 | [Data Science Society](https://www.datasciencesociety.net) | Website | Bulgarian data science community and datathons |
+| [AI labs of Amsterdam](https://eleven.founden.co/ai-labs-amsterdam) | Website | 24 labs in the city, each with a recent paper or open model |
 
 ---
 
