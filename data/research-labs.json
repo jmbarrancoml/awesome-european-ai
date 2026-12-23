@@ -166,5 +166,29 @@
     "country_code": "GR",
     "affiliation": "Athena Research Center",
     "focus": "AI, data science and algorithms"
+  },
+  {
+    "name": "INESC TEC",
+    "url": "https://www.inesctec.pt",
+    "country": "Portugal",
+    "country_code": "PT",
+    "affiliation": "University of Porto",
+    "focus": "AI and decision support, co-built AMALIA"
+  },
+  {
+    "name": "HUN-REN SZTAKI",
+    "url": "https://sztaki.hun-ren.hu",
+    "country": "Hungary",
+    "country_code": "HU",
+    "affiliation": "HUN-REN",
+    "focus": "Leads Hungary's AI National Laboratory consortium"
+  },
+  {
+    "name": "AIRi@UTCN",
+    "url": "https://airi.utcluj.ro",
+    "country": "Romania",
+    "country_code": "RO",
+    "affiliation": "TU Cluj-Napoca",
+    "focus": "Trustworthy AI, partner in RO AI Factory"
   }
 ]

@@ -723,6 +723,14 @@
       "notes": "Self-driving software for industrial and commercial fleets"
     },
     {
+      "name": "aiMotive",
+      "url": "https://aimotive.com",
+      "country": "Hungary",
+      "country_code": "HU",
+      "focus": "Autonomous driving",
+      "notes": "aiDrive and aiSim stacks, Qualcomm subsidiary since 2026"
+    },
+    {
       "name": "Magnific",
       "url": "https://www.magnific.com",
       "country": "Spain",

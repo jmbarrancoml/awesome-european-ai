@@ -222,5 +222,12 @@
     "country": "France",
     "country_code": "FR",
     "description": "Crowdsourced intrusion prevention and IP reputation"
+  },
+  {
+    "name": "AMALIA",
+    "url": "https://github.com/AMALIA-LLM/AMALIA",
+    "country": "Portugal",
+    "country_code": "PT",
+    "description": "Open 9B LLM for European Portuguese"
   }
 ]

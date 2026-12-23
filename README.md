@@ -138,6 +138,7 @@ Companies applying AI to specific domains.
 | [Einride](https://www.einride.tech) | 🇸🇪 Sweden | Freight | Electric and autonomous freight, Nasdaq listed 2026 |
 | [MOTOR Ai](https://motor-ai.com) | 🇩🇪 Germany | Autonomous driving | Certifiable Level 4 software, approved for German roads |
 | [Oxa](https://oxa.tech) | 🇬🇧 UK | Autonomous driving | Self-driving software for industrial and commercial fleets |
+| [aiMotive](https://aimotive.com) | 🇭🇺 Hungary | Autonomous driving | aiDrive and aiSim stacks, Qualcomm subsidiary since 2026 |
 | [Magnific](https://www.magnific.com) | 🇪🇸 Spain | Creative suite | AI image, video and audio generation, formerly Freepik |
 | [Move AI](https://move.ai) | 🇬🇧 UK | Motion capture | Markerless motion capture from ordinary video |
 | [Didimo](https://www.didimo.co) | 🇵🇹 Portugal | Digital humans | Automated 3D avatars and game characters |
@@ -229,6 +230,9 @@ Academic and corporate research institutions.
 | [INSAIT](https://insait.ai) | 🇧🇬 Bulgaria | Sofia University | Founded with ETH Zurich and EPFL |
 | [CeADAR](https://ceadar.ie) | 🇮🇪 Ireland | UCD | Ireland's national centre for applied AI |
 | [ARCHIMEDES](https://archimedesai.gr) | 🇬🇷 Greece | Athena Research Center | AI, data science and algorithms |
+| [INESC TEC](https://www.inesctec.pt) | 🇵🇹 Portugal | University of Porto | AI and decision support, co-built AMALIA |
+| [HUN-REN SZTAKI](https://sztaki.hun-ren.hu) | 🇭🇺 Hungary | HUN-REN | Leads Hungary's AI National Laboratory consortium |
+| [AIRi@UTCN](https://airi.utcluj.ro) | 🇷🇴 Romania | TU Cluj-Napoca | Trustworthy AI, partner in RO AI Factory |
 
 ---
 
@@ -270,6 +274,7 @@ Notable open source AI projects from European developers or companies.
 | [Rerun](https://github.com/rerun-io/rerun) | 🇸🇪 Sweden | Visualisation and data stack for robotics |
 | [OpenCTI](https://github.com/OpenCTI-Platform/opencti) | 🇫🇷 France | Threat intelligence platform by Filigran |
 | [CrowdSec](https://github.com/crowdsecurity/crowdsec) | 🇫🇷 France | Crowdsourced intrusion prevention and IP reputation |
+| [AMALIA](https://github.com/AMALIA-LLM/AMALIA) | 🇵🇹 Portugal | Open 9B LLM for European Portuguese |
 
 ---
 
