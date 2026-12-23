@@ -245,6 +245,12 @@
       "url": "https://www.datasciencesociety.net",
       "platform": "Website",
       "focus": "Bulgarian data science community and datathons"
+    },
+    {
+      "name": "AI labs of Amsterdam",
+      "url": "https://eleven.founden.co/ai-labs-amsterdam",
+      "platform": "Website",
+      "focus": "24 labs in the city, each with a recent paper or open model"
     }
   ],
   "learning": [
