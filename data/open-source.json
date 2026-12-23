@@ -222,5 +222,12 @@
     "country": "France",
     "country_code": "FR",
     "description": "Crowdsourced intrusion prevention and IP reputation"
+  },
+  {
+    "name": "Olivares AI",
+    "url": "https://github.com/olivaresai/olivares",
+    "country": "Spain",
+    "country_code": "ES",
+    "description": "Self-hosted server for coding agents, confined per session"
   }
 ]
