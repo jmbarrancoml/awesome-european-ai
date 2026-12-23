@@ -270,6 +270,7 @@ Notable open source AI projects from European developers or companies.
 | [Rerun](https://github.com/rerun-io/rerun) | 🇸🇪 Sweden | Visualisation and data stack for robotics |
 | [OpenCTI](https://github.com/OpenCTI-Platform/opencti) | 🇫🇷 France | Threat intelligence platform by Filigran |
 | [CrowdSec](https://github.com/crowdsecurity/crowdsec) | 🇫🇷 France | Crowdsourced intrusion prevention and IP reputation |
+| [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) | 🇫🇷 France | Offline verifier for signed AI measurement records |
 
 ---
 
