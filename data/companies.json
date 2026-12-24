@@ -777,6 +777,14 @@
       "country_code": "DE",
       "focus": "Book writing",
       "notes": "Plans and drafts full manuscripts chapter by chapter"
+    },
+    {
+      "name": "Secufor",
+      "url": "https://secufor.net/",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Video surveillance",
+      "notes": "Noviscan: local face recognition for existing IP cameras"
     }
   ],
   "infrastructure": [

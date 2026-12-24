@@ -145,6 +145,7 @@ Companies applying AI to specific domains.
 | [modl.ai](https://modl.ai) | 🇩🇰 Denmark | Gaming | AI bots for automated game testing |
 | [ai-coustics](https://ai-coustics.com) | 🇩🇪 Germany | Audio | Real-time speech enhancement for voice AI |
 | [ImagineYourBook](https://www.imagineyourbook.com) | 🇩🇪 Germany | Book writing | Plans and drafts full manuscripts chapter by chapter |
+| [Secufor](https://secufor.net/) | 🇫🇷 France | Video surveillance | Noviscan: local face recognition for existing IP cameras |
 
 ### AI infrastructure
 
