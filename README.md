@@ -221,6 +221,7 @@ Companies building AI-powered developer and productivity tools.
 | [YPipe](https://ypipe.com) | 🇩🇪 Germany | Local AI | Local-first neuro-symbolic AI workflow platform by iunera |
 | [NYMPHAR.AI](https://lead-scorer.com) | 🇫🇷 France | Sales | Lead Scorer connects AI agents to B2B prospecting |
 | [Zedar](https://zedar.host) | 🇪🇪 Estonia | Private AI | AI agents on EU servers or on-premise |
+| [Cafe Boon](https://cafeboon.com) | 🇳🇱 Netherlands | AI memory | Keeps AI chat memory in your own cloud storage |
 
 ---
 

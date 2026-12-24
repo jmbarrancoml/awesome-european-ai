@@ -1277,6 +1277,14 @@
       "country_code": "EE",
       "focus": "Private AI",
       "notes": "AI agents on EU servers or on-premise"
+    },
+    {
+      "name": "Cafe Boon",
+      "url": "https://cafeboon.com",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "AI memory",
+      "notes": "Keeps AI chat memory in your own cloud storage"
     }
   ]
 }
