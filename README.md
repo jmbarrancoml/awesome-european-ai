@@ -148,6 +148,92 @@ Companies applying AI to specific domains.
 | [Discontinue](https://discontinue.dev) | 🇦🇹 Austria | Hospitality | AI automation platform for hotels with EU data residency |
 | [MimikFlow](https://mimikflow.com) | 🇫🇷 France | Sales | AI sales prospecting across LinkedIn, email and WhatsApp |
 | [Indaga AI](https://indaga.ai) | 🇳🇱 Netherlands | Genomics | Turns raw DNA files into cited wellness reports |
+| [Textkernel](https://www.textkernel.com) | 🇳🇱 Netherlands | Recruitment | CV parsing and job matching, acquired by Bullhorn |
+| [HrFlow.ai](https://hrflow.ai) | 🇫🇷 France | HR data | APIs for parsing, tagging and matching HR data |
+| [Retorio](https://www.retorio.com) | 🇩🇪 Germany | HR | Behavioural video interviews and AI sales coaching |
+| [bettermarks](https://bettermarks.com) | 🇩🇪 Germany | Education | Adaptive maths courseware for schools |
+| [CENTURY Tech](https://www.century.tech) | 🇬🇧 UK | Education | Personalised learning pathways and teacher analytics |
+| [Infermedica](https://infermedica.com) | 🇵🇱 Poland | Healthcare | Symptom checker and triage APIs for health systems |
+| [Powerful Medical](https://www.powerfulmedical.com) | 🇸🇰 Slovakia | Cardiology | PMcardio reads ECGs for heart attack detection |
+| [Aqemia](https://aqemia.com) | 🇫🇷 France | Drug discovery | Physics-based generative AI for small molecules |
+| [Cradle](https://www.cradle.bio) | 🇳🇱 Netherlands | Protein design | AI protein engineering software for R&D teams |
+| [Basecamp Research](https://basecamp-research.com) | 🇬🇧 UK | Biology | EDEN protein models from biodiversity sampling |
+| [LabGenius](https://labgeniustx.com) | 🇬🇧 UK | Antibodies | EVA platform designs multispecific cancer antibodies |
+| [MVTec](https://www.mvtec.com) | 🇩🇪 Germany | Machine vision | HALCON and MERLIC libraries for industrial inspection |
+| [Scortex](https://scortex.io) | 🇫🇷 France | Manufacturing | Deep learning visual quality control, TRIGO group |
+| [KONUX](https://konux.com) | 🇩🇪 Germany | Rail | Predictive maintenance for railway switches and track |
+| [Braincube](https://braincube.com) | 🇫🇷 France | Manufacturing | Industrial IIoT platform with process optimisation AI |
+| [Covision Lab](https://www.covisionlab.com) | 🇮🇹 Italy | Computer vision | Vision AI lab, Covision Quality inspection software |
+| [Shift Technology](https://www.shift-technology.com) | 🇫🇷 France | Insurance | Claims fraud detection and automated decisioning |
+| [Akur8](https://www.akur8.com) | 🇫🇷 France | Insurance | Pricing and reserving models for actuaries |
+| [FRISS](https://www.friss.com) | 🇳🇱 Netherlands | Insurance | Fraud and risk scoring for P&C insurers |
+| [Qantev](https://www.qantev.com) | 🇫🇷 France | Insurance | Claims automation for health and life insurers |
+| [omni:us](https://omnius.com) | 🇩🇪 Germany | Insurance | Claims document automation, adesso subsidiary since 2026 |
+| [Contentsquare](https://contentsquare.com) | 🇫🇷 France | Experience analytics | Behavioural analytics for websites and apps |
+| [Neurolabs](https://www.neurolabs.ai) | 🇬🇧 UK | Retail vision | Synthetic data image recognition for shelf audits |
+| [Sensei](https://www.sensei.tech) | 🇵🇹 Portugal | Autonomous retail | Checkout-free stores using computer vision |
+| [nPlan](https://www.nplan.io) | 🇬🇧 UK | Construction | Schedule risk forecasting trained on 750,000 project schedules |
+| [oculai](https://oculai.de) | 🇩🇪 Germany | Construction | Crane cameras track site progress by computer vision |
+| [aedifion](https://www.aedifion.com) | 🇩🇪 Germany | Buildings | Cloud platform optimises commercial building HVAC operation |
+| [PriceHubble](https://www.pricehubble.com) | 🇨🇭 Switzerland | Real estate | Property valuation and market analytics in eleven countries |
+| [Akselos](https://akselos.com) | 🇨🇭 Switzerland | Infrastructure | Physics-based digital twins for energy infrastructure integrity |
+| [Polyteia](https://www.polyteia.com) | 🇩🇪 Germany | Public sector | Data platform for German public administrations |
+| [vialytics](https://www.vialytics.com) | 🇩🇪 Germany | Public sector | Smartphone-based road condition assessment for municipalities |
+| [ZeroNorth](https://zeronorth.com) | 🇩🇰 Denmark | Shipping | Voyage optimisation and emissions reduction for commercial fleets |
+| [DeepSea Technologies](https://www.deepsea.ai) | 🇬🇷 Greece | Shipping | Vessel performance AI, Nabtesco majority shareholder since 2023 |
+| [Spinergie](https://www.spinergie.com) | 🇫🇷 France | Maritime | Fleet analytics for offshore wind and bulk shipping |
+| [Portchain](https://portchain.com) | 🇩🇰 Denmark | Shipping | Berth and crane planning, StormGeo owned |
+| [Awake.AI](https://www.awake.ai) | 🇫🇮 Finland | Ports | Smart port platform with vessel arrival predictions |
+| [PhysicsX](https://www.physicsx.ai) | 🇬🇧 UK | Simulation | Large Physics Models for industrial engineering |
+| [Neural Concept](https://www.neuralconcept.com) | 🇨🇭 Switzerland | Simulation | CAD-native design copilots, EPFL spin-off |
+| [Synera](https://www.synera.ai) | 🇩🇪 Germany | Engineering automation | Agentic AI across CAx engineering workflows |
+| [Neurotechnology](https://neurotechnology.com) | 🇱🇹 Lithuania | Biometrics | Fingerprint, face and iris identification since 1990 |
+| [LuxAI](https://luxai.com) | 🇱🇺 Luxembourg | Assistive robotics | QTrobot for autism therapy and special needs education |
+| [aiMotive](https://aimotive.com) | 🇭🇺 Hungary | Autonomous driving | aiDrive and aiSim stacks, Qualcomm subsidiary since 2026 |
+| [Hypatos](https://www.hypatos.ai) | 🇩🇪 Germany | Document AI | Financial document processing inside ERP workflows |
+| [Konfuzio](https://konfuzio.com) | 🇩🇪 Germany | Document AI | Self-hosted document extraction for regulated industries |
+| [Supertext](https://www.supertext.com) | 🇨🇭 Switzerland | Translation | AI translation, merged with UZH spin-off Textshuttle |
+| [I-care](https://www.icareweb.com) | 🇧🇪 Belgium | Maintenance | Predictive maintenance with its own industrial sensors |
+| [Prewave](https://www.prewave.com) | 🇦🇹 Austria | Supply chain | Risk and ESG monitoring across supplier networks |
+| [Blackshark.ai](https://blackshark.ai) | 🇦🇹 Austria | Geospatial | 3D digital twins of Earth from satellite imagery |
+| [Sportradar](https://sportradar.com) | 🇨🇭 Switzerland | Sports data | Match data and integrity services for leagues |
+| [Veo Technologies](https://www.veo.com) | 🇩🇰 Denmark | Sports video | Autonomous cameras record and analyse team sport |
+| [Spiideo](https://www.spiideo.com) | 🇸🇪 Sweden | Sports video | Automated camera production and AI highlights |
+| [SkillCorner](https://skillcorner.com) | 🇫🇷 France | Tracking data | Player tracking extracted from single-camera footage |
+| [KINEXON Sports](https://kinexon-sports.com) | 🇩🇪 Germany | Athlete tracking | Centimetre-accurate positioning for over 400 teams |
+| [Neuraspace](https://www.neuraspace.com) | 🇵🇹 Portugal | Space traffic | Collision avoidance for over 600 satellites |
+| [Vyoma](https://www.vyoma.space) | 🇩🇪 Germany | Space awareness | Space-based sensors track debris from orbit |
+| [OKAPI:Orbits](https://www.okapiorbits.space) | 🇩🇪 Germany | Space traffic | Conjunction risk and manoeuvre planning software |
+| [Aldoria](https://www.aldoria.com) | 🇫🇷 France | Space awareness | Optical station network tracking satellites and debris |
+| [Spaceflux](https://spaceflux.io) | 🇬🇧 UK | Space awareness | Cortex platform tracks satellites and debris optically |
+| [Helvia](https://helvia.ai) | 🇬🇷 Greece | AI agents | No-code platform for generative customer service agents |
+| [Arkensight](https://www.arkensight.com) | 🇭🇷 Croatia | Computer vision | Detects asset damage from CCTV, drone and satellite imagery |
+| [Gladia](https://www.gladia.io) | 🇫🇷 France | Speech | Real-time speech-to-text API, acquired by OVHcloud |
+| [Respeecher](https://www.respeecher.com) | 🇺🇦 Ukraine | Voice AI | Speech-to-speech voice cloning for film and games |
+| [Net AI](https://netai.tech) | 🇬🇧 UK | Telecom | Traffic analytics that cut radio access network energy |
+| [Signapse](https://www.signapse.ai) | 🇬🇧 UK | Accessibility | Generative sign language translation for transport announcements |
+| [capito](https://www.capito.eu) | 🇦🇹 Austria | Accessibility | Simplifies text into easy-to-understand language levels |
+| [Mimi Hearing Technologies](https://mimi.io) | 🇩🇪 Germany | Audio | Hearing tests and sound personalisation for consumer devices |
+| [Amberscript](https://www.amberscript.com) | 🇳🇱 Netherlands | Speech | Transcription and subtitling in more than 80 languages |
+| [Everseen](https://everseen.com) | 🇮🇪 Ireland | Retail | Vision AI for checkout loss prevention |
+| [NestAI](https://www.nestai.com) | 🇫🇮 Finland | Defence | NestOS autonomy layer for unmanned vehicles |
+| [Aiforia](https://www.aiforia.com) | 🇫🇮 Finland | Pathology | CE-IVD deep learning image analysis for labs |
+| [Teton.ai](https://teton.ai) | 🇩🇰 Denmark | Healthcare | Computer vision monitoring for wards and care homes |
+| [Auve Tech](https://www.auve.tech) | 🇪🇪 Estonia | Autonomous vehicles | Level 4 shuttles for last-mile transport |
+| [Entrix](https://www.entrixenergy.com) | 🇩🇪 Germany | Energy trading | AI battery optimisation across European power markets |
+| [Capalo AI](https://capaloai.com) | 🇫🇮 Finland | Energy | Virtual power plant for battery storage trading |
+| [Sympower](https://sympower.net) | 🇳🇱 Netherlands | Grid flexibility | Aggregates industrial demand response for grid operators |
+| [xFarm Technologies](https://www.xfarm.ag) | 🇨🇭 Switzerland | Agriculture | Farm management with geospatial crop analytics |
+| [Agrivi](https://www.agrivi.com) | 🇭🇷 Croatia | Agriculture | Farm management and crop disease detection |
+| [Aikido Security](https://www.aikido.dev) | 🇧🇪 Belgium | Cybersecurity | Developer-first scanning with AI AutoFix pull requests |
+| [Miðeind](https://mideind.is) | 🇮🇸 Iceland | Language technology | Icelandic NLP, translation models and the Embla assistant |
+| [DTE](https://www.dte.ai) | 🇮🇸 Iceland | Metals | Real-time molten metal analysis in aluminium smelters |
+| [Zvook](https://www.zvook.tech) | 🇺🇦 Ukraine | Defence | Passive acoustic sensors that detect drones and missiles |
+| [Marble](https://www.checkmarble.com) | 🇫🇷 France | Financial crime | Self-hosted fraud and AML decision engine |
+| [Bits](https://www.bits.bi) | 🇸🇪 Sweden | Compliance | Onboarding, KYB and AML workflows for fintechs |
+| [Salv](https://salv.com) | 🇪🇪 Estonia | Financial crime | Cross-bank AML screening and information sharing |
+| [Fourthline](https://www.fourthline.com) | 🇳🇱 Netherlands | Identity | Identity verification and compliance, merged with Veridas |
+| [ANYbotics](https://anybotics.com) | 🇨🇭 Switzerland | Robotics | Legged ANYmal robots for industrial inspection |
 
 ### AI infrastructure
 

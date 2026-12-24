@@ -801,6 +801,694 @@
       "country_code": "NL",
       "focus": "Genomics",
       "notes": "Turns raw DNA files into cited wellness reports"
+    },
+    {
+      "name": "Textkernel",
+      "url": "https://www.textkernel.com",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Recruitment",
+      "notes": "CV parsing and job matching, acquired by Bullhorn"
+    },
+    {
+      "name": "HrFlow.ai",
+      "url": "https://hrflow.ai",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "HR data",
+      "notes": "APIs for parsing, tagging and matching HR data"
+    },
+    {
+      "name": "Retorio",
+      "url": "https://www.retorio.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "HR",
+      "notes": "Behavioural video interviews and AI sales coaching"
+    },
+    {
+      "name": "bettermarks",
+      "url": "https://bettermarks.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Education",
+      "notes": "Adaptive maths courseware for schools"
+    },
+    {
+      "name": "CENTURY Tech",
+      "url": "https://www.century.tech",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Education",
+      "notes": "Personalised learning pathways and teacher analytics"
+    },
+    {
+      "name": "Infermedica",
+      "url": "https://infermedica.com",
+      "country": "Poland",
+      "country_code": "PL",
+      "focus": "Healthcare",
+      "notes": "Symptom checker and triage APIs for health systems"
+    },
+    {
+      "name": "Powerful Medical",
+      "url": "https://www.powerfulmedical.com",
+      "country": "Slovakia",
+      "country_code": "SK",
+      "focus": "Cardiology",
+      "notes": "PMcardio reads ECGs for heart attack detection"
+    },
+    {
+      "name": "Aqemia",
+      "url": "https://aqemia.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Drug discovery",
+      "notes": "Physics-based generative AI for small molecules"
+    },
+    {
+      "name": "Cradle",
+      "url": "https://www.cradle.bio",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Protein design",
+      "notes": "AI protein engineering software for R&D teams"
+    },
+    {
+      "name": "Basecamp Research",
+      "url": "https://basecamp-research.com",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Biology",
+      "notes": "EDEN protein models from biodiversity sampling"
+    },
+    {
+      "name": "LabGenius",
+      "url": "https://labgeniustx.com",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Antibodies",
+      "notes": "EVA platform designs multispecific cancer antibodies"
+    },
+    {
+      "name": "MVTec",
+      "url": "https://www.mvtec.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Machine vision",
+      "notes": "HALCON and MERLIC libraries for industrial inspection"
+    },
+    {
+      "name": "Scortex",
+      "url": "https://scortex.io",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Manufacturing",
+      "notes": "Deep learning visual quality control, TRIGO group"
+    },
+    {
+      "name": "KONUX",
+      "url": "https://konux.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Rail",
+      "notes": "Predictive maintenance for railway switches and track"
+    },
+    {
+      "name": "Braincube",
+      "url": "https://braincube.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Manufacturing",
+      "notes": "Industrial IIoT platform with process optimisation AI"
+    },
+    {
+      "name": "Covision Lab",
+      "url": "https://www.covisionlab.com",
+      "country": "Italy",
+      "country_code": "IT",
+      "focus": "Computer vision",
+      "notes": "Vision AI lab, Covision Quality inspection software"
+    },
+    {
+      "name": "Shift Technology",
+      "url": "https://www.shift-technology.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Insurance",
+      "notes": "Claims fraud detection and automated decisioning"
+    },
+    {
+      "name": "Akur8",
+      "url": "https://www.akur8.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Insurance",
+      "notes": "Pricing and reserving models for actuaries"
+    },
+    {
+      "name": "FRISS",
+      "url": "https://www.friss.com",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Insurance",
+      "notes": "Fraud and risk scoring for P&C insurers"
+    },
+    {
+      "name": "Qantev",
+      "url": "https://www.qantev.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Insurance",
+      "notes": "Claims automation for health and life insurers"
+    },
+    {
+      "name": "omni:us",
+      "url": "https://omnius.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Insurance",
+      "notes": "Claims document automation, adesso subsidiary since 2026"
+    },
+    {
+      "name": "Contentsquare",
+      "url": "https://contentsquare.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Experience analytics",
+      "notes": "Behavioural analytics for websites and apps"
+    },
+    {
+      "name": "Neurolabs",
+      "url": "https://www.neurolabs.ai",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Retail vision",
+      "notes": "Synthetic data image recognition for shelf audits"
+    },
+    {
+      "name": "Sensei",
+      "url": "https://www.sensei.tech",
+      "country": "Portugal",
+      "country_code": "PT",
+      "focus": "Autonomous retail",
+      "notes": "Checkout-free stores using computer vision"
+    },
+    {
+      "name": "nPlan",
+      "url": "https://www.nplan.io",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Construction",
+      "notes": "Schedule risk forecasting trained on 750,000 project schedules"
+    },
+    {
+      "name": "oculai",
+      "url": "https://oculai.de",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Construction",
+      "notes": "Crane cameras track site progress by computer vision"
+    },
+    {
+      "name": "aedifion",
+      "url": "https://www.aedifion.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Buildings",
+      "notes": "Cloud platform optimises commercial building HVAC operation"
+    },
+    {
+      "name": "PriceHubble",
+      "url": "https://www.pricehubble.com",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "focus": "Real estate",
+      "notes": "Property valuation and market analytics in eleven countries"
+    },
+    {
+      "name": "Akselos",
+      "url": "https://akselos.com",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "focus": "Infrastructure",
+      "notes": "Physics-based digital twins for energy infrastructure integrity"
+    },
+    {
+      "name": "Polyteia",
+      "url": "https://www.polyteia.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Public sector",
+      "notes": "Data platform for German public administrations"
+    },
+    {
+      "name": "vialytics",
+      "url": "https://www.vialytics.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Public sector",
+      "notes": "Smartphone-based road condition assessment for municipalities"
+    },
+    {
+      "name": "ZeroNorth",
+      "url": "https://zeronorth.com",
+      "country": "Denmark",
+      "country_code": "DK",
+      "focus": "Shipping",
+      "notes": "Voyage optimisation and emissions reduction for commercial fleets"
+    },
+    {
+      "name": "DeepSea Technologies",
+      "url": "https://www.deepsea.ai",
+      "country": "Greece",
+      "country_code": "GR",
+      "focus": "Shipping",
+      "notes": "Vessel performance AI, Nabtesco majority shareholder since 2023"
+    },
+    {
+      "name": "Spinergie",
+      "url": "https://www.spinergie.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Maritime",
+      "notes": "Fleet analytics for offshore wind and bulk shipping"
+    },
+    {
+      "name": "Portchain",
+      "url": "https://portchain.com",
+      "country": "Denmark",
+      "country_code": "DK",
+      "focus": "Shipping",
+      "notes": "Berth and crane planning, StormGeo owned"
+    },
+    {
+      "name": "Awake.AI",
+      "url": "https://www.awake.ai",
+      "country": "Finland",
+      "country_code": "FI",
+      "focus": "Ports",
+      "notes": "Smart port platform with vessel arrival predictions"
+    },
+    {
+      "name": "PhysicsX",
+      "url": "https://www.physicsx.ai",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Simulation",
+      "notes": "Large Physics Models for industrial engineering"
+    },
+    {
+      "name": "Neural Concept",
+      "url": "https://www.neuralconcept.com",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "focus": "Simulation",
+      "notes": "CAD-native design copilots, EPFL spin-off"
+    },
+    {
+      "name": "Synera",
+      "url": "https://www.synera.ai",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Engineering automation",
+      "notes": "Agentic AI across CAx engineering workflows"
+    },
+    {
+      "name": "Neurotechnology",
+      "url": "https://neurotechnology.com",
+      "country": "Lithuania",
+      "country_code": "LT",
+      "focus": "Biometrics",
+      "notes": "Fingerprint, face and iris identification since 1990"
+    },
+    {
+      "name": "LuxAI",
+      "url": "https://luxai.com",
+      "country": "Luxembourg",
+      "country_code": "LU",
+      "focus": "Assistive robotics",
+      "notes": "QTrobot for autism therapy and special needs education"
+    },
+    {
+      "name": "aiMotive",
+      "url": "https://aimotive.com",
+      "country": "Hungary",
+      "country_code": "HU",
+      "focus": "Autonomous driving",
+      "notes": "aiDrive and aiSim stacks, Qualcomm subsidiary since 2026"
+    },
+    {
+      "name": "Hypatos",
+      "url": "https://www.hypatos.ai",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Document AI",
+      "notes": "Financial document processing inside ERP workflows"
+    },
+    {
+      "name": "Konfuzio",
+      "url": "https://konfuzio.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Document AI",
+      "notes": "Self-hosted document extraction for regulated industries"
+    },
+    {
+      "name": "Supertext",
+      "url": "https://www.supertext.com",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "focus": "Translation",
+      "notes": "AI translation, merged with UZH spin-off Textshuttle"
+    },
+    {
+      "name": "I-care",
+      "url": "https://www.icareweb.com",
+      "country": "Belgium",
+      "country_code": "BE",
+      "focus": "Maintenance",
+      "notes": "Predictive maintenance with its own industrial sensors"
+    },
+    {
+      "name": "Prewave",
+      "url": "https://www.prewave.com",
+      "country": "Austria",
+      "country_code": "AT",
+      "focus": "Supply chain",
+      "notes": "Risk and ESG monitoring across supplier networks"
+    },
+    {
+      "name": "Blackshark.ai",
+      "url": "https://blackshark.ai",
+      "country": "Austria",
+      "country_code": "AT",
+      "focus": "Geospatial",
+      "notes": "3D digital twins of Earth from satellite imagery"
+    },
+    {
+      "name": "Sportradar",
+      "url": "https://sportradar.com",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "focus": "Sports data",
+      "notes": "Match data and integrity services for leagues"
+    },
+    {
+      "name": "Veo Technologies",
+      "url": "https://www.veo.com",
+      "country": "Denmark",
+      "country_code": "DK",
+      "focus": "Sports video",
+      "notes": "Autonomous cameras record and analyse team sport"
+    },
+    {
+      "name": "Spiideo",
+      "url": "https://www.spiideo.com",
+      "country": "Sweden",
+      "country_code": "SE",
+      "focus": "Sports video",
+      "notes": "Automated camera production and AI highlights"
+    },
+    {
+      "name": "SkillCorner",
+      "url": "https://skillcorner.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Tracking data",
+      "notes": "Player tracking extracted from single-camera footage"
+    },
+    {
+      "name": "KINEXON Sports",
+      "url": "https://kinexon-sports.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Athlete tracking",
+      "notes": "Centimetre-accurate positioning for over 400 teams"
+    },
+    {
+      "name": "Neuraspace",
+      "url": "https://www.neuraspace.com",
+      "country": "Portugal",
+      "country_code": "PT",
+      "focus": "Space traffic",
+      "notes": "Collision avoidance for over 600 satellites"
+    },
+    {
+      "name": "Vyoma",
+      "url": "https://www.vyoma.space",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Space awareness",
+      "notes": "Space-based sensors track debris from orbit"
+    },
+    {
+      "name": "OKAPI:Orbits",
+      "url": "https://www.okapiorbits.space",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Space traffic",
+      "notes": "Conjunction risk and manoeuvre planning software"
+    },
+    {
+      "name": "Aldoria",
+      "url": "https://www.aldoria.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Space awareness",
+      "notes": "Optical station network tracking satellites and debris"
+    },
+    {
+      "name": "Spaceflux",
+      "url": "https://spaceflux.io",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Space awareness",
+      "notes": "Cortex platform tracks satellites and debris optically"
+    },
+    {
+      "name": "Helvia",
+      "url": "https://helvia.ai",
+      "country": "Greece",
+      "country_code": "GR",
+      "focus": "AI agents",
+      "notes": "No-code platform for generative customer service agents"
+    },
+    {
+      "name": "Arkensight",
+      "url": "https://www.arkensight.com",
+      "country": "Croatia",
+      "country_code": "HR",
+      "focus": "Computer vision",
+      "notes": "Detects asset damage from CCTV, drone and satellite imagery"
+    },
+    {
+      "name": "Gladia",
+      "url": "https://www.gladia.io",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Speech",
+      "notes": "Real-time speech-to-text API, acquired by OVHcloud"
+    },
+    {
+      "name": "Respeecher",
+      "url": "https://www.respeecher.com",
+      "country": "Ukraine",
+      "country_code": "UA",
+      "focus": "Voice AI",
+      "notes": "Speech-to-speech voice cloning for film and games"
+    },
+    {
+      "name": "Net AI",
+      "url": "https://netai.tech",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Telecom",
+      "notes": "Traffic analytics that cut radio access network energy"
+    },
+    {
+      "name": "Signapse",
+      "url": "https://www.signapse.ai",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Accessibility",
+      "notes": "Generative sign language translation for transport announcements"
+    },
+    {
+      "name": "capito",
+      "url": "https://www.capito.eu",
+      "country": "Austria",
+      "country_code": "AT",
+      "focus": "Accessibility",
+      "notes": "Simplifies text into easy-to-understand language levels"
+    },
+    {
+      "name": "Mimi Hearing Technologies",
+      "url": "https://mimi.io",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Audio",
+      "notes": "Hearing tests and sound personalisation for consumer devices"
+    },
+    {
+      "name": "Amberscript",
+      "url": "https://www.amberscript.com",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Speech",
+      "notes": "Transcription and subtitling in more than 80 languages"
+    },
+    {
+      "name": "Everseen",
+      "url": "https://everseen.com",
+      "country": "Ireland",
+      "country_code": "IE",
+      "focus": "Retail",
+      "notes": "Vision AI for checkout loss prevention"
+    },
+    {
+      "name": "NestAI",
+      "url": "https://www.nestai.com",
+      "country": "Finland",
+      "country_code": "FI",
+      "focus": "Defence",
+      "notes": "NestOS autonomy layer for unmanned vehicles"
+    },
+    {
+      "name": "Aiforia",
+      "url": "https://www.aiforia.com",
+      "country": "Finland",
+      "country_code": "FI",
+      "focus": "Pathology",
+      "notes": "CE-IVD deep learning image analysis for labs"
+    },
+    {
+      "name": "Teton.ai",
+      "url": "https://teton.ai",
+      "country": "Denmark",
+      "country_code": "DK",
+      "focus": "Healthcare",
+      "notes": "Computer vision monitoring for wards and care homes"
+    },
+    {
+      "name": "Auve Tech",
+      "url": "https://www.auve.tech",
+      "country": "Estonia",
+      "country_code": "EE",
+      "focus": "Autonomous vehicles",
+      "notes": "Level 4 shuttles for last-mile transport"
+    },
+    {
+      "name": "Entrix",
+      "url": "https://www.entrixenergy.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Energy trading",
+      "notes": "AI battery optimisation across European power markets"
+    },
+    {
+      "name": "Capalo AI",
+      "url": "https://capaloai.com",
+      "country": "Finland",
+      "country_code": "FI",
+      "focus": "Energy",
+      "notes": "Virtual power plant for battery storage trading"
+    },
+    {
+      "name": "Sympower",
+      "url": "https://sympower.net",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Grid flexibility",
+      "notes": "Aggregates industrial demand response for grid operators"
+    },
+    {
+      "name": "xFarm Technologies",
+      "url": "https://www.xfarm.ag",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "focus": "Agriculture",
+      "notes": "Farm management with geospatial crop analytics"
+    },
+    {
+      "name": "Agrivi",
+      "url": "https://www.agrivi.com",
+      "country": "Croatia",
+      "country_code": "HR",
+      "focus": "Agriculture",
+      "notes": "Farm management and crop disease detection"
+    },
+    {
+      "name": "Aikido Security",
+      "url": "https://www.aikido.dev",
+      "country": "Belgium",
+      "country_code": "BE",
+      "focus": "Cybersecurity",
+      "notes": "Developer-first scanning with AI AutoFix pull requests"
+    },
+    {
+      "name": "Miðeind",
+      "url": "https://mideind.is",
+      "country": "Iceland",
+      "country_code": "IS",
+      "focus": "Language technology",
+      "notes": "Icelandic NLP, translation models and the Embla assistant"
+    },
+    {
+      "name": "DTE",
+      "url": "https://www.dte.ai",
+      "country": "Iceland",
+      "country_code": "IS",
+      "focus": "Metals",
+      "notes": "Real-time molten metal analysis in aluminium smelters"
+    },
+    {
+      "name": "Zvook",
+      "url": "https://www.zvook.tech",
+      "country": "Ukraine",
+      "country_code": "UA",
+      "focus": "Defence",
+      "notes": "Passive acoustic sensors that detect drones and missiles"
+    },
+    {
+      "name": "Marble",
+      "url": "https://www.checkmarble.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Financial crime",
+      "notes": "Self-hosted fraud and AML decision engine"
+    },
+    {
+      "name": "Bits",
+      "url": "https://www.bits.bi",
+      "country": "Sweden",
+      "country_code": "SE",
+      "focus": "Compliance",
+      "notes": "Onboarding, KYB and AML workflows for fintechs"
+    },
+    {
+      "name": "Salv",
+      "url": "https://salv.com",
+      "country": "Estonia",
+      "country_code": "EE",
+      "focus": "Financial crime",
+      "notes": "Cross-bank AML screening and information sharing"
+    },
+    {
+      "name": "Fourthline",
+      "url": "https://www.fourthline.com",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Identity",
+      "notes": "Identity verification and compliance, merged with Veridas"
+    },
+    {
+      "name": "ANYbotics",
+      "url": "https://anybotics.com",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "focus": "Robotics",
+      "notes": "Legged ANYmal robots for industrial inspection"
     }
   ],
   "infrastructure": [
