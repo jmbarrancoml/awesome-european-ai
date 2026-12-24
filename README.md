@@ -234,6 +234,99 @@ Companies applying AI to specific domains.
 | [Salv](https://salv.com) | 🇪🇪 Estonia | Financial crime | Cross-bank AML screening and information sharing |
 | [Fourthline](https://www.fourthline.com) | 🇳🇱 Netherlands | Identity | Identity verification and compliance, merged with Veridas |
 | [ANYbotics](https://anybotics.com) | 🇨🇭 Switzerland | Robotics | Legged ANYmal robots for industrial inspection |
+| [Agile Robots](https://www.agile-robots.com) | 🇩🇪 Germany | Robotics | Force-controlled robot arms and vision systems |
+| [Exotec](https://www.exotec.com) | 🇫🇷 France | Warehouse robotics | Skypod robots for warehouse order picking |
+| [Dexory](https://www.dexory.com) | 🇬🇧 UK | Warehouse robotics | Inventory-scanning robots and digital twin |
+| [Sekoia.io](https://www.sekoia.io) | 🇫🇷 France | Cybersecurity | AI-driven XDR and cyber threat intelligence |
+| [HarfangLab](https://harfanglab.io) | 🇫🇷 France | Cybersecurity | Endpoint detection and response, BSI certified |
+| [SoSafe](https://sosafe-awareness.com) | 🇩🇪 Germany | Cybersecurity | Phishing simulation and human risk management |
+| [Overstory](https://www.overstory.com) | 🇳🇱 Netherlands | Earth observation | Satellite vegetation analytics for power grids |
+| [Mitiga Solutions](https://www.mitigasolutions.com) | 🇪🇸 Spain | Climate risk | EarthScan physical climate risk modelling |
+| [Vay](https://vay.io) | 🇩🇪 Germany | Teledriving | Remote human drivers deliver and retrieve rental cars |
+| [Embotech](https://embotech.ai) | 🇨🇭 Switzerland | Autonomous driving | TÜV-certified Level 4 for industrial logistics |
+| [Smart Eye](https://smarteye.se) | 🇸🇪 Sweden | Driver monitoring | Eye-tracking driver monitoring in production vehicles |
+| [Ethon](https://www.ethon.com) | 🇨🇭 Switzerland | Manufacturing | Defect detection and process analytics, formerly EthonAI |
+| [Luminovo](https://luminovo.com) | 🇩🇪 Germany | Electronics | Quoting and sourcing automation for PCB manufacturers |
+| [Flexciton](https://flexciton.com) | 🇬🇧 UK | Semiconductors | Autonomous production scheduling for wafer fabs |
+| [Mindpeak](https://www.mindpeak.ai) | 🇩🇪 Germany | Pathology | CE-IVD scoring software for breast cancer pathology |
+| [ScreenPoint Medical](https://screenpoint-medical.com) | 🇳🇱 Netherlands | Breast imaging | Transpara reads screening mammograms |
+| [deepc](https://www.deepc.ai) | 🇩🇪 Germany | Radiology | deepcOS, vendor-neutral platform for imaging AI |
+| [Tandem Health](https://tandemhealth.ai) | 🇸🇪 Sweden | Healthcare | MDR Class IIa AI scribe for clinicians |
+| [hyperexponential](https://www.hyperexponential.com) | 🇬🇧 UK | Insurance | Pricing software for insurers, acquired by Guidewire |
+| [Artificial Labs](https://artificial.io) | 🇬🇧 UK | Insurance | Digital broking and underwriting for the London market |
+| [Luigi's Box](https://www.luigisbox.com) | 🇸🇰 Slovakia | Retail | E-commerce search, recommendations and analytics |
+| [Nextail](https://nextail.co) | 🇪🇸 Spain | Retail | Merchandise planning and allocation for fashion |
+| [7Learnings](https://7learnings.com) | 🇩🇪 Germany | Retail | Predictive pricing for retailers and brands |
+| [Voicemod](https://www.voicemod.net) | 🇪🇸 Spain | Voice AI | Real-time voice changer and soundboard |
+| [AIVA](https://www.aiva.ai) | 🇱🇺 Luxembourg | Music | AI composition for film, games and advertising |
+| [Klangio](https://klang.io) | 🇩🇪 Germany | Music | Audio to sheet music and MIDI transcription |
+| [Cyanite](https://cyanite.ai) | 🇩🇪 Germany | Music | AI tagging and search for music catalogues |
+| [Endel](https://endel.io) | 🇩🇪 Germany | Audio | Adaptive soundscapes for focus and sleep |
+| [Altrove](https://altrove.ai) | 🇫🇷 France | Materials | Rare-earth-free magnetic materials designed by AI |
+| [Dunia Innovations](https://dunia.ai) | 🇩🇪 Germany | Materials | Self-driving labs for catalyst and battery materials |
+| [alqem](https://alqem.ai) | 🇩🇪 Germany | Materials | Discovery engine built on the Alexandria database |
+| [Chemify](https://chemify.io) | 🇬🇧 UK | Chemistry | Robotic synthesis of AI-designed molecules, Glasgow |
+| [Lithosquare](https://lithosquare.com) | 🇫🇷 France | Geology | Geology AI for copper, lithium and nickel exploration |
+| [Monumental](https://monumental.co) | 🇳🇱 Netherlands | Construction robotics | Autonomous bricklaying robots for building sites |
+| [Gravis Robotics](https://gravisrobotics.com) | 🇨🇭 Switzerland | Heavy machinery | Retrofit autonomy for excavators, ETH Zurich spin-off |
+| [NavVis](https://www.navvis.com) | 🇩🇪 Germany | Spatial data | Scanners and digital twins for factories and buildings |
+| [PlanRadar](https://www.planradar.com) | 🇦🇹 Austria | Site documentation | AI agents and 360° construction documentation |
+| [Toqua](https://toqua.ai) | 🇧🇪 Belgium | Maritime | Physics-informed ship performance models |
+| [OpenAirlines](https://openairlines.com) | 🇫🇷 France | Aviation | SkyBreathe fuel efficiency analytics for airlines |
+| [Assaia](https://www.assaia.com) | 🇨🇭 Switzerland | Aviation | Computer vision for aircraft turnaround monitoring |
+| [Knowunity](https://knowunity.com) | 🇩🇪 Germany | Education | AI study companion for school students |
+| [fobizz](https://fobizz.com) | 🇩🇪 Germany | Education | AI tools and training for teachers |
+| [Lingvist](https://lingvist.com) | 🇪🇪 Estonia | Education | Adaptive vocabulary learning in 15 languages |
+| [Turing College](https://www.turingcollege.com) | 🇱🇹 Lithuania | Education | AI-personalised data and AI courses |
+| [Didask](https://www.didask.com) | 🇫🇷 France | Education | Cognitive-science e-learning with AI assistant |
+| [TechWolf](https://www.techwolf.ai) | 🇧🇪 Belgium | HR | Skills intelligence from work data, acquired by SAP |
+| [Zivid](https://www.zivid.com) | 🇳🇴 Norway | Machine vision | 3D colour cameras and motion planning for picking robots |
+| [Moments Lab](https://momentslab.com) | 🇫🇷 France | Media archives | AI indexing and search for video archives |
+| [Limecraft](https://www.limecraft.com) | 🇧🇪 Belgium | Broadcast | AI subtitling and production workflow for broadcasters |
+| [United Robots](https://unitedrobots.ai) | 🇸🇪 Sweden | News automation | Automated local news text from structured data |
+| [smartocto](https://smartocto.com) | 🇳🇱 Netherlands | Editorial analytics | Content performance analytics and predictions for newsrooms |
+| [Twipe](https://www.twipemobile.com) | 🇧🇪 Belgium | Publishing | Reader personalisation for digital newspaper editions |
+| [RELEX Solutions](https://www.relexsolutions.com) | 🇫🇮 Finland | Supply chain | Retail demand forecasting and replenishment |
+| [Keelvar](https://www.keelvar.com) | 🇮🇪 Ireland | Procurement | Autonomous sourcing and bid optimisation |
+| [Flowlity](https://www.flowlity.com) | 🇫🇷 France | Supply chain | AI demand and inventory planning |
+| [Allonic](https://allonic.co) | 🇭🇺 Hungary | Robotics | Automated manufacturing of robot bodies |
+| [Farseer](https://www.farseer.com) | 🇭🇷 Croatia | Financial planning | AI-native budgeting, forecasting and reporting |
+| [inploi](https://www.inploi.com) | 🇬🇧 UK | HR | AI agents for high-volume hiring |
+| [Smartex](https://smartex.ai) | 🇵🇹 Portugal | Textiles | Real-time fabric defect detection for knitting mills |
+| [.lumen](https://www.dotlumen.com) | 🇷🇴 Romania | Accessibility | CE-certified guidance glasses for blind users |
+| [MeetGeek](https://meetgeek.ai) | 🇷🇴 Romania | Meetings | Meeting recording, transcription and summaries |
+| [Harmattan AI](https://www.harmattan.ai) | 🇫🇷 France | Defence | Autonomous ISR and strike drones, electronic warfare |
+| [TYTAN Technologies](https://www.tytan-technologies.com) | 🇩🇪 Germany | Defence | METIS interceptor drones for counter-UAS defence |
+| [Alpine Eagle](https://alpineeagle.com) | 🇩🇪 Germany | Defence | Sentinel airborne counter-drone detection and interception |
+| [Nordic Air Defence](https://www.nordicairdefence.com) | 🇸🇪 Sweden | Defence | Kreuger explosive-free interceptors for urban areas |
+| [Isomorphic Labs](https://www.isomorphiclabs.com) | 🇬🇧 UK | Drug design | AI drug design engine, Alphabet-owned |
+| [Fonoa](https://www.fonoa.com) | 🇮🇪 Ireland | Tax | AI agents for global indirect tax compliance |
+| [Taxy.io](https://www.taxy.io) | 🇩🇪 Germany | Tax | AI tax assistant for advisory firms, Visma owned |
+| [Pennylane](https://www.pennylane.com) | 🇫🇷 France | Accounting | Automated bookkeeping with AI copilot for advisers |
+| [Silverfin](https://silverfin.com) | 🇧🇪 Belgium | Accounting | Cloud compliance for accountancy firms, Visma owned |
+| [Xelix](https://xelix.com) | 🇬🇧 UK | Accounts payable | AI controls for payment errors and fraud |
+| [enspired](https://www.enspired-trading.com) | 🇦🇹 Austria | Energy trading | AI trading for batteries on short-term power markets |
+| [Dexter Energy](https://dexterenergy.ai) | 🇳🇱 Netherlands | Energy trading | Forecasting and trade optimisation for renewables and batteries |
+| [envelio](https://envelio.com) | 🇩🇪 Germany | Grid planning | Distribution grid planning platform, E.ON owned |
+| [eAgronom](https://www.eagronom.com) | 🇪🇪 Estonia | Agriculture | Farm software and soil carbon credits |
+| [LegalFly](https://www.legalfly.com) | 🇧🇪 Belgium | Legal | AI for in-house legal, compliance and procurement teams |
+| [Brightflag](https://brightflag.com) | 🇮🇪 Ireland | Legal | Legal spend and matter management, Wolters Kluwer since 2025 |
+| [Lexroom](https://www.lexroom.ai) | 🇮🇹 Italy | Legal | Legal research for civil law jurisdictions |
+| [Cognigy](https://www.cognigy.com) | 🇩🇪 Germany | Conversational AI | Enterprise voice and chat agents, acquired by NiCE |
+| [GovRadar](https://www.govradar.net) | 🇩🇪 Germany | Public procurement | Drafts public tender documents, statewide licence in NRW |
+| [Citymind](https://www.citymind.tech) | 🇨🇿 Czechia | Citizen services | AI agents for municipal websites and helplines |
+| [Repodo](https://www.repodo.com) | 🇩🇰 Denmark | Audit | AI-native audit firm for small businesses |
+| [Innovatrics](https://www.innovatrics.com) | 🇸🇰 Slovakia | Biometrics | Fingerprint and face recognition for national ID systems |
+| [ICEYE](https://www.iceye.com) | 🇫🇮 Finland | Earth observation | SAR satellite constellation and flood analytics |
+| [SatVu](https://www.satellitevu.com) | 🇬🇧 UK | Earth observation | Thermal imaging satellites for activity intelligence |
+| [Picterra](https://picterra.ai) | 🇨🇭 Switzerland | Earth observation | No-code platform for geospatial machine learning models |
+| [askEarth](https://ask.earth) | 🇨🇭 Switzerland | Geospatial AI | Agentic search over satellite and geospatial data |
+| [Napier AI](https://www.napier.ai) | 🇬🇧 UK | Financial crime | AML transaction monitoring and screening for banks |
+| [Strise](https://strise.ai) | 🇳🇴 Norway | Financial crime | AI-native AML and KYB automation |
+| [WithSecure](https://www.withsecure.com) | 🇫🇮 Finland | Cybersecurity | Elements platform with Luminen GenAI assistant |
+| [guardsix](https://guardsix.com) | 🇩🇰 Denmark | Cybersecurity | SIEM, NDR and SOAR platform, formerly Logpoint |
+| [Tines](https://www.tines.com) | 🇮🇪 Ireland | Security automation | No-code workflow automation for security teams |
+| [Kili Technology](https://kili-technology.com) | 🇫🇷 France | Data labelling | Annotation and LLM evaluation for enterprises |
 
 ### AI infrastructure
 
