@@ -116,6 +116,11 @@ Companies applying AI to specific domains.
 | [Oxipit](https://oxipit.ai) | 🇱🇹 Lithuania | Radiology | First CE-marked autonomous chest X-ray AI |
 | [Turbine](https://turbine.ai) | 🇭🇺 Hungary | Drug discovery | Simulated cell models for virtual experiments |
 | [DoMore Diagnostics](https://www.domorediagnostics.com) | 🇳🇴 Norway | Pathology | Histotype Px predicts colorectal cancer outcomes |
+| [Brainomix](https://www.brainomix.com) | 🇬🇧 UK | Stroke imaging | e-Stroke and e-Lung analysis, Oxford spin-out |
+| [ScreenPoint Medical](https://screenpoint-medical.com) | 🇳🇱 Netherlands | Mammography | Transpara breast screening AI, Radboudumc spin-off |
+| [deepc](https://deepc.ai) | 🇩🇪 Germany | Radiology | deepcOS vendor-neutral platform for imaging AI |
+| [Idoven](https://idoven.ai) | 🇪🇸 Spain | Cardiology | Willem AI-ECG platform, CE-marked Class IIa |
+| [Infermedica](https://infermedica.com) | 🇵🇱 Poland | Triage | Symptom checker and triage for health services |
 | [CuspAI](https://cusp.ai) | 🇬🇧 UK | Materials | Search engine for new materials, Cambridge |
 | [Jua](https://jua.ai) | 🇨🇭 Switzerland | Weather | EPT-2 physics model for energy forecasting |
 | [TWAICE](https://www.twaice.com) | 🇩🇪 Germany | Batteries | Predictive analytics for grid storage and EVs |

@@ -547,6 +547,46 @@
       "notes": "Histotype Px predicts colorectal cancer outcomes"
     },
     {
+      "name": "Brainomix",
+      "url": "https://www.brainomix.com",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Stroke imaging",
+      "notes": "e-Stroke and e-Lung analysis, Oxford spin-out"
+    },
+    {
+      "name": "ScreenPoint Medical",
+      "url": "https://screenpoint-medical.com",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Mammography",
+      "notes": "Transpara breast screening AI, Radboudumc spin-off"
+    },
+    {
+      "name": "deepc",
+      "url": "https://deepc.ai",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Radiology",
+      "notes": "deepcOS vendor-neutral platform for imaging AI"
+    },
+    {
+      "name": "Idoven",
+      "url": "https://idoven.ai",
+      "country": "Spain",
+      "country_code": "ES",
+      "focus": "Cardiology",
+      "notes": "Willem AI-ECG platform, CE-marked Class IIa"
+    },
+    {
+      "name": "Infermedica",
+      "url": "https://infermedica.com",
+      "country": "Poland",
+      "country_code": "PL",
+      "focus": "Triage",
+      "notes": "Symptom checker and triage for health services"
+    },
+    {
       "name": "CuspAI",
       "url": "https://cusp.ai",
       "country": "UK",
