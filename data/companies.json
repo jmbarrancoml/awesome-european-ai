@@ -219,6 +219,14 @@
       "notes": "Facial recognition for banking/KYC"
     },
     {
+      "name": "secuveri",
+      "url": "https://secuveri.com",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "focus": "Identity verification",
+      "notes": "Document, NFC chip, face and liveness checks via API, own models, data stored in the EU"
+    },
+    {
       "name": "Photoroom",
       "url": "https://photoroom.com",
       "country": "France",
