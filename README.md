@@ -146,6 +146,7 @@ Companies applying AI to specific domains.
 | [ai-coustics](https://ai-coustics.com) | 🇩🇪 Germany | Audio | Real-time speech enhancement for voice AI |
 | [ImagineYourBook](https://www.imagineyourbook.com) | 🇩🇪 Germany | Book writing | Plans and drafts full manuscripts chapter by chapter |
 | [Secufor](https://secufor.net/) | 🇫🇷 France | Video surveillance | Noviscan: local face recognition for existing IP cameras |
+| [Discontinue](https://discontinue.dev) | 🇦🇹 Austria | Hospitality / Agents | AI automation platform for hotels with EU data residency |
 
 ### AI infrastructure
 
