@@ -53,7 +53,7 @@
     "url": "https://github.com/docling-project/docling",
     "country": "Switzerland",
     "country_code": "CH",
-    "description": "Document parsing"
+    "description": "Document parsing from IBM Research Zurich"
   },
   {
     "name": "Rasa Open Source",
@@ -63,11 +63,11 @@
     "description": "Conversational AI framework, now in maintenance mode"
   },
   {
-    "name": "OpenNMT",
-    "url": "https://github.com/OpenNMT/OpenNMT-py",
+    "name": "Eole",
+    "url": "https://github.com/eole-nlp/eole",
     "country": "France",
     "country_code": "FR",
-    "description": "Neural machine translation, succeeded by Eole"
+    "description": "Machine translation and LLM toolkit, succeeds OpenNMT-py"
   },
   {
     "name": "Sentence Transformers",
@@ -123,7 +123,7 @@
     "url": "https://github.com/langfuse/langfuse",
     "country": "Germany",
     "country_code": "DE",
-    "description": "LLM observability and evaluation"
+    "description": "LLM observability and evaluation, owned by ClickHouse"
   },
   {
     "name": "Giskard",
@@ -172,7 +172,7 @@
     "url": "https://opengpt-x.de",
     "country": "Germany",
     "country_code": "DE",
-    "description": "OpenGPT-X model for the 24 EU languages"
+    "description": "OpenGPT-X model for 24 EU languages, project ended 2025"
   },
   {
     "name": "Salamandra",

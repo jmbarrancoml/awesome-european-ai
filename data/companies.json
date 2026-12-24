@@ -199,8 +199,8 @@
       "url": "https://sherpa.ai",
       "country": "Spain",
       "country_code": "ES",
-      "focus": "Assistants",
-      "notes": "Predictive AI assistant, federated learning"
+      "focus": "Federated learning",
+      "notes": "Trains shared models without moving the data"
     },
     {
       "name": "FacePhi",
@@ -328,7 +328,7 @@
       "country": "France",
       "country_code": "FR",
       "focus": "Biotech",
-      "notes": "AI for drug discovery and diagnostics"
+      "notes": "AI for drug discovery, diagnostics spun out as Waiv"
     },
     {
       "name": "Corti",
@@ -528,7 +528,7 @@
       "country": "Lithuania",
       "country_code": "LT",
       "focus": "Radiology",
-      "notes": "First CE-marked autonomous chest X-ray AI"
+      "notes": "First CE-marked autonomous chest X-ray AI, acquired by Sectra"
     },
     {
       "name": "Turbine",
@@ -600,7 +600,7 @@
       "country": "UK",
       "country_code": "GB",
       "focus": "Robotics",
-      "notes": "HMND 01 humanoids, Europe's first robotics unicorn"
+      "notes": "HMND 01 humanoid robots"
     },
     {
       "name": "Flexion Robotics",
@@ -712,7 +712,7 @@
       "country": "Germany",
       "country_code": "DE",
       "focus": "Autonomous driving",
-      "notes": "Certifiable Level 4 software, approved for German roads"
+      "notes": "Certifiable Level 4 software, KBA test permit to 2028"
     },
     {
       "name": "Oxa",
@@ -895,8 +895,8 @@
     {
       "name": "Cortecs",
       "url": "https://cortecs.ai",
-      "country": "EU",
-      "country_code": "EU",
+      "country": "Austria",
+      "country_code": "AT",
       "focus": "Inference",
       "notes": "European AI gateway, LLM routing"
     },
@@ -938,7 +938,7 @@
       "country": "Netherlands",
       "country_code": "NL",
       "focus": "Hardware",
-      "notes": "Europa edge inference chips, €211M raised"
+      "notes": "Europa edge inference chips"
     },
     {
       "name": "Innatera",
@@ -957,12 +957,12 @@
       "notes": "3D memcapacitive chips for on-device inference"
     },
     {
-      "name": "SpiNNcloud",
-      "url": "https://spinncloud.com",
+      "name": "Sparxity",
+      "url": "https://www.sparxity.ai",
       "country": "Germany",
       "country_code": "DE",
       "focus": "Hardware",
-      "notes": "SpiNNaker2 neuromorphic supercomputers"
+      "notes": "SpiNNaker2 sparse-native systems, formerly SpiNNcloud"
     },
     {
       "name": "Fractile",
@@ -1052,7 +1052,7 @@
       "country": "Germany",
       "country_code": "DE",
       "focus": "Embeddings",
-      "notes": "Multimodal AI, neural search"
+      "notes": "Multimodal AI and neural search, owned by Elastic"
     },
     {
       "name": "Lovable",
@@ -1115,8 +1115,8 @@
       "url": "https://dust.tt",
       "country": "France",
       "country_code": "FR",
-      "focus": "LLM connectors",
-      "notes": "Connect LLMs to internal data (Notion, Slack)"
+      "focus": "AI agents",
+      "notes": "Shared agent workspace over internal company data"
     },
     {
       "name": "Parloa",
