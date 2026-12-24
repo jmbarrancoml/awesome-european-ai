@@ -207,6 +207,7 @@ Companies building AI-powered developer and productivity tools.
 | [Langfuse](https://langfuse.com) | 🇩🇪 Germany | LLM observability | Open source tracing, owned by ClickHouse |
 | [LatticeFlow AI](https://latticeflow.ai) | 🇨🇭 Switzerland | AI governance | EU AI Act evaluation, creators of COMPL-AI |
 | [Ginta](https://ginta.app) | 🇱🇹 Lithuania | Website builder | AI website builder for small businesses, with an MCP server for Claude and ChatGPT |
+| [YPipe](https://ypipe.com) | 🇩🇪 Germany | Local AI | Local-first neuro-symbolic AI workflow platform by iunera |
 
 ---
 
