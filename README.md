@@ -184,6 +184,37 @@ Companies building infrastructure for AI workloads.
 | [Gcore](https://gcore.com) | 🇱🇺 Luxembourg | Cloud | GPU cloud, content delivery and serverless inference |
 | [Vora Compute](https://voracompute.com) | 🇩🇰 Denmark | Inference | Flat-rate OpenAI-compatible API, EU GPUs, prompts not stored |
 | [NEOXIS](https://neoxis.ai) | 🇧🇬 Bulgaria | Cloud | Dedicated GPU servers hosted near Sofia |
+| [Flower Labs](https://flower.ai) | 🇩🇪 Germany | Federated learning | Maintains the Flower federated learning framework |
+| [Apheris](https://www.apheris.com) | 🇩🇪 Germany | Federated computing | Federated learning for life sciences data networks |
+| [Decentriq](https://www.decentriq.com) | 🇨🇭 Switzerland | Confidential computing | Data clean rooms for regulated industries |
+| [Tune Insight](https://tuneinsight.com) | 🇨🇭 Switzerland | Federated analytics | EPFL spin-off, federated analytics across Swiss university hospitals |
+| [Vespa.ai](https://vespa.ai) | 🇳🇴 Norway | Vector search | Search and ranking engine, spun out of Yahoo |
+| [Openchip](https://openchip.com) | 🇪🇸 Spain | Hardware | BER10 RISC-V processor, BSC and GTD spin-off |
+| [Synthara](https://synthara.ai) | 🇨🇭 Switzerland | Hardware | ComputeRAM in-memory computing for embedded AI |
+| [Neurobus](https://neurobus.ai) | 🇫🇷 France | Hardware | Neuromorphic sensor fusion for counter-drone systems |
+| [Ubitium](https://www.ubitium.com) | 🇩🇪 Germany | Hardware | Universal RISC-V processor for embedded workloads |
+| [Mixedbread](https://www.mixedbread.com) | 🇩🇪 Germany | Embeddings | Open source embedding and reranking models |
+| [Memgraph](https://memgraph.com) | 🇬🇧 UK | Graph database | In-memory graph database for GraphRAG pipelines |
+| [atNorth](https://www.atnorth.com) | 🇮🇸 Iceland | Datacentres | Nordic AI and HPC sites, CPP and Equinix owned |
+| [Edgeless Systems](https://www.edgeless.systems) | 🇩🇪 Germany | Confidential computing | Privatemode encrypted inference, open source Contrast runtime |
+| [nexos.ai](https://nexos.ai) | 🇱🇹 Lithuania | Gateway | Enterprise AI gateway to over 200 models |
+| [Arago](https://arago.inc) | 🇫🇷 France | Hardware | Optics-based processors and servers for AI inference |
+| [Euclyd](https://www.euclyd.ai) | 🇳🇱 Netherlands | Hardware | CRAFTWERK system-in-package for AI inference |
+| [Salience Labs](https://www.saliencelabs.ai) | 🇬🇧 UK | Hardware | All-optical circuit switches for AI datacentres |
+| [TensorX](https://tensorx.ai) | 🇮🇪 Ireland | Inference | Private inference on dedicated GPUs, Dublin and Helsinki |
+| [iPronics](https://ipronics.com) | 🇪🇸 Spain | Photonics | Programmable optical networking for AI data centres |
+| [Qutwo](https://www.qutwo.com) | 🇫🇮 Finland | Compute | Orchestration layer for classical, hybrid and quantum AI |
+| [enclaive](https://www.enclaive.io) | 🇩🇪 Germany | Confidential computing | Multi-cloud confidential VMs and GPU enclaves |
+| [Photon Bridge](https://www.photonbridge.com) | 🇳🇱 Netherlands | Hardware | Multi-wavelength laser sources for AI data centres |
+| [Vertical Compute](https://www.verticalcompute.com) | 🇧🇪 Belgium | Hardware | Vertical memory stacked on logic, imec spin-off |
+| [Barbara](https://www.barbara.tech) | 🇪🇸 Spain | Edge AI | Runs AI on industrial hardware without cloud |
+| [Semidynamics](https://semidynamics.com) | 🇪🇸 Spain | Hardware | RISC-V chips and systems for AI inference |
+| [Prophesee](https://prophesee.ai) | 🇫🇷 France | Hardware | Event-based vision sensors for edge AI |
+| [Lumai](https://lumai.ai) | 🇬🇧 UK | Hardware | 3D optical inference accelerators, Oxford spinout |
+| [Oriole Networks](https://oriolenetworks.com) | 🇬🇧 UK | Networking | Photonic fabric linking AI accelerators, UCL spinout |
+| [Graphwise](https://graphwise.ai) | 🇧🇬 Bulgaria | Knowledge graphs | GraphDB and PoolParty, formerly Ontotext, majority Oakley-owned |
+| [CrateDB](https://cratedb.com) | 🇦🇹 Austria | Database | Real-time analytics with vector search, Liechtenstein holding since 2026 |
+| [Oxylabs](https://oxylabs.io) | 🇱🇹 Lithuania | Web data | Public web data collection for AI training |
 
 ### AI tools
 
@@ -216,6 +247,33 @@ Companies building AI-powered developer and productivity tools.
 | [NYMPHAR.AI](https://lead-scorer.com) | 🇫🇷 France | Sales | Lead Scorer connects AI agents to B2B prospecting |
 | [Zedar](https://zedar.host) | 🇪🇪 Estonia | Private AI | AI agents on EU servers or on-premise |
 | [Cafe Boon](https://cafeboon.com) | 🇳🇱 Netherlands | AI memory | Keeps AI chat memory in your own cloud storage |
+| [Saidot](https://www.saidot.ai) | 🇫🇮 Finland | AI governance | Governance and audit trails for enterprise AI agents |
+| [Mindgard](https://mindgard.ai) | 🇬🇧 UK | AI security | Automated red teaming for AI models and agents |
+| [Prolific](https://www.prolific.com) | 🇬🇧 UK | Human data | Vetted participants for AI evaluation and annotation |
+| [Modulos](https://www.modulos.ai) | 🇨🇭 Switzerland | AI governance | ISO 42001 certified AI governance platform |
+| [Zeta Alpha](https://www.zeta-alpha.com) | 🇳🇱 Netherlands | Enterprise search | Neural search and RAG for R&D teams |
+| [Lettria](https://www.lettria.com) | 🇫🇷 France | Documents | GraphRAG document intelligence for regulated industries |
+| [JetBrains](https://www.jetbrains.com) | 🇳🇱 Netherlands | Coding agents | Junie IDE agent and Mellum open-weight code model |
+| [Codacy](https://www.codacy.com) | 🇵🇹 Portugal | Code quality | AI code review and guardrails for generated code |
+| [Sourcery](https://sourcery.ai) | 🇬🇧 UK | Code review | AI review of pull requests |
+| [brighter AI](https://brighter.ai) | 🇩🇪 Germany | Anonymisation | Video redaction of faces and plates, acquired by Milestone |
+| [Apify](https://apify.com) | 🇨🇿 Czechia | Web data | Scraping and automation platform for AI agents |
+| [Deeploy](https://deeploy.ai) | 🇳🇱 Netherlands | AI governance | Model governance, explainability and drift monitoring |
+| [Galtea](https://galtea.ai) | 🇪🇸 Spain | Evaluation | Agent testing and EU AI Act checks, BSC spin-off |
+| [UMNAI](https://www.umnai.com) | 🇲🇹 Malta | Explainable AI | Neuro-symbolic models built for auditable decisions |
+| [Iris.ai](https://iris.ai) | 🇳🇴 Norway | Agentic RAG | Orchestrates and evaluates enterprise RAG workflows |
+| [Tekst](https://www.tekst.com) | 🇧🇪 Belgium | Back office | Automates quotes, orders and claims from inbound text |
+| [Anyline](https://anyline.com) | 🇦🇹 Austria | Scanning | On-device OCR for IDs, meters and tyres |
+| [Embedl](https://www.embedl.com) | 🇸🇪 Sweden | Edge AI | Model optimisation for embedded hardware |
+| [Naaia](https://naaia.ai) | 🇫🇷 France | AI governance | AI Act compliance registry and risk tracking |
+| [QuantPi](https://quantpi.com) | 🇩🇪 Germany | AI testing | Model testing from CISPA, TÜV SÜD partner lab |
+| [Syntho](https://syntho.ai) | 🇳🇱 Netherlands | Synthetic data | Privacy-safe test data, bought MOSTLY AI assets |
+| [Aindo](https://aindo.com) | 🇮🇹 Italy | Synthetic data | SyDAi platform for clinical evidence, SISSA spin-out |
+| [Octopize](https://www.octopize.io) | 🇫🇷 France | Anonymisation | Avatar method for anonymised health data |
+| [Synthesized](https://synthesized.io) | 🇬🇧 UK | Test data | Test data automation for banks and insurers |
+| [CodeScene](https://codescene.com) | 🇸🇪 Sweden | Code health | Code health analysis with AI refactoring |
+| [Diffblue](https://www.diffblue.com) | 🇬🇧 UK | Test generation | Autonomous Java and Python unit tests, Oxford spin-out |
+| [Tessl](https://tessl.io) | 🇬🇧 UK | Spec-driven coding | Skills registry and agentic code review |
 
 ---
 

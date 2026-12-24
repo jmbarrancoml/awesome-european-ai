@@ -1035,6 +1035,254 @@
       "country_code": "BG",
       "focus": "Cloud",
       "notes": "Dedicated GPU servers hosted near Sofia"
+    },
+    {
+      "name": "Flower Labs",
+      "url": "https://flower.ai",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Federated learning",
+      "notes": "Maintains the Flower federated learning framework"
+    },
+    {
+      "name": "Apheris",
+      "url": "https://www.apheris.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Federated computing",
+      "notes": "Federated learning for life sciences data networks"
+    },
+    {
+      "name": "Decentriq",
+      "url": "https://www.decentriq.com",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "focus": "Confidential computing",
+      "notes": "Data clean rooms for regulated industries"
+    },
+    {
+      "name": "Tune Insight",
+      "url": "https://tuneinsight.com",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "focus": "Federated analytics",
+      "notes": "EPFL spin-off, federated analytics across Swiss university hospitals"
+    },
+    {
+      "name": "Vespa.ai",
+      "url": "https://vespa.ai",
+      "country": "Norway",
+      "country_code": "NO",
+      "focus": "Vector search",
+      "notes": "Search and ranking engine, spun out of Yahoo"
+    },
+    {
+      "name": "Openchip",
+      "url": "https://openchip.com",
+      "country": "Spain",
+      "country_code": "ES",
+      "focus": "Hardware",
+      "notes": "BER10 RISC-V processor, BSC and GTD spin-off"
+    },
+    {
+      "name": "Synthara",
+      "url": "https://synthara.ai",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "focus": "Hardware",
+      "notes": "ComputeRAM in-memory computing for embedded AI"
+    },
+    {
+      "name": "Neurobus",
+      "url": "https://neurobus.ai",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Hardware",
+      "notes": "Neuromorphic sensor fusion for counter-drone systems"
+    },
+    {
+      "name": "Ubitium",
+      "url": "https://www.ubitium.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Hardware",
+      "notes": "Universal RISC-V processor for embedded workloads"
+    },
+    {
+      "name": "Mixedbread",
+      "url": "https://www.mixedbread.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Embeddings",
+      "notes": "Open source embedding and reranking models"
+    },
+    {
+      "name": "Memgraph",
+      "url": "https://memgraph.com",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Graph database",
+      "notes": "In-memory graph database for GraphRAG pipelines"
+    },
+    {
+      "name": "atNorth",
+      "url": "https://www.atnorth.com",
+      "country": "Iceland",
+      "country_code": "IS",
+      "focus": "Datacentres",
+      "notes": "Nordic AI and HPC sites, CPP and Equinix owned"
+    },
+    {
+      "name": "Edgeless Systems",
+      "url": "https://www.edgeless.systems",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Confidential computing",
+      "notes": "Privatemode encrypted inference, open source Contrast runtime"
+    },
+    {
+      "name": "nexos.ai",
+      "url": "https://nexos.ai",
+      "country": "Lithuania",
+      "country_code": "LT",
+      "focus": "Gateway",
+      "notes": "Enterprise AI gateway to over 200 models"
+    },
+    {
+      "name": "Arago",
+      "url": "https://arago.inc",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Hardware",
+      "notes": "Optics-based processors and servers for AI inference"
+    },
+    {
+      "name": "Euclyd",
+      "url": "https://www.euclyd.ai",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Hardware",
+      "notes": "CRAFTWERK system-in-package for AI inference"
+    },
+    {
+      "name": "Salience Labs",
+      "url": "https://www.saliencelabs.ai",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Hardware",
+      "notes": "All-optical circuit switches for AI datacentres"
+    },
+    {
+      "name": "TensorX",
+      "url": "https://tensorx.ai",
+      "country": "Ireland",
+      "country_code": "IE",
+      "focus": "Inference",
+      "notes": "Private inference on dedicated GPUs, Dublin and Helsinki"
+    },
+    {
+      "name": "iPronics",
+      "url": "https://ipronics.com",
+      "country": "Spain",
+      "country_code": "ES",
+      "focus": "Photonics",
+      "notes": "Programmable optical networking for AI data centres"
+    },
+    {
+      "name": "Qutwo",
+      "url": "https://www.qutwo.com",
+      "country": "Finland",
+      "country_code": "FI",
+      "focus": "Compute",
+      "notes": "Orchestration layer for classical, hybrid and quantum AI"
+    },
+    {
+      "name": "enclaive",
+      "url": "https://www.enclaive.io",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Confidential computing",
+      "notes": "Multi-cloud confidential VMs and GPU enclaves"
+    },
+    {
+      "name": "Photon Bridge",
+      "url": "https://www.photonbridge.com",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Hardware",
+      "notes": "Multi-wavelength laser sources for AI data centres"
+    },
+    {
+      "name": "Vertical Compute",
+      "url": "https://www.verticalcompute.com",
+      "country": "Belgium",
+      "country_code": "BE",
+      "focus": "Hardware",
+      "notes": "Vertical memory stacked on logic, imec spin-off"
+    },
+    {
+      "name": "Barbara",
+      "url": "https://www.barbara.tech",
+      "country": "Spain",
+      "country_code": "ES",
+      "focus": "Edge AI",
+      "notes": "Runs AI on industrial hardware without cloud"
+    },
+    {
+      "name": "Semidynamics",
+      "url": "https://semidynamics.com",
+      "country": "Spain",
+      "country_code": "ES",
+      "focus": "Hardware",
+      "notes": "RISC-V chips and systems for AI inference"
+    },
+    {
+      "name": "Prophesee",
+      "url": "https://prophesee.ai",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Hardware",
+      "notes": "Event-based vision sensors for edge AI"
+    },
+    {
+      "name": "Lumai",
+      "url": "https://lumai.ai",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Hardware",
+      "notes": "3D optical inference accelerators, Oxford spinout"
+    },
+    {
+      "name": "Oriole Networks",
+      "url": "https://oriolenetworks.com",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Networking",
+      "notes": "Photonic fabric linking AI accelerators, UCL spinout"
+    },
+    {
+      "name": "Graphwise",
+      "url": "https://graphwise.ai",
+      "country": "Bulgaria",
+      "country_code": "BG",
+      "focus": "Knowledge graphs",
+      "notes": "GraphDB and PoolParty, formerly Ontotext, majority Oakley-owned"
+    },
+    {
+      "name": "CrateDB",
+      "url": "https://cratedb.com",
+      "country": "Austria",
+      "country_code": "AT",
+      "focus": "Database",
+      "notes": "Real-time analytics with vector search, Liechtenstein holding since 2026"
+    },
+    {
+      "name": "Oxylabs",
+      "url": "https://oxylabs.io",
+      "country": "Lithuania",
+      "country_code": "LT",
+      "focus": "Web data",
+      "notes": "Public web data collection for AI training"
     }
   ],
   "tools": [
@@ -1237,6 +1485,222 @@
       "country_code": "NL",
       "focus": "AI memory",
       "notes": "Keeps AI chat memory in your own cloud storage"
+    },
+    {
+      "name": "Saidot",
+      "url": "https://www.saidot.ai",
+      "country": "Finland",
+      "country_code": "FI",
+      "focus": "AI governance",
+      "notes": "Governance and audit trails for enterprise AI agents"
+    },
+    {
+      "name": "Mindgard",
+      "url": "https://mindgard.ai",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "AI security",
+      "notes": "Automated red teaming for AI models and agents"
+    },
+    {
+      "name": "Prolific",
+      "url": "https://www.prolific.com",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Human data",
+      "notes": "Vetted participants for AI evaluation and annotation"
+    },
+    {
+      "name": "Modulos",
+      "url": "https://www.modulos.ai",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "focus": "AI governance",
+      "notes": "ISO 42001 certified AI governance platform"
+    },
+    {
+      "name": "Zeta Alpha",
+      "url": "https://www.zeta-alpha.com",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Enterprise search",
+      "notes": "Neural search and RAG for R&D teams"
+    },
+    {
+      "name": "Lettria",
+      "url": "https://www.lettria.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Documents",
+      "notes": "GraphRAG document intelligence for regulated industries"
+    },
+    {
+      "name": "JetBrains",
+      "url": "https://www.jetbrains.com",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Coding agents",
+      "notes": "Junie IDE agent and Mellum open-weight code model"
+    },
+    {
+      "name": "Codacy",
+      "url": "https://www.codacy.com",
+      "country": "Portugal",
+      "country_code": "PT",
+      "focus": "Code quality",
+      "notes": "AI code review and guardrails for generated code"
+    },
+    {
+      "name": "Sourcery",
+      "url": "https://sourcery.ai",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Code review",
+      "notes": "AI review of pull requests"
+    },
+    {
+      "name": "brighter AI",
+      "url": "https://brighter.ai",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Anonymisation",
+      "notes": "Video redaction of faces and plates, acquired by Milestone"
+    },
+    {
+      "name": "Apify",
+      "url": "https://apify.com",
+      "country": "Czechia",
+      "country_code": "CZ",
+      "focus": "Web data",
+      "notes": "Scraping and automation platform for AI agents"
+    },
+    {
+      "name": "Deeploy",
+      "url": "https://deeploy.ai",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "AI governance",
+      "notes": "Model governance, explainability and drift monitoring"
+    },
+    {
+      "name": "Galtea",
+      "url": "https://galtea.ai",
+      "country": "Spain",
+      "country_code": "ES",
+      "focus": "Evaluation",
+      "notes": "Agent testing and EU AI Act checks, BSC spin-off"
+    },
+    {
+      "name": "UMNAI",
+      "url": "https://www.umnai.com",
+      "country": "Malta",
+      "country_code": "MT",
+      "focus": "Explainable AI",
+      "notes": "Neuro-symbolic models built for auditable decisions"
+    },
+    {
+      "name": "Iris.ai",
+      "url": "https://iris.ai",
+      "country": "Norway",
+      "country_code": "NO",
+      "focus": "Agentic RAG",
+      "notes": "Orchestrates and evaluates enterprise RAG workflows"
+    },
+    {
+      "name": "Tekst",
+      "url": "https://www.tekst.com",
+      "country": "Belgium",
+      "country_code": "BE",
+      "focus": "Back office",
+      "notes": "Automates quotes, orders and claims from inbound text"
+    },
+    {
+      "name": "Anyline",
+      "url": "https://anyline.com",
+      "country": "Austria",
+      "country_code": "AT",
+      "focus": "Scanning",
+      "notes": "On-device OCR for IDs, meters and tyres"
+    },
+    {
+      "name": "Embedl",
+      "url": "https://www.embedl.com",
+      "country": "Sweden",
+      "country_code": "SE",
+      "focus": "Edge AI",
+      "notes": "Model optimisation for embedded hardware"
+    },
+    {
+      "name": "Naaia",
+      "url": "https://naaia.ai",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "AI governance",
+      "notes": "AI Act compliance registry and risk tracking"
+    },
+    {
+      "name": "QuantPi",
+      "url": "https://quantpi.com",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "AI testing",
+      "notes": "Model testing from CISPA, TÜV SÜD partner lab"
+    },
+    {
+      "name": "Syntho",
+      "url": "https://syntho.ai",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Synthetic data",
+      "notes": "Privacy-safe test data, bought MOSTLY AI assets"
+    },
+    {
+      "name": "Aindo",
+      "url": "https://aindo.com",
+      "country": "Italy",
+      "country_code": "IT",
+      "focus": "Synthetic data",
+      "notes": "SyDAi platform for clinical evidence, SISSA spin-out"
+    },
+    {
+      "name": "Octopize",
+      "url": "https://www.octopize.io",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Anonymisation",
+      "notes": "Avatar method for anonymised health data"
+    },
+    {
+      "name": "Synthesized",
+      "url": "https://synthesized.io",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Test data",
+      "notes": "Test data automation for banks and insurers"
+    },
+    {
+      "name": "CodeScene",
+      "url": "https://codescene.com",
+      "country": "Sweden",
+      "country_code": "SE",
+      "focus": "Code health",
+      "notes": "Code health analysis with AI refactoring"
+    },
+    {
+      "name": "Diffblue",
+      "url": "https://www.diffblue.com",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Test generation",
+      "notes": "Autonomous Java and Python unit tests, Oxford spin-out"
+    },
+    {
+      "name": "Tessl",
+      "url": "https://tessl.io",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Spec-driven coding",
+      "notes": "Skills registry and agentic code review"
     }
   ]
 }
