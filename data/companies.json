@@ -747,14 +747,6 @@
       "notes": "AI book studio for Amazon KDP print and Kindle"
     },
     {
-      "name": "Move AI",
-      "url": "https://move.ai",
-      "country": "UK",
-      "country_code": "GB",
-      "focus": "Motion capture",
-      "notes": "Markerless motion capture from ordinary video"
-    },
-    {
       "name": "Didimo",
       "url": "https://www.didimo.co",
       "country": "Portugal",
@@ -1103,14 +1095,6 @@
       "notes": "ML pipeline automation"
     },
     {
-      "name": "Superwise",
-      "url": "https://superwise.ai",
-      "country": "Israel/EU",
-      "country_code": "IL/EU",
-      "focus": "ML monitoring",
-      "notes": "Model observability platform"
-    },
-    {
       "name": "Deepset",
       "url": "https://deepset.ai",
       "country": "Germany",
@@ -1175,28 +1159,12 @@
       "notes": "Text-to-speech, voice cloning"
     },
     {
-      "name": "Onfido",
-      "url": "https://onfido.com",
-      "country": "UK",
-      "country_code": "GB",
-      "focus": "Identity",
-      "notes": "AI identity verification"
-    },
-    {
       "name": "Mindee",
       "url": "https://mindee.com",
       "country": "France",
       "country_code": "FR",
       "focus": "Documents",
       "notes": "AI document parsing API"
-    },
-    {
-      "name": "Rossum",
-      "url": "https://rossum.ai",
-      "country": "Czechia",
-      "country_code": "CZ",
-      "focus": "Documents",
-      "notes": "AI document processing, acquired by Coupa"
     },
     {
       "name": "n8n",
