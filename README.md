@@ -304,6 +304,35 @@ Academic and corporate research institutions.
 | [INSAIT](https://insait.ai) | 🇧🇬 Bulgaria | Sofia University | Founded with ETH Zurich and EPFL |
 | [CeADAR](https://ceadar.ie) | 🇮🇪 Ireland | UCD | Ireland's national centre for applied AI |
 | [ARCHIMEDES](https://archimedesai.gr) | 🇬🇷 Greece | Athena Research Center | AI, data science and algorithms |
+| [IRCAI](https://ircai.org) | 🇸🇮 Slovenia | UNESCO / Jožef Stefan Institute | UNESCO category 2 centre, AI for the SDGs |
+| [Institute for AI of Serbia](https://ivi.ac.rs) | 🇷🇸 Serbia | Government | National AI institute, research and commercialisation |
+| [NorwAI](https://www.ntnu.edu/norwai) | 🇳🇴 Norway | NTNU | National AI innovation centre, Norwegian language models |
+| [imec](https://www.imec-int.com) | 🇧🇪 Belgium | Flemish Government | Nanoelectronics and AI chip research |
+| [AIT](https://www.ait.ac.at) | 🇦🇹 Austria | Government | Austria's largest RTO, co-leads AI Factory Austria |
+| [AI Security Institute](https://www.aisi.gov.uk) | 🇬🇧 UK | Government | Frontier model testing, renamed from AI Safety Institute |
+| [UCU Machine Learning Lab](https://apps.ucu.edu.ua/en/mllab/) | 🇺🇦 Ukraine | Ukrainian Catholic University | Computer vision, medical imaging and navigation |
+| [ECMWF](https://www.ecmwf.int) | 🇪🇺 EU | Intergovernmental | AIFS machine learning weather forecasting |
+| [ESA Φ-lab](https://philab.esa.int) | 🇪🇺 EU | ESA | AI for Earth observation at ESRIN Frascati |
+| [Jožef Stefan Institute](https://www.ijs.si) | 🇸🇮 Slovenia | Government | Slovenia's largest research institute, AI department |
+| [SnT](https://www.uni.lu/snt-en/) | 🇱🇺 Luxembourg | University of Luxembourg | Secure, reliable and trustworthy ICT systems |
+| [LIST](https://www.list.lu) | 🇱🇺 Luxembourg | Government | Public research institute, AI across nine units |
+| [Fondazione Bruno Kessler](https://www.fbk.eu) | 🇮🇹 Italy | Province of Trento | Machine learning, digital health and digital industry |
+| [IIIA-CSIC](https://www.iiia.csic.es) | 🇪🇸 Spain | CSIC | Multiagent systems, reasoning and machine learning |
+| [FCAI](https://fcai.fi) | 🇫🇮 Finland | Aalto, Helsinki and VTT | Finland's national AI research flagship |
+| [Pioneer Centre for AI](https://www.aicentre.dk) | 🇩🇰 Denmark | University of Copenhagen | Danish national AI centre across five universities |
+| [CIIRC CTU](https://www.ciirc.cvut.cz) | 🇨🇿 Czechia | Czech Technical University | AI, robotics and cybernetics research |
+| [Istituto Italiano di Tecnologia](https://www.iit.it) | 🇮🇹 Italy | Government | Robotics, humanoids and machine learning |
+| [INESC TEC](https://www.inesctec.pt) | 🇵🇹 Portugal | University of Porto | AI and decision support, co-built AMALIA |
+| [ADAPT](https://www.adaptcentre.ie) | 🇮🇪 Ireland | Trinity College Dublin | AI-driven digital content technology |
+| [NCSR Demokritos](https://www.demokritos.gr) | 🇬🇷 Greece | Government | AI, NLP and intelligent systems |
+| [CSC](https://csc.fi) | 🇫🇮 Finland | Government | Runs LUMI and Finland's EuroHPC AI Factory |
+| [RISE](https://ri.se) | 🇸🇪 Sweden | Government | Applied AI centre, co-leads Sweden's AI Factory |
+| [Simula](https://www.simula.no) | 🇳🇴 Norway | Government | Oslo lab hosting Norway's SURE-AI centre |
+| [FARI](https://www.fari.brussels) | 🇧🇪 Belgium | VUB and ULB | AI for the Common Good, Brussels |
+| [EXAI](https://exai.ee) | 🇪🇪 Estonia | University of Tartu | Estonian centre of excellence for trustworthy AI |
+| [IMCS AI Lab](https://www.ailab.lv/en/) | 🇱🇻 Latvia | University of Latvia | Latvian language technology and machine learning |
+| [HUN-REN SZTAKI](https://sztaki.hun-ren.hu) | 🇭🇺 Hungary | HUN-REN | Leads Hungary's AI National Laboratory consortium |
+| [AIRi@UTCN](https://airi.utcluj.ro) | 🇷🇴 Romania | TU Cluj-Napoca | Trustworthy AI, partner in RO AI Factory |
 
 ---
 
@@ -346,6 +375,24 @@ Notable open source AI projects from European developers or companies.
 | [OpenCTI](https://github.com/OpenCTI-Platform/opencti) | 🇫🇷 France | Threat intelligence platform by Filigran |
 | [CrowdSec](https://github.com/crowdsecurity/crowdsec) | 🇫🇷 France | Crowdsourced intrusion prevention and IP reputation |
 | [Olivares AI](https://github.com/olivaresai/olivares) | 🇪🇸 Spain | Self-hosted server for coding agents, confined per session |
+| [Bürokratt](https://github.com/buerokratt) | 🇪🇪 Estonia | Government virtual assistant stack by Estonia's RIA |
+| [Minerva](https://huggingface.co/sapienzanlp) | 🇮🇹 Italy | Italian-English models trained from scratch at Sapienza |
+| [Llama-Krikri](https://huggingface.co/ilsp) | 🇬🇷 Greece | Greek open LLMs from ILSP, Athena Research Center |
+| [PLLuM](https://huggingface.co/CYFRAGOVPL) | 🇵🇱 Poland | Polish open models for public administration |
+| [NorMistral](https://huggingface.co/norallm) | 🇳🇴 Norway | Norwegian open models from University of Oslo |
+| [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) | 🇬🇧 UK | LLM evaluation framework from the AI Security Institute |
+| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | 🇫🇷 France | Fast Whisper inference on CTranslate2, by SYSTRAN |
+| [cognee](https://github.com/topoteretes/cognee) | 🇩🇪 Germany | Persistent memory for AI agents as knowledge graphs |
+| [Mellum](https://huggingface.co/JetBrains) | 🇳🇱 Netherlands | Open-weight code models from JetBrains, Apache 2.0 |
+| [Marble](https://github.com/checkmarble/marble) | 🇫🇷 France | Real-time decision engine for fraud and AML |
+| [Webots](https://github.com/cyberbotics/webots) | 🇨🇭 Switzerland | 3D robot simulator by Cyberbotics, Apache 2.0 |
+| [Anemoi](https://github.com/ecmwf/anemoi) | 🇪🇺 EU | ECMWF framework for machine learning weather models |
+| [Vespa](https://github.com/vespa-engine/vespa) | 🇳🇴 Norway | Big data serving engine with vector search and ranking |
+| [SPEAR-1](https://spear.insait.ai) | 🇧🇬 Bulgaria | Open robot control model with 3D understanding |
+| [pyannote.audio](https://github.com/pyannote/pyannote-audio) | 🇫🇷 France | Speaker diarisation toolkit from CNRS research |
+| [Moshi](https://github.com/kyutai-labs/moshi) | 🇫🇷 France | Full-duplex speech-text model from Kyutai |
+| [Lightpanda](https://github.com/lightpanda-io/browser) | 🇫🇷 France | Headless browser for AI agents, written in Zig |
+| [AMALIA](https://huggingface.co/amalia-llm) | 🇵🇹 Portugal | Open LLM for European Portuguese, Apache 2.0 |
 
 ---
 

@@ -166,5 +166,237 @@
     "country_code": "GR",
     "affiliation": "Athena Research Center",
     "focus": "AI, data science and algorithms"
+  },
+  {
+    "name": "IRCAI",
+    "url": "https://ircai.org",
+    "country": "Slovenia",
+    "country_code": "SI",
+    "affiliation": "UNESCO / Jožef Stefan Institute",
+    "focus": "UNESCO category 2 centre, AI for the SDGs"
+  },
+  {
+    "name": "Institute for AI of Serbia",
+    "url": "https://ivi.ac.rs",
+    "country": "Serbia",
+    "country_code": "RS",
+    "affiliation": "Government",
+    "focus": "National AI institute, research and commercialisation"
+  },
+  {
+    "name": "NorwAI",
+    "url": "https://www.ntnu.edu/norwai",
+    "country": "Norway",
+    "country_code": "NO",
+    "affiliation": "NTNU",
+    "focus": "National AI innovation centre, Norwegian language models"
+  },
+  {
+    "name": "imec",
+    "url": "https://www.imec-int.com",
+    "country": "Belgium",
+    "country_code": "BE",
+    "affiliation": "Flemish Government",
+    "focus": "Nanoelectronics and AI chip research"
+  },
+  {
+    "name": "AIT",
+    "url": "https://www.ait.ac.at",
+    "country": "Austria",
+    "country_code": "AT",
+    "affiliation": "Government",
+    "focus": "Austria's largest RTO, co-leads AI Factory Austria"
+  },
+  {
+    "name": "AI Security Institute",
+    "url": "https://www.aisi.gov.uk",
+    "country": "UK",
+    "country_code": "GB",
+    "affiliation": "Government",
+    "focus": "Frontier model testing, renamed from AI Safety Institute"
+  },
+  {
+    "name": "UCU Machine Learning Lab",
+    "url": "https://apps.ucu.edu.ua/en/mllab/",
+    "country": "Ukraine",
+    "country_code": "UA",
+    "affiliation": "Ukrainian Catholic University",
+    "focus": "Computer vision, medical imaging and navigation"
+  },
+  {
+    "name": "ECMWF",
+    "url": "https://www.ecmwf.int",
+    "country": "EU",
+    "country_code": "EU",
+    "affiliation": "Intergovernmental",
+    "focus": "AIFS machine learning weather forecasting"
+  },
+  {
+    "name": "ESA Φ-lab",
+    "url": "https://philab.esa.int",
+    "country": "EU",
+    "country_code": "EU",
+    "affiliation": "ESA",
+    "focus": "AI for Earth observation at ESRIN Frascati"
+  },
+  {
+    "name": "Jožef Stefan Institute",
+    "url": "https://www.ijs.si",
+    "country": "Slovenia",
+    "country_code": "SI",
+    "affiliation": "Government",
+    "focus": "Slovenia's largest research institute, AI department"
+  },
+  {
+    "name": "SnT",
+    "url": "https://www.uni.lu/snt-en/",
+    "country": "Luxembourg",
+    "country_code": "LU",
+    "affiliation": "University of Luxembourg",
+    "focus": "Secure, reliable and trustworthy ICT systems"
+  },
+  {
+    "name": "LIST",
+    "url": "https://www.list.lu",
+    "country": "Luxembourg",
+    "country_code": "LU",
+    "affiliation": "Government",
+    "focus": "Public research institute, AI across nine units"
+  },
+  {
+    "name": "Fondazione Bruno Kessler",
+    "url": "https://www.fbk.eu",
+    "country": "Italy",
+    "country_code": "IT",
+    "affiliation": "Province of Trento",
+    "focus": "Machine learning, digital health and digital industry"
+  },
+  {
+    "name": "IIIA-CSIC",
+    "url": "https://www.iiia.csic.es",
+    "country": "Spain",
+    "country_code": "ES",
+    "affiliation": "CSIC",
+    "focus": "Multiagent systems, reasoning and machine learning"
+  },
+  {
+    "name": "FCAI",
+    "url": "https://fcai.fi",
+    "country": "Finland",
+    "country_code": "FI",
+    "affiliation": "Aalto, Helsinki and VTT",
+    "focus": "Finland's national AI research flagship"
+  },
+  {
+    "name": "Pioneer Centre for AI",
+    "url": "https://www.aicentre.dk",
+    "country": "Denmark",
+    "country_code": "DK",
+    "affiliation": "University of Copenhagen",
+    "focus": "Danish national AI centre across five universities"
+  },
+  {
+    "name": "CIIRC CTU",
+    "url": "https://www.ciirc.cvut.cz",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "affiliation": "Czech Technical University",
+    "focus": "AI, robotics and cybernetics research"
+  },
+  {
+    "name": "Istituto Italiano di Tecnologia",
+    "url": "https://www.iit.it",
+    "country": "Italy",
+    "country_code": "IT",
+    "affiliation": "Government",
+    "focus": "Robotics, humanoids and machine learning"
+  },
+  {
+    "name": "INESC TEC",
+    "url": "https://www.inesctec.pt",
+    "country": "Portugal",
+    "country_code": "PT",
+    "affiliation": "University of Porto",
+    "focus": "AI and decision support, co-built AMALIA"
+  },
+  {
+    "name": "ADAPT",
+    "url": "https://www.adaptcentre.ie",
+    "country": "Ireland",
+    "country_code": "IE",
+    "affiliation": "Trinity College Dublin",
+    "focus": "AI-driven digital content technology"
+  },
+  {
+    "name": "NCSR Demokritos",
+    "url": "https://www.demokritos.gr",
+    "country": "Greece",
+    "country_code": "GR",
+    "affiliation": "Government",
+    "focus": "AI, NLP and intelligent systems"
+  },
+  {
+    "name": "CSC",
+    "url": "https://csc.fi",
+    "country": "Finland",
+    "country_code": "FI",
+    "affiliation": "Government",
+    "focus": "Runs LUMI and Finland's EuroHPC AI Factory"
+  },
+  {
+    "name": "RISE",
+    "url": "https://ri.se",
+    "country": "Sweden",
+    "country_code": "SE",
+    "affiliation": "Government",
+    "focus": "Applied AI centre, co-leads Sweden's AI Factory"
+  },
+  {
+    "name": "Simula",
+    "url": "https://www.simula.no",
+    "country": "Norway",
+    "country_code": "NO",
+    "affiliation": "Government",
+    "focus": "Oslo lab hosting Norway's SURE-AI centre"
+  },
+  {
+    "name": "FARI",
+    "url": "https://www.fari.brussels",
+    "country": "Belgium",
+    "country_code": "BE",
+    "affiliation": "VUB and ULB",
+    "focus": "AI for the Common Good, Brussels"
+  },
+  {
+    "name": "EXAI",
+    "url": "https://exai.ee",
+    "country": "Estonia",
+    "country_code": "EE",
+    "affiliation": "University of Tartu",
+    "focus": "Estonian centre of excellence for trustworthy AI"
+  },
+  {
+    "name": "IMCS AI Lab",
+    "url": "https://www.ailab.lv/en/",
+    "country": "Latvia",
+    "country_code": "LV",
+    "affiliation": "University of Latvia",
+    "focus": "Latvian language technology and machine learning"
+  },
+  {
+    "name": "HUN-REN SZTAKI",
+    "url": "https://sztaki.hun-ren.hu",
+    "country": "Hungary",
+    "country_code": "HU",
+    "affiliation": "HUN-REN",
+    "focus": "Leads Hungary's AI National Laboratory consortium"
+  },
+  {
+    "name": "AIRi@UTCN",
+    "url": "https://airi.utcluj.ro",
+    "country": "Romania",
+    "country_code": "RO",
+    "affiliation": "TU Cluj-Napoca",
+    "focus": "Trustworthy AI, partner in RO AI Factory"
   }
 ]

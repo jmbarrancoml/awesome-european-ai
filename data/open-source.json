@@ -229,5 +229,131 @@
     "country": "Spain",
     "country_code": "ES",
     "description": "Self-hosted server for coding agents, confined per session"
+  },
+  {
+    "name": "Bürokratt",
+    "url": "https://github.com/buerokratt",
+    "country": "Estonia",
+    "country_code": "EE",
+    "description": "Government virtual assistant stack by Estonia's RIA"
+  },
+  {
+    "name": "Minerva",
+    "url": "https://huggingface.co/sapienzanlp",
+    "country": "Italy",
+    "country_code": "IT",
+    "description": "Italian-English models trained from scratch at Sapienza"
+  },
+  {
+    "name": "Llama-Krikri",
+    "url": "https://huggingface.co/ilsp",
+    "country": "Greece",
+    "country_code": "GR",
+    "description": "Greek open LLMs from ILSP, Athena Research Center"
+  },
+  {
+    "name": "PLLuM",
+    "url": "https://huggingface.co/CYFRAGOVPL",
+    "country": "Poland",
+    "country_code": "PL",
+    "description": "Polish open models for public administration"
+  },
+  {
+    "name": "NorMistral",
+    "url": "https://huggingface.co/norallm",
+    "country": "Norway",
+    "country_code": "NO",
+    "description": "Norwegian open models from University of Oslo"
+  },
+  {
+    "name": "Inspect",
+    "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+    "country": "UK",
+    "country_code": "GB",
+    "description": "LLM evaluation framework from the AI Security Institute"
+  },
+  {
+    "name": "faster-whisper",
+    "url": "https://github.com/SYSTRAN/faster-whisper",
+    "country": "France",
+    "country_code": "FR",
+    "description": "Fast Whisper inference on CTranslate2, by SYSTRAN"
+  },
+  {
+    "name": "cognee",
+    "url": "https://github.com/topoteretes/cognee",
+    "country": "Germany",
+    "country_code": "DE",
+    "description": "Persistent memory for AI agents as knowledge graphs"
+  },
+  {
+    "name": "Mellum",
+    "url": "https://huggingface.co/JetBrains",
+    "country": "Netherlands",
+    "country_code": "NL",
+    "description": "Open-weight code models from JetBrains, Apache 2.0"
+  },
+  {
+    "name": "Marble",
+    "url": "https://github.com/checkmarble/marble",
+    "country": "France",
+    "country_code": "FR",
+    "description": "Real-time decision engine for fraud and AML"
+  },
+  {
+    "name": "Webots",
+    "url": "https://github.com/cyberbotics/webots",
+    "country": "Switzerland",
+    "country_code": "CH",
+    "description": "3D robot simulator by Cyberbotics, Apache 2.0"
+  },
+  {
+    "name": "Anemoi",
+    "url": "https://github.com/ecmwf/anemoi",
+    "country": "EU",
+    "country_code": "EU",
+    "description": "ECMWF framework for machine learning weather models"
+  },
+  {
+    "name": "Vespa",
+    "url": "https://github.com/vespa-engine/vespa",
+    "country": "Norway",
+    "country_code": "NO",
+    "description": "Big data serving engine with vector search and ranking"
+  },
+  {
+    "name": "SPEAR-1",
+    "url": "https://spear.insait.ai",
+    "country": "Bulgaria",
+    "country_code": "BG",
+    "description": "Open robot control model with 3D understanding"
+  },
+  {
+    "name": "pyannote.audio",
+    "url": "https://github.com/pyannote/pyannote-audio",
+    "country": "France",
+    "country_code": "FR",
+    "description": "Speaker diarisation toolkit from CNRS research"
+  },
+  {
+    "name": "Moshi",
+    "url": "https://github.com/kyutai-labs/moshi",
+    "country": "France",
+    "country_code": "FR",
+    "description": "Full-duplex speech-text model from Kyutai"
+  },
+  {
+    "name": "Lightpanda",
+    "url": "https://github.com/lightpanda-io/browser",
+    "country": "France",
+    "country_code": "FR",
+    "description": "Headless browser for AI agents, written in Zig"
+  },
+  {
+    "name": "AMALIA",
+    "url": "https://huggingface.co/amalia-llm",
+    "country": "Portugal",
+    "country_code": "PT",
+    "description": "Open LLM for European Portuguese, Apache 2.0"
   }
 ]
