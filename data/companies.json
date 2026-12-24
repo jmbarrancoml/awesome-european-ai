@@ -135,6 +135,7 @@
       "url": "https://deepdna.ai",
       "country": "EU",
       "country_code": "EU",
+      "sector": "Health and life sciences",
       "focus": "Genomics",
       "notes": "AI DNA and blood analysis, EU data residency"
     },
@@ -143,6 +144,7 @@
       "url": "https://deepl.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Language and speech",
       "focus": "Translation",
       "notes": "Best-in-class neural machine translation"
     },
@@ -151,6 +153,7 @@
       "url": "https://helsing.ai",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Defence",
       "focus": "Defence",
       "notes": "AI for defence applications, edge computing"
     },
@@ -159,6 +162,7 @@
       "url": "https://bioptimus.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Health and life sciences",
       "focus": "Biology",
       "notes": "Universal biology model for drug discovery"
     },
@@ -167,6 +171,7 @@
       "url": "https://ada.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Health and life sciences",
       "focus": "Healthcare",
       "notes": "AI-powered health assessment"
     },
@@ -175,6 +180,7 @@
       "url": "https://v7labs.com",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Customer service and business software",
       "focus": "Data labelling",
       "notes": "LLM platform + annotation tools"
     },
@@ -183,6 +189,7 @@
       "url": "https://tractable.ai",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Finance and insurance",
       "focus": "Insurance",
       "notes": "AI for accident and disaster recovery"
     },
@@ -191,6 +198,7 @@
       "url": "https://seedtag.com",
       "country": "Spain",
       "country_code": "ES",
+      "sector": "Retail and marketing",
       "focus": "Advertising",
       "notes": "Contextual AI for in-image advertising"
     },
@@ -199,6 +207,7 @@
       "url": "https://sherpa.ai",
       "country": "Spain",
       "country_code": "ES",
+      "sector": "Customer service and business software",
       "focus": "Federated learning",
       "notes": "Trains shared models without moving the data"
     },
@@ -207,6 +216,7 @@
       "url": "https://facephi.com",
       "country": "Spain",
       "country_code": "ES",
+      "sector": "Security and identity",
       "focus": "Biometrics",
       "notes": "Facial recognition for banking/KYC"
     },
@@ -215,6 +225,7 @@
       "url": "https://secuveri.com",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Security and identity",
       "focus": "Identity",
       "notes": "Document, NFC chip, face and liveness checks by API"
     },
@@ -223,6 +234,7 @@
       "url": "https://photoroom.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Media, creative and sports",
       "focus": "Image editing",
       "notes": "AI background removal and editing"
     },
@@ -231,6 +243,7 @@
       "url": "https://synthesia.io",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Media, creative and sports",
       "focus": "Video",
       "notes": "AI video generation with avatars"
     },
@@ -239,6 +252,7 @@
       "url": "https://sanalabs.com",
       "country": "Sweden",
       "country_code": "SE",
+      "sector": "Education and HR",
       "focus": "Education",
       "notes": "AI-powered learning platform, acquired by Workday"
     },
@@ -247,6 +261,7 @@
       "url": "https://www.benevolent.com",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Health and life sciences",
       "focus": "Drug discovery",
       "notes": "AI for drug development, taken private in 2025"
     },
@@ -255,6 +270,7 @@
       "url": "https://legora.com",
       "country": "Sweden",
       "country_code": "SE",
+      "sector": "Legal, tax and public sector",
       "focus": "Legal",
       "notes": "AI legal assistant, formerly Leya"
     },
@@ -263,6 +279,7 @@
       "url": "https://noxtua.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Legal, tax and public sector",
       "focus": "Legal",
       "notes": "Sovereign legal AI for German and EU law"
     },
@@ -271,6 +288,7 @@
       "url": "https://specterlaw.ai",
       "country": "Romania",
       "country_code": "RO",
+      "sector": "Legal, tax and public sector",
       "focus": "Legal",
       "notes": "German legal AI grounded in cited statutes and case law"
     },
@@ -279,6 +297,7 @@
       "url": "https://www.jimini.ai",
       "country": "France",
       "country_code": "FR",
+      "sector": "Legal, tax and public sector",
       "focus": "Legal",
       "notes": "AI copilot for law firms"
     },
@@ -287,6 +306,7 @@
       "url": "https://www.luminance.com",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Legal, tax and public sector",
       "focus": "Legal",
       "notes": "Contract analysis and legal diligence"
     },
@@ -295,6 +315,7 @@
       "url": "https://wayve.ai",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Transport and supply chain",
       "focus": "Autonomous driving",
       "notes": "End-to-end driving models, $8.6B Series D valuation"
     },
@@ -303,6 +324,7 @@
       "url": "https://www.quantexa.com",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Finance and insurance",
       "focus": "Decision intelligence",
       "notes": "Entity resolution for banks and government"
     },
@@ -311,6 +333,7 @@
       "url": "https://poly.ai",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Customer service and business software",
       "focus": "Voice agents",
       "notes": "Customer service assistants over the phone"
     },
@@ -319,6 +342,7 @@
       "url": "https://helia-voice.com/en",
       "country": "Italy",
       "country_code": "IT",
+      "sector": "Customer service and business software",
       "focus": "Voice agents",
       "notes": "Answers business calls inside the existing PBX"
     },
@@ -327,6 +351,7 @@
       "url": "https://www.owkin.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Health and life sciences",
       "focus": "Biotech",
       "notes": "AI for drug discovery, diagnostics spun out as Waiv"
     },
@@ -335,6 +360,7 @@
       "url": "https://corti.ai",
       "country": "Denmark",
       "country_code": "DK",
+      "sector": "Health and life sciences",
       "focus": "Healthcare",
       "notes": "Real-time AI for clinical conversations"
     },
@@ -343,6 +369,7 @@
       "url": "https://www.veriff.com",
       "country": "Estonia",
       "country_code": "EE",
+      "sector": "Security and identity",
       "focus": "Identity",
       "notes": "Automated identity verification"
     },
@@ -351,6 +378,7 @@
       "url": "https://www.feedzai.com",
       "country": "Portugal",
       "country_code": "PT",
+      "sector": "Finance and insurance",
       "focus": "Fraud",
       "notes": "Real-time financial crime detection"
     },
@@ -359,6 +387,7 @@
       "url": "https://translated.com",
       "country": "Italy",
       "country_code": "IT",
+      "sector": "Language and speech",
       "focus": "Translation",
       "notes": "Lara translation model, adaptive MT"
     },
@@ -367,6 +396,7 @@
       "url": "https://multiversecomputing.com",
       "country": "Spain",
       "country_code": "ES",
+      "sector": "Customer service and business software",
       "focus": "Model compression",
       "notes": "CompactifAI, quantum-inspired compression"
     },
@@ -375,6 +405,7 @@
       "url": "https://www.speechmatics.com",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Language and speech",
       "focus": "Speech",
       "notes": "Speech-to-text APIs for voice AI"
     },
@@ -383,6 +414,7 @@
       "url": "https://www.tekever.com",
       "country": "Portugal",
       "country_code": "PT",
+      "sector": "Defence",
       "focus": "Defence",
       "notes": "Autonomous surveillance drones, intelligence as a service"
     },
@@ -391,6 +423,7 @@
       "url": "https://www.gideon.ai",
       "country": "Croatia",
       "country_code": "HR",
+      "sector": "Robotics",
       "focus": "Robotics",
       "notes": "3D vision autonomous mobile robots"
     },
@@ -399,6 +432,7 @@
       "url": "https://robovision.ai",
       "country": "Belgium",
       "country_code": "BE",
+      "sector": "Manufacturing and materials",
       "focus": "Computer vision",
       "notes": "No-code vision AI for industrial automation"
     },
@@ -407,6 +441,7 @@
       "url": "https://idener.ai",
       "country": "Spain",
       "country_code": "ES",
+      "sector": "Customer service and business software",
       "focus": "AI agents",
       "notes": "Coordinates HIVEMIND, LLM multi-agent framework for software"
     },
@@ -415,6 +450,7 @@
       "url": "https://www.nuritas.com",
       "country": "Ireland",
       "country_code": "IE",
+      "sector": "Health and life sciences",
       "focus": "Biotech",
       "notes": "AI peptide discovery for food and health"
     },
@@ -423,6 +459,7 @@
       "url": "https://www.druidai.com",
       "country": "Romania",
       "country_code": "RO",
+      "sector": "Customer service and business software",
       "focus": "AI agents",
       "notes": "Conversational AI agents for enterprise workflows"
     },
@@ -431,6 +468,7 @@
       "url": "https://www.live-eo.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Space and earth observation",
       "focus": "Earth observation",
       "notes": "Satellite analytics for railways, grids and pipelines"
     },
@@ -439,6 +477,7 @@
       "url": "https://ororatech.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Space and earth observation",
       "focus": "Earth observation",
       "notes": "Thermal satellite constellation for wildfire detection"
     },
@@ -447,6 +486,7 @@
       "url": "https://www.constellr.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Space and earth observation",
       "focus": "Earth observation",
       "notes": "Land surface temperature from thermal infrared satellites"
     },
@@ -455,6 +495,7 @@
       "url": "https://www.kayrros.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Energy, climate and agriculture",
       "focus": "Climate analytics",
       "notes": "Methane and wildfire monitoring, acquired by Energy Aspects"
     },
@@ -463,6 +504,7 @@
       "url": "https://whispp.com",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Language and speech",
       "focus": "Speech",
       "notes": "On-device voice reconstruction for impaired speech"
     },
@@ -471,6 +513,7 @@
       "url": "https://quantum-systems.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Defence",
       "focus": "Defence",
       "notes": "VTOL reconnaissance drones, aerial intelligence software"
     },
@@ -479,6 +522,7 @@
       "url": "https://stark-defence.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Defence",
       "focus": "Defence",
       "notes": "Virtus strike drones with onboard autonomy"
     },
@@ -487,6 +531,7 @@
       "url": "https://www.arx-robotics.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Defence",
       "focus": "Defence",
       "notes": "Unmanned ground vehicles, Mithra retrofit OS"
     },
@@ -495,6 +540,7 @@
       "url": "https://www.comand.ai",
       "country": "France",
       "country_code": "FR",
+      "sector": "Defence",
       "focus": "Defence",
       "notes": "Prevail command-and-control platform for NATO"
     },
@@ -503,6 +549,7 @@
       "url": "https://www.delian.ai",
       "country": "Greece",
       "country_code": "GR",
+      "sector": "Defence",
       "focus": "Defence",
       "notes": "Autonomous surveillance towers, border threat detection"
     },
@@ -511,6 +558,7 @@
       "url": "https://www.aignostics.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Health and life sciences",
       "focus": "Pathology",
       "notes": "Atlas pathology foundation models, Charité spin-off"
     },
@@ -519,6 +567,7 @@
       "url": "https://quibim.ai",
       "country": "Spain",
       "country_code": "ES",
+      "sector": "Health and life sciences",
       "focus": "Medical imaging",
       "notes": "Quantitative imaging biomarkers for precision medicine"
     },
@@ -527,6 +576,7 @@
       "url": "https://oxipit.ai",
       "country": "Lithuania",
       "country_code": "LT",
+      "sector": "Health and life sciences",
       "focus": "Radiology",
       "notes": "First CE-marked autonomous chest X-ray AI, acquired by Sectra"
     },
@@ -535,6 +585,7 @@
       "url": "https://turbine.ai",
       "country": "Hungary",
       "country_code": "HU",
+      "sector": "Health and life sciences",
       "focus": "Drug discovery",
       "notes": "Simulated cell models for virtual experiments"
     },
@@ -543,6 +594,7 @@
       "url": "https://www.domorediagnostics.com",
       "country": "Norway",
       "country_code": "NO",
+      "sector": "Health and life sciences",
       "focus": "Pathology",
       "notes": "Histotype Px predicts colorectal cancer outcomes"
     },
@@ -551,6 +603,7 @@
       "url": "https://cusp.ai",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Manufacturing and materials",
       "focus": "Materials",
       "notes": "Search engine for new materials, Cambridge"
     },
@@ -559,6 +612,7 @@
       "url": "https://jua.ai",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Energy, climate and agriculture",
       "focus": "Weather",
       "notes": "EPT-2 physics model for energy forecasting"
     },
@@ -567,6 +621,7 @@
       "url": "https://www.twaice.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Energy, climate and agriculture",
       "focus": "Batteries",
       "notes": "Predictive analytics for grid storage and EVs"
     },
@@ -575,6 +630,7 @@
       "url": "https://ecorobotix.com",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Energy, climate and agriculture",
       "focus": "Agriculture",
       "notes": "Vision-guided ultra-high precision spraying"
     },
@@ -583,6 +639,7 @@
       "url": "https://neura-robotics.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Robotics",
       "focus": "Robotics",
       "notes": "Cognitive robots and the 4NE1 humanoid"
     },
@@ -591,6 +648,7 @@
       "url": "https://sereact.ai",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Robotics",
       "focus": "Robotics",
       "notes": "Cortex robot foundation model, $110M Series B"
     },
@@ -599,6 +657,7 @@
       "url": "https://thehumanoid.ai",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Robotics",
       "focus": "Robotics",
       "notes": "HMND 01 humanoid robots"
     },
@@ -607,6 +666,7 @@
       "url": "https://flexion.ai",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Robotics",
       "focus": "Robotics",
       "notes": "Autonomy stack for humanoid robots, $50M Series A"
     },
@@ -615,6 +675,7 @@
       "url": "https://theker.ai",
       "country": "Spain",
       "country_code": "ES",
+      "sector": "Robotics",
       "focus": "Robotics",
       "notes": "AI-native factory robots, $85M Series A"
     },
@@ -623,6 +684,7 @@
       "url": "https://hawk.ai",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Finance and insurance",
       "focus": "Financial crime",
       "notes": "AI anti-money laundering and fraud monitoring"
     },
@@ -631,6 +693,7 @@
       "url": "https://taktile.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Finance and insurance",
       "focus": "Risk decisioning",
       "notes": "Automated credit, fraud and compliance decisions"
     },
@@ -639,6 +702,7 @@
       "url": "https://resistant.ai",
       "country": "Czechia",
       "country_code": "CZ",
+      "sector": "Finance and insurance",
       "focus": "Fraud",
       "notes": "Detects document forgery and transaction fraud"
     },
@@ -647,6 +711,7 @@
       "url": "https://complyadvantage.com",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Finance and insurance",
       "focus": "Compliance",
       "notes": "AI-native financial crime risk screening"
     },
@@ -655,6 +720,7 @@
       "url": "https://lucinity.com",
       "country": "Iceland",
       "country_code": "IS",
+      "sector": "Finance and insurance",
       "focus": "Financial crime",
       "notes": "Human AI copilot for AML investigations"
     },
@@ -663,6 +729,7 @@
       "url": "https://darktrace.com",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Security and identity",
       "focus": "Cybersecurity",
       "notes": "Self-learning threat detection, Thoma Bravo owned"
     },
@@ -671,6 +738,7 @@
       "url": "https://filigran.io",
       "country": "France",
       "country_code": "FR",
+      "sector": "Security and identity",
       "focus": "Cybersecurity",
       "notes": "Threat intelligence and breach simulation, creators of OpenCTI"
     },
@@ -679,6 +747,7 @@
       "url": "https://hadrian.io",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Security and identity",
       "focus": "Cybersecurity",
       "notes": "Agentic offensive security and exposure management"
     },
@@ -687,6 +756,7 @@
       "url": "https://www.shippeo.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Transport and supply chain",
       "focus": "Supply chain",
       "notes": "Real-time multimodal transport visibility and ETAs"
     },
@@ -695,6 +765,7 @@
       "url": "https://transmetrics.ai",
       "country": "Bulgaria",
       "country_code": "BG",
+      "sector": "Transport and supply chain",
       "focus": "Logistics",
       "notes": "Predictive planning for logistics fleets and freight"
     },
@@ -703,6 +774,7 @@
       "url": "https://www.einride.tech",
       "country": "Sweden",
       "country_code": "SE",
+      "sector": "Transport and supply chain",
       "focus": "Freight",
       "notes": "Electric and autonomous freight, Nasdaq listed 2026"
     },
@@ -711,6 +783,7 @@
       "url": "https://motor-ai.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Transport and supply chain",
       "focus": "Autonomous driving",
       "notes": "Certifiable Level 4 software, KBA test permit to 2028"
     },
@@ -719,6 +792,7 @@
       "url": "https://oxa.tech",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Transport and supply chain",
       "focus": "Autonomous driving",
       "notes": "Self-driving software for industrial and commercial fleets"
     },
@@ -727,6 +801,7 @@
       "url": "https://www.magnific.com",
       "country": "Spain",
       "country_code": "ES",
+      "sector": "Media, creative and sports",
       "focus": "Creative suite",
       "notes": "AI image, video and audio generation, formerly Freepik"
     },
@@ -735,6 +810,7 @@
       "url": "https://kdpbook.io",
       "country": "France",
       "country_code": "FR",
+      "sector": "Media, creative and sports",
       "focus": "Publishing",
       "notes": "AI book studio for Amazon KDP print and Kindle"
     },
@@ -743,6 +819,7 @@
       "url": "https://www.didimo.co",
       "country": "Portugal",
       "country_code": "PT",
+      "sector": "Media, creative and sports",
       "focus": "Digital humans",
       "notes": "Automated 3D avatars and game characters"
     },
@@ -751,6 +828,7 @@
       "url": "https://modl.ai",
       "country": "Denmark",
       "country_code": "DK",
+      "sector": "Media, creative and sports",
       "focus": "Gaming",
       "notes": "AI bots for automated game testing"
     },
@@ -759,6 +837,7 @@
       "url": "https://ai-coustics.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Language and speech",
       "focus": "Audio",
       "notes": "Real-time speech enhancement for voice AI"
     },
@@ -767,6 +846,7 @@
       "url": "https://www.imagineyourbook.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Media, creative and sports",
       "focus": "Book writing",
       "notes": "Plans and drafts full manuscripts chapter by chapter"
     },
@@ -775,6 +855,7 @@
       "url": "https://secufor.net/",
       "country": "France",
       "country_code": "FR",
+      "sector": "Security and identity",
       "focus": "Video surveillance",
       "notes": "Noviscan: local face recognition for existing IP cameras"
     },
@@ -783,6 +864,7 @@
       "url": "https://discontinue.dev",
       "country": "Austria",
       "country_code": "AT",
+      "sector": "Retail and marketing",
       "focus": "Hospitality",
       "notes": "AI automation platform for hotels with EU data residency"
     },
@@ -791,6 +873,7 @@
       "url": "https://mimikflow.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Retail and marketing",
       "focus": "Sales",
       "notes": "AI sales prospecting across LinkedIn, email and WhatsApp"
     },
@@ -799,6 +882,7 @@
       "url": "https://indaga.ai",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Health and life sciences",
       "focus": "Genomics",
       "notes": "Turns raw DNA files into cited wellness reports"
     },
@@ -807,6 +891,7 @@
       "url": "https://www.textkernel.com",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Education and HR",
       "focus": "Recruitment",
       "notes": "CV parsing and job matching, acquired by Bullhorn"
     },
@@ -815,6 +900,7 @@
       "url": "https://hrflow.ai",
       "country": "France",
       "country_code": "FR",
+      "sector": "Education and HR",
       "focus": "HR data",
       "notes": "APIs for parsing, tagging and matching HR data"
     },
@@ -823,6 +909,7 @@
       "url": "https://www.retorio.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Education and HR",
       "focus": "HR",
       "notes": "Behavioural video interviews and AI sales coaching"
     },
@@ -831,6 +918,7 @@
       "url": "https://bettermarks.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Education and HR",
       "focus": "Education",
       "notes": "Adaptive maths courseware for schools"
     },
@@ -839,6 +927,7 @@
       "url": "https://www.century.tech",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Education and HR",
       "focus": "Education",
       "notes": "Personalised learning pathways and teacher analytics"
     },
@@ -847,6 +936,7 @@
       "url": "https://infermedica.com",
       "country": "Poland",
       "country_code": "PL",
+      "sector": "Health and life sciences",
       "focus": "Healthcare",
       "notes": "Symptom checker and triage APIs for health systems"
     },
@@ -855,6 +945,7 @@
       "url": "https://www.powerfulmedical.com",
       "country": "Slovakia",
       "country_code": "SK",
+      "sector": "Health and life sciences",
       "focus": "Cardiology",
       "notes": "PMcardio reads ECGs for heart attack detection"
     },
@@ -863,6 +954,7 @@
       "url": "https://aqemia.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Health and life sciences",
       "focus": "Drug discovery",
       "notes": "Physics-based generative AI for small molecules"
     },
@@ -871,6 +963,7 @@
       "url": "https://www.cradle.bio",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Health and life sciences",
       "focus": "Protein design",
       "notes": "AI protein engineering software for R&D teams"
     },
@@ -879,6 +972,7 @@
       "url": "https://basecamp-research.com",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Health and life sciences",
       "focus": "Biology",
       "notes": "EDEN protein models from biodiversity sampling"
     },
@@ -887,6 +981,7 @@
       "url": "https://labgeniustx.com",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Health and life sciences",
       "focus": "Antibodies",
       "notes": "EVA platform designs multispecific cancer antibodies"
     },
@@ -895,6 +990,7 @@
       "url": "https://www.mvtec.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Manufacturing and materials",
       "focus": "Machine vision",
       "notes": "HALCON and MERLIC libraries for industrial inspection"
     },
@@ -903,6 +999,7 @@
       "url": "https://scortex.io",
       "country": "France",
       "country_code": "FR",
+      "sector": "Manufacturing and materials",
       "focus": "Manufacturing",
       "notes": "Deep learning visual quality control, TRIGO group"
     },
@@ -911,6 +1008,7 @@
       "url": "https://konux.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Transport and supply chain",
       "focus": "Rail",
       "notes": "Predictive maintenance for railway switches and track"
     },
@@ -919,6 +1017,7 @@
       "url": "https://braincube.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Manufacturing and materials",
       "focus": "Manufacturing",
       "notes": "Industrial IIoT platform with process optimisation AI"
     },
@@ -927,6 +1026,7 @@
       "url": "https://www.covisionlab.com",
       "country": "Italy",
       "country_code": "IT",
+      "sector": "Manufacturing and materials",
       "focus": "Computer vision",
       "notes": "Vision AI lab, Covision Quality inspection software"
     },
@@ -935,6 +1035,7 @@
       "url": "https://www.shift-technology.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Finance and insurance",
       "focus": "Insurance",
       "notes": "Claims fraud detection and automated decisioning"
     },
@@ -943,6 +1044,7 @@
       "url": "https://www.akur8.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Finance and insurance",
       "focus": "Insurance",
       "notes": "Pricing and reserving models for actuaries"
     },
@@ -951,6 +1053,7 @@
       "url": "https://www.friss.com",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Finance and insurance",
       "focus": "Insurance",
       "notes": "Fraud and risk scoring for P&C insurers"
     },
@@ -959,6 +1062,7 @@
       "url": "https://www.qantev.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Finance and insurance",
       "focus": "Insurance",
       "notes": "Claims automation for health and life insurers"
     },
@@ -967,6 +1071,7 @@
       "url": "https://omnius.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Finance and insurance",
       "focus": "Insurance",
       "notes": "Claims document automation, adesso subsidiary since 2026"
     },
@@ -975,6 +1080,7 @@
       "url": "https://contentsquare.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Retail and marketing",
       "focus": "Experience analytics",
       "notes": "Behavioural analytics for websites and apps"
     },
@@ -983,6 +1089,7 @@
       "url": "https://www.neurolabs.ai",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Retail and marketing",
       "focus": "Retail vision",
       "notes": "Synthetic data image recognition for shelf audits"
     },
@@ -991,6 +1098,7 @@
       "url": "https://www.sensei.tech",
       "country": "Portugal",
       "country_code": "PT",
+      "sector": "Retail and marketing",
       "focus": "Autonomous retail",
       "notes": "Checkout-free stores using computer vision"
     },
@@ -999,6 +1107,7 @@
       "url": "https://www.nplan.io",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Construction and real estate",
       "focus": "Construction",
       "notes": "Schedule risk forecasting trained on 750,000 project schedules"
     },
@@ -1007,6 +1116,7 @@
       "url": "https://oculai.de",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Construction and real estate",
       "focus": "Construction",
       "notes": "Crane cameras track site progress by computer vision"
     },
@@ -1015,6 +1125,7 @@
       "url": "https://www.aedifion.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Construction and real estate",
       "focus": "Buildings",
       "notes": "Cloud platform optimises commercial building HVAC operation"
     },
@@ -1023,6 +1134,7 @@
       "url": "https://www.pricehubble.com",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Construction and real estate",
       "focus": "Real estate",
       "notes": "Property valuation and market analytics in eleven countries"
     },
@@ -1031,6 +1143,7 @@
       "url": "https://akselos.com",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Energy, climate and agriculture",
       "focus": "Infrastructure",
       "notes": "Physics-based digital twins for energy infrastructure integrity"
     },
@@ -1039,6 +1152,7 @@
       "url": "https://www.polyteia.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Legal, tax and public sector",
       "focus": "Public sector",
       "notes": "Data platform for German public administrations"
     },
@@ -1047,6 +1161,7 @@
       "url": "https://www.vialytics.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Legal, tax and public sector",
       "focus": "Public sector",
       "notes": "Smartphone-based road condition assessment for municipalities"
     },
@@ -1055,6 +1170,7 @@
       "url": "https://zeronorth.com",
       "country": "Denmark",
       "country_code": "DK",
+      "sector": "Transport and supply chain",
       "focus": "Shipping",
       "notes": "Voyage optimisation and emissions reduction for commercial fleets"
     },
@@ -1063,6 +1179,7 @@
       "url": "https://www.deepsea.ai",
       "country": "Greece",
       "country_code": "GR",
+      "sector": "Transport and supply chain",
       "focus": "Shipping",
       "notes": "Vessel performance AI, Nabtesco majority shareholder since 2023"
     },
@@ -1071,6 +1188,7 @@
       "url": "https://www.spinergie.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Transport and supply chain",
       "focus": "Maritime",
       "notes": "Fleet analytics for offshore wind and bulk shipping"
     },
@@ -1079,6 +1197,7 @@
       "url": "https://portchain.com",
       "country": "Denmark",
       "country_code": "DK",
+      "sector": "Transport and supply chain",
       "focus": "Shipping",
       "notes": "Berth and crane planning, StormGeo owned"
     },
@@ -1087,6 +1206,7 @@
       "url": "https://www.awake.ai",
       "country": "Finland",
       "country_code": "FI",
+      "sector": "Transport and supply chain",
       "focus": "Ports",
       "notes": "Smart port platform with vessel arrival predictions"
     },
@@ -1095,6 +1215,7 @@
       "url": "https://www.physicsx.ai",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Manufacturing and materials",
       "focus": "Simulation",
       "notes": "Large Physics Models for industrial engineering"
     },
@@ -1103,6 +1224,7 @@
       "url": "https://www.neuralconcept.com",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Manufacturing and materials",
       "focus": "Simulation",
       "notes": "CAD-native design copilots, EPFL spin-off"
     },
@@ -1111,6 +1233,7 @@
       "url": "https://www.synera.ai",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Manufacturing and materials",
       "focus": "Engineering automation",
       "notes": "Agentic AI across CAx engineering workflows"
     },
@@ -1119,6 +1242,7 @@
       "url": "https://neurotechnology.com",
       "country": "Lithuania",
       "country_code": "LT",
+      "sector": "Security and identity",
       "focus": "Biometrics",
       "notes": "Fingerprint, face and iris identification since 1990"
     },
@@ -1127,6 +1251,7 @@
       "url": "https://luxai.com",
       "country": "Luxembourg",
       "country_code": "LU",
+      "sector": "Health and life sciences",
       "focus": "Assistive robotics",
       "notes": "QTrobot for autism therapy and special needs education"
     },
@@ -1135,6 +1260,7 @@
       "url": "https://aimotive.com",
       "country": "Hungary",
       "country_code": "HU",
+      "sector": "Transport and supply chain",
       "focus": "Autonomous driving",
       "notes": "aiDrive and aiSim stacks, Qualcomm subsidiary since 2026"
     },
@@ -1143,6 +1269,7 @@
       "url": "https://www.hypatos.ai",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Legal, tax and public sector",
       "focus": "Document AI",
       "notes": "Financial document processing inside ERP workflows"
     },
@@ -1151,6 +1278,7 @@
       "url": "https://konfuzio.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Customer service and business software",
       "focus": "Document AI",
       "notes": "Self-hosted document extraction for regulated industries"
     },
@@ -1159,6 +1287,7 @@
       "url": "https://www.supertext.com",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Language and speech",
       "focus": "Translation",
       "notes": "AI translation, merged with UZH spin-off Textshuttle"
     },
@@ -1167,6 +1296,7 @@
       "url": "https://www.icareweb.com",
       "country": "Belgium",
       "country_code": "BE",
+      "sector": "Manufacturing and materials",
       "focus": "Maintenance",
       "notes": "Predictive maintenance with its own industrial sensors"
     },
@@ -1175,6 +1305,7 @@
       "url": "https://www.prewave.com",
       "country": "Austria",
       "country_code": "AT",
+      "sector": "Transport and supply chain",
       "focus": "Supply chain",
       "notes": "Risk and ESG monitoring across supplier networks"
     },
@@ -1183,6 +1314,7 @@
       "url": "https://blackshark.ai",
       "country": "Austria",
       "country_code": "AT",
+      "sector": "Space and earth observation",
       "focus": "Geospatial",
       "notes": "3D digital twins of Earth from satellite imagery"
     },
@@ -1191,6 +1323,7 @@
       "url": "https://sportradar.com",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Media, creative and sports",
       "focus": "Sports data",
       "notes": "Match data and integrity services for leagues"
     },
@@ -1199,6 +1332,7 @@
       "url": "https://www.veo.com",
       "country": "Denmark",
       "country_code": "DK",
+      "sector": "Media, creative and sports",
       "focus": "Sports video",
       "notes": "Autonomous cameras record and analyse team sport"
     },
@@ -1207,6 +1341,7 @@
       "url": "https://www.spiideo.com",
       "country": "Sweden",
       "country_code": "SE",
+      "sector": "Media, creative and sports",
       "focus": "Sports video",
       "notes": "Automated camera production and AI highlights"
     },
@@ -1215,6 +1350,7 @@
       "url": "https://skillcorner.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Media, creative and sports",
       "focus": "Tracking data",
       "notes": "Player tracking extracted from single-camera footage"
     },
@@ -1223,6 +1359,7 @@
       "url": "https://kinexon-sports.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Media, creative and sports",
       "focus": "Athlete tracking",
       "notes": "Centimetre-accurate positioning for over 400 teams"
     },
@@ -1231,6 +1368,7 @@
       "url": "https://www.neuraspace.com",
       "country": "Portugal",
       "country_code": "PT",
+      "sector": "Space and earth observation",
       "focus": "Space traffic",
       "notes": "Collision avoidance for over 600 satellites"
     },
@@ -1239,6 +1377,7 @@
       "url": "https://www.vyoma.space",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Space and earth observation",
       "focus": "Space awareness",
       "notes": "Space-based sensors track debris from orbit"
     },
@@ -1247,6 +1386,7 @@
       "url": "https://www.okapiorbits.space",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Space and earth observation",
       "focus": "Space traffic",
       "notes": "Conjunction risk and manoeuvre planning software"
     },
@@ -1255,6 +1395,7 @@
       "url": "https://www.aldoria.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Space and earth observation",
       "focus": "Space awareness",
       "notes": "Optical station network tracking satellites and debris"
     },
@@ -1263,6 +1404,7 @@
       "url": "https://spaceflux.io",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Space and earth observation",
       "focus": "Space awareness",
       "notes": "Cortex platform tracks satellites and debris optically"
     },
@@ -1271,6 +1413,7 @@
       "url": "https://helvia.ai",
       "country": "Greece",
       "country_code": "GR",
+      "sector": "Customer service and business software",
       "focus": "AI agents",
       "notes": "No-code platform for generative customer service agents"
     },
@@ -1279,6 +1422,7 @@
       "url": "https://www.arkensight.com",
       "country": "Croatia",
       "country_code": "HR",
+      "sector": "Manufacturing and materials",
       "focus": "Computer vision",
       "notes": "Detects asset damage from CCTV, drone and satellite imagery"
     },
@@ -1287,6 +1431,7 @@
       "url": "https://www.gladia.io",
       "country": "France",
       "country_code": "FR",
+      "sector": "Language and speech",
       "focus": "Speech",
       "notes": "Real-time speech-to-text API, acquired by OVHcloud"
     },
@@ -1295,6 +1440,7 @@
       "url": "https://www.respeecher.com",
       "country": "Ukraine",
       "country_code": "UA",
+      "sector": "Media, creative and sports",
       "focus": "Voice AI",
       "notes": "Speech-to-speech voice cloning for film and games"
     },
@@ -1303,6 +1449,7 @@
       "url": "https://netai.tech",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Energy, climate and agriculture",
       "focus": "Telecom",
       "notes": "Traffic analytics that cut radio access network energy"
     },
@@ -1311,6 +1458,7 @@
       "url": "https://www.signapse.ai",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Language and speech",
       "focus": "Accessibility",
       "notes": "Generative sign language translation for transport announcements"
     },
@@ -1319,6 +1467,7 @@
       "url": "https://www.capito.eu",
       "country": "Austria",
       "country_code": "AT",
+      "sector": "Language and speech",
       "focus": "Accessibility",
       "notes": "Simplifies text into easy-to-understand language levels"
     },
@@ -1327,6 +1476,7 @@
       "url": "https://mimi.io",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Health and life sciences",
       "focus": "Audio",
       "notes": "Hearing tests and sound personalisation for consumer devices"
     },
@@ -1335,6 +1485,7 @@
       "url": "https://www.amberscript.com",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Language and speech",
       "focus": "Speech",
       "notes": "Transcription and subtitling in more than 80 languages"
     },
@@ -1343,6 +1494,7 @@
       "url": "https://everseen.com",
       "country": "Ireland",
       "country_code": "IE",
+      "sector": "Retail and marketing",
       "focus": "Retail",
       "notes": "Vision AI for checkout loss prevention"
     },
@@ -1351,6 +1503,7 @@
       "url": "https://www.nestai.com",
       "country": "Finland",
       "country_code": "FI",
+      "sector": "Defence",
       "focus": "Defence",
       "notes": "NestOS autonomy layer for unmanned vehicles"
     },
@@ -1359,6 +1512,7 @@
       "url": "https://www.aiforia.com",
       "country": "Finland",
       "country_code": "FI",
+      "sector": "Health and life sciences",
       "focus": "Pathology",
       "notes": "CE-IVD deep learning image analysis for labs"
     },
@@ -1367,6 +1521,7 @@
       "url": "https://teton.ai",
       "country": "Denmark",
       "country_code": "DK",
+      "sector": "Health and life sciences",
       "focus": "Healthcare",
       "notes": "Computer vision monitoring for wards and care homes"
     },
@@ -1375,6 +1530,7 @@
       "url": "https://www.auve.tech",
       "country": "Estonia",
       "country_code": "EE",
+      "sector": "Transport and supply chain",
       "focus": "Autonomous vehicles",
       "notes": "Level 4 shuttles for last-mile transport"
     },
@@ -1383,6 +1539,7 @@
       "url": "https://www.entrixenergy.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Energy, climate and agriculture",
       "focus": "Energy trading",
       "notes": "AI battery optimisation across European power markets"
     },
@@ -1391,6 +1548,7 @@
       "url": "https://capaloai.com",
       "country": "Finland",
       "country_code": "FI",
+      "sector": "Energy, climate and agriculture",
       "focus": "Energy",
       "notes": "Virtual power plant for battery storage trading"
     },
@@ -1399,6 +1557,7 @@
       "url": "https://sympower.net",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Energy, climate and agriculture",
       "focus": "Grid flexibility",
       "notes": "Aggregates industrial demand response for grid operators"
     },
@@ -1407,6 +1566,7 @@
       "url": "https://www.xfarm.ag",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Energy, climate and agriculture",
       "focus": "Agriculture",
       "notes": "Farm management with geospatial crop analytics"
     },
@@ -1415,6 +1575,7 @@
       "url": "https://www.agrivi.com",
       "country": "Croatia",
       "country_code": "HR",
+      "sector": "Energy, climate and agriculture",
       "focus": "Agriculture",
       "notes": "Farm management and crop disease detection"
     },
@@ -1423,6 +1584,7 @@
       "url": "https://www.aikido.dev",
       "country": "Belgium",
       "country_code": "BE",
+      "sector": "Security and identity",
       "focus": "Cybersecurity",
       "notes": "Developer-first scanning with AI AutoFix pull requests"
     },
@@ -1431,6 +1593,7 @@
       "url": "https://mideind.is",
       "country": "Iceland",
       "country_code": "IS",
+      "sector": "Language and speech",
       "focus": "Language technology",
       "notes": "Icelandic NLP, translation models and the Embla assistant"
     },
@@ -1439,6 +1602,7 @@
       "url": "https://www.dte.ai",
       "country": "Iceland",
       "country_code": "IS",
+      "sector": "Manufacturing and materials",
       "focus": "Metals",
       "notes": "Real-time molten metal analysis in aluminium smelters"
     },
@@ -1447,6 +1611,7 @@
       "url": "https://www.zvook.tech",
       "country": "Ukraine",
       "country_code": "UA",
+      "sector": "Defence",
       "focus": "Defence",
       "notes": "Passive acoustic sensors that detect drones and missiles"
     },
@@ -1455,6 +1620,7 @@
       "url": "https://www.checkmarble.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Finance and insurance",
       "focus": "Financial crime",
       "notes": "Self-hosted fraud and AML decision engine"
     },
@@ -1463,6 +1629,7 @@
       "url": "https://www.bits.bi",
       "country": "Sweden",
       "country_code": "SE",
+      "sector": "Finance and insurance",
       "focus": "Compliance",
       "notes": "Onboarding, KYB and AML workflows for fintechs"
     },
@@ -1471,6 +1638,7 @@
       "url": "https://salv.com",
       "country": "Estonia",
       "country_code": "EE",
+      "sector": "Finance and insurance",
       "focus": "Financial crime",
       "notes": "Cross-bank AML screening and information sharing"
     },
@@ -1479,6 +1647,7 @@
       "url": "https://www.fourthline.com",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Security and identity",
       "focus": "Identity",
       "notes": "Identity verification and compliance, merged with Veridas"
     },
@@ -1487,6 +1656,7 @@
       "url": "https://anybotics.com",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Robotics",
       "focus": "Robotics",
       "notes": "Legged ANYmal robots for industrial inspection"
     },
@@ -1495,6 +1665,7 @@
       "url": "https://www.agile-robots.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Robotics",
       "focus": "Robotics",
       "notes": "Force-controlled robot arms and vision systems"
     },
@@ -1503,6 +1674,7 @@
       "url": "https://www.exotec.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Robotics",
       "focus": "Warehouse robotics",
       "notes": "Skypod robots for warehouse order picking"
     },
@@ -1511,6 +1683,7 @@
       "url": "https://www.dexory.com",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Robotics",
       "focus": "Warehouse robotics",
       "notes": "Inventory-scanning robots and digital twin"
     },
@@ -1519,6 +1692,7 @@
       "url": "https://www.sekoia.io",
       "country": "France",
       "country_code": "FR",
+      "sector": "Security and identity",
       "focus": "Cybersecurity",
       "notes": "AI-driven XDR and cyber threat intelligence"
     },
@@ -1527,6 +1701,7 @@
       "url": "https://harfanglab.io",
       "country": "France",
       "country_code": "FR",
+      "sector": "Security and identity",
       "focus": "Cybersecurity",
       "notes": "Endpoint detection and response, BSI certified"
     },
@@ -1535,6 +1710,7 @@
       "url": "https://sosafe-awareness.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Security and identity",
       "focus": "Cybersecurity",
       "notes": "Phishing simulation and human risk management"
     },
@@ -1543,6 +1719,7 @@
       "url": "https://www.overstory.com",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Space and earth observation",
       "focus": "Earth observation",
       "notes": "Satellite vegetation analytics for power grids"
     },
@@ -1551,6 +1728,7 @@
       "url": "https://www.mitigasolutions.com",
       "country": "Spain",
       "country_code": "ES",
+      "sector": "Energy, climate and agriculture",
       "focus": "Climate risk",
       "notes": "EarthScan physical climate risk modelling"
     },
@@ -1559,6 +1737,7 @@
       "url": "https://vay.io",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Transport and supply chain",
       "focus": "Teledriving",
       "notes": "Remote human drivers deliver and retrieve rental cars"
     },
@@ -1567,6 +1746,7 @@
       "url": "https://embotech.ai",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Transport and supply chain",
       "focus": "Autonomous driving",
       "notes": "TÜV-certified Level 4 for industrial logistics"
     },
@@ -1575,6 +1755,7 @@
       "url": "https://smarteye.se",
       "country": "Sweden",
       "country_code": "SE",
+      "sector": "Transport and supply chain",
       "focus": "Driver monitoring",
       "notes": "Eye-tracking driver monitoring in production vehicles"
     },
@@ -1583,6 +1764,7 @@
       "url": "https://www.ethon.com",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Manufacturing and materials",
       "focus": "Manufacturing",
       "notes": "Defect detection and process analytics, formerly EthonAI"
     },
@@ -1591,6 +1773,7 @@
       "url": "https://luminovo.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Manufacturing and materials",
       "focus": "Electronics",
       "notes": "Quoting and sourcing automation for PCB manufacturers"
     },
@@ -1599,6 +1782,7 @@
       "url": "https://flexciton.com",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Manufacturing and materials",
       "focus": "Semiconductors",
       "notes": "Autonomous production scheduling for wafer fabs"
     },
@@ -1607,6 +1791,7 @@
       "url": "https://www.mindpeak.ai",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Health and life sciences",
       "focus": "Pathology",
       "notes": "CE-IVD scoring software for breast cancer pathology"
     },
@@ -1615,6 +1800,7 @@
       "url": "https://screenpoint-medical.com",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Health and life sciences",
       "focus": "Breast imaging",
       "notes": "Transpara reads screening mammograms"
     },
@@ -1623,6 +1809,7 @@
       "url": "https://www.deepc.ai",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Health and life sciences",
       "focus": "Radiology",
       "notes": "deepcOS, vendor-neutral platform for imaging AI"
     },
@@ -1631,6 +1818,7 @@
       "url": "https://tandemhealth.ai",
       "country": "Sweden",
       "country_code": "SE",
+      "sector": "Health and life sciences",
       "focus": "Healthcare",
       "notes": "MDR Class IIa AI scribe for clinicians"
     },
@@ -1639,6 +1827,7 @@
       "url": "https://www.hyperexponential.com",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Finance and insurance",
       "focus": "Insurance",
       "notes": "Pricing software for insurers, acquired by Guidewire"
     },
@@ -1647,6 +1836,7 @@
       "url": "https://artificial.io",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Finance and insurance",
       "focus": "Insurance",
       "notes": "Digital broking and underwriting for the London market"
     },
@@ -1655,6 +1845,7 @@
       "url": "https://www.luigisbox.com",
       "country": "Slovakia",
       "country_code": "SK",
+      "sector": "Retail and marketing",
       "focus": "Retail",
       "notes": "E-commerce search, recommendations and analytics"
     },
@@ -1663,6 +1854,7 @@
       "url": "https://nextail.co",
       "country": "Spain",
       "country_code": "ES",
+      "sector": "Retail and marketing",
       "focus": "Retail",
       "notes": "Merchandise planning and allocation for fashion"
     },
@@ -1671,6 +1863,7 @@
       "url": "https://7learnings.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Retail and marketing",
       "focus": "Retail",
       "notes": "Predictive pricing for retailers and brands"
     },
@@ -1679,6 +1872,7 @@
       "url": "https://www.voicemod.net",
       "country": "Spain",
       "country_code": "ES",
+      "sector": "Media, creative and sports",
       "focus": "Voice AI",
       "notes": "Real-time voice changer and soundboard"
     },
@@ -1687,6 +1881,7 @@
       "url": "https://www.aiva.ai",
       "country": "Luxembourg",
       "country_code": "LU",
+      "sector": "Media, creative and sports",
       "focus": "Music",
       "notes": "AI composition for film, games and advertising"
     },
@@ -1695,6 +1890,7 @@
       "url": "https://klang.io",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Media, creative and sports",
       "focus": "Music",
       "notes": "Audio to sheet music and MIDI transcription"
     },
@@ -1703,6 +1899,7 @@
       "url": "https://cyanite.ai",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Media, creative and sports",
       "focus": "Music",
       "notes": "AI tagging and search for music catalogues"
     },
@@ -1711,6 +1908,7 @@
       "url": "https://endel.io",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Media, creative and sports",
       "focus": "Audio",
       "notes": "Adaptive soundscapes for focus and sleep"
     },
@@ -1719,6 +1917,7 @@
       "url": "https://altrove.ai",
       "country": "France",
       "country_code": "FR",
+      "sector": "Manufacturing and materials",
       "focus": "Materials",
       "notes": "Rare-earth-free magnetic materials designed by AI"
     },
@@ -1727,6 +1926,7 @@
       "url": "https://dunia.ai",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Manufacturing and materials",
       "focus": "Materials",
       "notes": "Self-driving labs for catalyst and battery materials"
     },
@@ -1735,6 +1935,7 @@
       "url": "https://alqem.ai",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Manufacturing and materials",
       "focus": "Materials",
       "notes": "Discovery engine built on the Alexandria database"
     },
@@ -1743,6 +1944,7 @@
       "url": "https://chemify.io",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Manufacturing and materials",
       "focus": "Chemistry",
       "notes": "Robotic synthesis of AI-designed molecules, Glasgow"
     },
@@ -1751,6 +1953,7 @@
       "url": "https://lithosquare.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Manufacturing and materials",
       "focus": "Geology",
       "notes": "Geology AI for copper, lithium and nickel exploration"
     },
@@ -1759,6 +1962,7 @@
       "url": "https://monumental.co",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Construction and real estate",
       "focus": "Construction robotics",
       "notes": "Autonomous bricklaying robots for building sites"
     },
@@ -1767,6 +1971,7 @@
       "url": "https://gravisrobotics.com",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Construction and real estate",
       "focus": "Heavy machinery",
       "notes": "Retrofit autonomy for excavators, ETH Zurich spin-off"
     },
@@ -1775,6 +1980,7 @@
       "url": "https://www.navvis.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Construction and real estate",
       "focus": "Spatial data",
       "notes": "Scanners and digital twins for factories and buildings"
     },
@@ -1783,6 +1989,7 @@
       "url": "https://www.planradar.com",
       "country": "Austria",
       "country_code": "AT",
+      "sector": "Construction and real estate",
       "focus": "Site documentation",
       "notes": "AI agents and 360° construction documentation"
     },
@@ -1791,6 +1998,7 @@
       "url": "https://toqua.ai",
       "country": "Belgium",
       "country_code": "BE",
+      "sector": "Transport and supply chain",
       "focus": "Maritime",
       "notes": "Physics-informed ship performance models"
     },
@@ -1799,6 +2007,7 @@
       "url": "https://openairlines.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Transport and supply chain",
       "focus": "Aviation",
       "notes": "SkyBreathe fuel efficiency analytics for airlines"
     },
@@ -1807,6 +2016,7 @@
       "url": "https://www.assaia.com",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Transport and supply chain",
       "focus": "Aviation",
       "notes": "Computer vision for aircraft turnaround monitoring"
     },
@@ -1815,6 +2025,7 @@
       "url": "https://knowunity.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Education and HR",
       "focus": "Education",
       "notes": "AI study companion for school students"
     },
@@ -1823,6 +2034,7 @@
       "url": "https://fobizz.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Education and HR",
       "focus": "Education",
       "notes": "AI tools and training for teachers"
     },
@@ -1831,6 +2043,7 @@
       "url": "https://lingvist.com",
       "country": "Estonia",
       "country_code": "EE",
+      "sector": "Education and HR",
       "focus": "Education",
       "notes": "Adaptive vocabulary learning in 15 languages"
     },
@@ -1839,6 +2052,7 @@
       "url": "https://www.turingcollege.com",
       "country": "Lithuania",
       "country_code": "LT",
+      "sector": "Education and HR",
       "focus": "Education",
       "notes": "AI-personalised data and AI courses"
     },
@@ -1847,6 +2061,7 @@
       "url": "https://www.didask.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Education and HR",
       "focus": "Education",
       "notes": "Cognitive-science e-learning with AI assistant"
     },
@@ -1855,6 +2070,7 @@
       "url": "https://www.techwolf.ai",
       "country": "Belgium",
       "country_code": "BE",
+      "sector": "Education and HR",
       "focus": "HR",
       "notes": "Skills intelligence from work data, acquired by SAP"
     },
@@ -1863,6 +2079,7 @@
       "url": "https://www.zivid.com",
       "country": "Norway",
       "country_code": "NO",
+      "sector": "Robotics",
       "focus": "Machine vision",
       "notes": "3D colour cameras and motion planning for picking robots"
     },
@@ -1871,6 +2088,7 @@
       "url": "https://momentslab.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Media, creative and sports",
       "focus": "Media archives",
       "notes": "AI indexing and search for video archives"
     },
@@ -1879,6 +2097,7 @@
       "url": "https://www.limecraft.com",
       "country": "Belgium",
       "country_code": "BE",
+      "sector": "Media, creative and sports",
       "focus": "Broadcast",
       "notes": "AI subtitling and production workflow for broadcasters"
     },
@@ -1887,6 +2106,7 @@
       "url": "https://unitedrobots.ai",
       "country": "Sweden",
       "country_code": "SE",
+      "sector": "Media, creative and sports",
       "focus": "News automation",
       "notes": "Automated local news text from structured data"
     },
@@ -1895,6 +2115,7 @@
       "url": "https://smartocto.com",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Media, creative and sports",
       "focus": "Editorial analytics",
       "notes": "Content performance analytics and predictions for newsrooms"
     },
@@ -1903,6 +2124,7 @@
       "url": "https://www.twipemobile.com",
       "country": "Belgium",
       "country_code": "BE",
+      "sector": "Media, creative and sports",
       "focus": "Publishing",
       "notes": "Reader personalisation for digital newspaper editions"
     },
@@ -1911,6 +2133,7 @@
       "url": "https://www.relexsolutions.com",
       "country": "Finland",
       "country_code": "FI",
+      "sector": "Transport and supply chain",
       "focus": "Supply chain",
       "notes": "Retail demand forecasting and replenishment"
     },
@@ -1919,6 +2142,7 @@
       "url": "https://www.keelvar.com",
       "country": "Ireland",
       "country_code": "IE",
+      "sector": "Transport and supply chain",
       "focus": "Procurement",
       "notes": "Autonomous sourcing and bid optimisation"
     },
@@ -1927,6 +2151,7 @@
       "url": "https://www.flowlity.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Transport and supply chain",
       "focus": "Supply chain",
       "notes": "AI demand and inventory planning"
     },
@@ -1935,6 +2160,7 @@
       "url": "https://allonic.co",
       "country": "Hungary",
       "country_code": "HU",
+      "sector": "Robotics",
       "focus": "Robotics",
       "notes": "Automated manufacturing of robot bodies"
     },
@@ -1943,6 +2169,7 @@
       "url": "https://www.farseer.com",
       "country": "Croatia",
       "country_code": "HR",
+      "sector": "Legal, tax and public sector",
       "focus": "Financial planning",
       "notes": "AI-native budgeting, forecasting and reporting"
     },
@@ -1951,6 +2178,7 @@
       "url": "https://www.inploi.com",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Education and HR",
       "focus": "HR",
       "notes": "AI agents for high-volume hiring"
     },
@@ -1959,6 +2187,7 @@
       "url": "https://smartex.ai",
       "country": "Portugal",
       "country_code": "PT",
+      "sector": "Manufacturing and materials",
       "focus": "Textiles",
       "notes": "Real-time fabric defect detection for knitting mills"
     },
@@ -1967,6 +2196,7 @@
       "url": "https://www.dotlumen.com",
       "country": "Romania",
       "country_code": "RO",
+      "sector": "Health and life sciences",
       "focus": "Accessibility",
       "notes": "CE-certified guidance glasses for blind users"
     },
@@ -1975,6 +2205,7 @@
       "url": "https://meetgeek.ai",
       "country": "Romania",
       "country_code": "RO",
+      "sector": "Customer service and business software",
       "focus": "Meetings",
       "notes": "Meeting recording, transcription and summaries"
     },
@@ -1983,6 +2214,7 @@
       "url": "https://www.harmattan.ai",
       "country": "France",
       "country_code": "FR",
+      "sector": "Defence",
       "focus": "Defence",
       "notes": "Autonomous ISR and strike drones, electronic warfare"
     },
@@ -1991,6 +2223,7 @@
       "url": "https://www.tytan-technologies.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Defence",
       "focus": "Defence",
       "notes": "METIS interceptor drones for counter-UAS defence"
     },
@@ -1999,6 +2232,7 @@
       "url": "https://alpineeagle.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Defence",
       "focus": "Defence",
       "notes": "Sentinel airborne counter-drone detection and interception"
     },
@@ -2007,6 +2241,7 @@
       "url": "https://www.nordicairdefence.com",
       "country": "Sweden",
       "country_code": "SE",
+      "sector": "Defence",
       "focus": "Defence",
       "notes": "Kreuger explosive-free interceptors for urban areas"
     },
@@ -2015,6 +2250,7 @@
       "url": "https://www.isomorphiclabs.com",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Health and life sciences",
       "focus": "Drug design",
       "notes": "AI drug design engine, Alphabet-owned"
     },
@@ -2023,6 +2259,7 @@
       "url": "https://www.fonoa.com",
       "country": "Ireland",
       "country_code": "IE",
+      "sector": "Legal, tax and public sector",
       "focus": "Tax",
       "notes": "AI agents for global indirect tax compliance"
     },
@@ -2031,6 +2268,7 @@
       "url": "https://www.taxy.io",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Legal, tax and public sector",
       "focus": "Tax",
       "notes": "AI tax assistant for advisory firms, Visma owned"
     },
@@ -2039,6 +2277,7 @@
       "url": "https://www.pennylane.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Legal, tax and public sector",
       "focus": "Accounting",
       "notes": "Automated bookkeeping with AI copilot for advisers"
     },
@@ -2047,6 +2286,7 @@
       "url": "https://silverfin.com",
       "country": "Belgium",
       "country_code": "BE",
+      "sector": "Legal, tax and public sector",
       "focus": "Accounting",
       "notes": "Cloud compliance for accountancy firms, Visma owned"
     },
@@ -2055,6 +2295,7 @@
       "url": "https://xelix.com",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Legal, tax and public sector",
       "focus": "Accounts payable",
       "notes": "AI controls for payment errors and fraud"
     },
@@ -2063,6 +2304,7 @@
       "url": "https://www.enspired-trading.com",
       "country": "Austria",
       "country_code": "AT",
+      "sector": "Energy, climate and agriculture",
       "focus": "Energy trading",
       "notes": "AI trading for batteries on short-term power markets"
     },
@@ -2071,6 +2313,7 @@
       "url": "https://dexterenergy.ai",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Energy, climate and agriculture",
       "focus": "Energy trading",
       "notes": "Forecasting and trade optimisation for renewables and batteries"
     },
@@ -2079,6 +2322,7 @@
       "url": "https://envelio.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Energy, climate and agriculture",
       "focus": "Grid planning",
       "notes": "Distribution grid planning platform, E.ON owned"
     },
@@ -2087,6 +2331,7 @@
       "url": "https://www.eagronom.com",
       "country": "Estonia",
       "country_code": "EE",
+      "sector": "Energy, climate and agriculture",
       "focus": "Agriculture",
       "notes": "Farm software and soil carbon credits"
     },
@@ -2095,6 +2340,7 @@
       "url": "https://www.legalfly.com",
       "country": "Belgium",
       "country_code": "BE",
+      "sector": "Legal, tax and public sector",
       "focus": "Legal",
       "notes": "AI for in-house legal, compliance and procurement teams"
     },
@@ -2103,6 +2349,7 @@
       "url": "https://brightflag.com",
       "country": "Ireland",
       "country_code": "IE",
+      "sector": "Legal, tax and public sector",
       "focus": "Legal",
       "notes": "Legal spend and matter management, Wolters Kluwer since 2025"
     },
@@ -2111,6 +2358,7 @@
       "url": "https://www.lexroom.ai",
       "country": "Italy",
       "country_code": "IT",
+      "sector": "Legal, tax and public sector",
       "focus": "Legal",
       "notes": "Legal research for civil law jurisdictions"
     },
@@ -2119,6 +2367,7 @@
       "url": "https://www.cognigy.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Customer service and business software",
       "focus": "Conversational AI",
       "notes": "Enterprise voice and chat agents, acquired by NiCE"
     },
@@ -2127,6 +2376,7 @@
       "url": "https://www.govradar.net",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Legal, tax and public sector",
       "focus": "Public procurement",
       "notes": "Drafts public tender documents, statewide licence in NRW"
     },
@@ -2135,6 +2385,7 @@
       "url": "https://www.citymind.tech",
       "country": "Czechia",
       "country_code": "CZ",
+      "sector": "Legal, tax and public sector",
       "focus": "Citizen services",
       "notes": "AI agents for municipal websites and helplines"
     },
@@ -2143,6 +2394,7 @@
       "url": "https://www.repodo.com",
       "country": "Denmark",
       "country_code": "DK",
+      "sector": "Legal, tax and public sector",
       "focus": "Audit",
       "notes": "AI-native audit firm for small businesses"
     },
@@ -2151,6 +2403,7 @@
       "url": "https://www.innovatrics.com",
       "country": "Slovakia",
       "country_code": "SK",
+      "sector": "Security and identity",
       "focus": "Biometrics",
       "notes": "Fingerprint and face recognition for national ID systems"
     },
@@ -2159,6 +2412,7 @@
       "url": "https://www.iceye.com",
       "country": "Finland",
       "country_code": "FI",
+      "sector": "Space and earth observation",
       "focus": "Earth observation",
       "notes": "SAR satellite constellation and flood analytics"
     },
@@ -2167,6 +2421,7 @@
       "url": "https://www.satellitevu.com",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Space and earth observation",
       "focus": "Earth observation",
       "notes": "Thermal imaging satellites for activity intelligence"
     },
@@ -2175,6 +2430,7 @@
       "url": "https://picterra.ai",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Space and earth observation",
       "focus": "Earth observation",
       "notes": "No-code platform for geospatial machine learning models"
     },
@@ -2183,6 +2439,7 @@
       "url": "https://ask.earth",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Space and earth observation",
       "focus": "Geospatial AI",
       "notes": "Agentic search over satellite and geospatial data"
     },
@@ -2191,6 +2448,7 @@
       "url": "https://www.napier.ai",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Finance and insurance",
       "focus": "Financial crime",
       "notes": "AML transaction monitoring and screening for banks"
     },
@@ -2199,6 +2457,7 @@
       "url": "https://strise.ai",
       "country": "Norway",
       "country_code": "NO",
+      "sector": "Finance and insurance",
       "focus": "Financial crime",
       "notes": "AI-native AML and KYB automation"
     },
@@ -2207,6 +2466,7 @@
       "url": "https://www.withsecure.com",
       "country": "Finland",
       "country_code": "FI",
+      "sector": "Security and identity",
       "focus": "Cybersecurity",
       "notes": "Elements platform with Luminen GenAI assistant"
     },
@@ -2215,6 +2475,7 @@
       "url": "https://guardsix.com",
       "country": "Denmark",
       "country_code": "DK",
+      "sector": "Security and identity",
       "focus": "Cybersecurity",
       "notes": "SIEM, NDR and SOAR platform, formerly Logpoint"
     },
@@ -2223,6 +2484,7 @@
       "url": "https://www.tines.com",
       "country": "Ireland",
       "country_code": "IE",
+      "sector": "Security and identity",
       "focus": "Security automation",
       "notes": "No-code workflow automation for security teams"
     },
@@ -2231,6 +2493,7 @@
       "url": "https://kili-technology.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Customer service and business software",
       "focus": "Data labelling",
       "notes": "Annotation and LLM evaluation for enterprises"
     },
@@ -2239,6 +2502,7 @@
       "url": "https://toloka.ai",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Customer service and business software",
       "focus": "Data labelling",
       "notes": "Human data for model training and evaluation"
     },
@@ -2247,6 +2511,7 @@
       "url": "https://humansintheloop.org",
       "country": "Bulgaria",
       "country_code": "BG",
+      "sector": "Customer service and business software",
       "focus": "Data labelling",
       "notes": "Annotation work for conflict-affected communities"
     },
@@ -2255,6 +2520,7 @@
       "url": "https://trapview.com",
       "country": "Slovenia",
       "country_code": "SI",
+      "sector": "Energy, climate and agriculture",
       "focus": "Agriculture",
       "notes": "Automated insect traps with AI pest forecasting"
     },
@@ -2263,6 +2529,7 @@
       "url": "https://synerise.com",
       "country": "Poland",
       "country_code": "PL",
+      "sector": "Retail and marketing",
       "focus": "Customer data",
       "notes": "Behavioural AI for retail, banking and telecom"
     },
@@ -2271,6 +2538,7 @@
       "url": "https://wandelbots.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Robotics",
       "focus": "Robotics",
       "notes": "NOVA robot programming platform and TracePen teaching device"
     },
@@ -2279,6 +2547,7 @@
       "url": "https://gbionics.ai",
       "country": "Italy",
       "country_code": "IT",
+      "sector": "Robotics",
       "focus": "Robotics",
       "notes": "GENE.01 humanoid with tactile skin, IIT spin-off"
     },
@@ -2287,6 +2556,7 @@
       "url": "https://ominimo.ai",
       "country": "Hungary",
       "country_code": "HU",
+      "sector": "Finance and insurance",
       "focus": "Insurance",
       "notes": "Machine learning pricing for motor insurance"
     },
@@ -2295,6 +2565,7 @@
       "url": "https://dixa.com",
       "country": "Denmark",
       "country_code": "DK",
+      "sector": "Customer service and business software",
       "focus": "Customer service",
       "notes": "Agentic support platform with the Mim AI agent"
     },
@@ -2303,6 +2574,7 @@
       "url": "https://telli.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Customer service and business software",
       "focus": "Customer operations",
       "notes": "AI voice and chat agents for consumer brands"
     },
@@ -2311,6 +2583,7 @@
       "url": "https://www.reson8.dev",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Language and speech",
       "focus": "Speech",
       "notes": "Customisable speech recognition for European languages"
     },
@@ -2319,6 +2592,7 @@
       "url": "https://klang.ai",
       "country": "Sweden",
       "country_code": "SE",
+      "sector": "Language and speech",
       "focus": "Speech",
       "notes": "Conversation transcription, open Nordic speech-to-text models"
     },
@@ -2327,6 +2601,7 @@
       "url": "https://entalpic.ai",
       "country": "France",
       "country_code": "FR",
+      "sector": "Manufacturing and materials",
       "focus": "Materials",
       "notes": "AI materials discovery for chemistry and semiconductors"
     },
@@ -2335,6 +2610,7 @@
       "url": "https://molecule.one",
       "country": "Poland",
       "country_code": "PL",
+      "sector": "Manufacturing and materials",
       "focus": "Chemistry",
       "notes": "Retrosynthesis AI with high-throughput experimentation lab"
     },
@@ -2343,6 +2619,7 @@
       "url": "https://skyfora.com",
       "country": "Finland",
       "country_code": "FI",
+      "sector": "Energy, climate and agriculture",
       "focus": "Weather",
       "notes": "GNSS weather sensing from telecom networks"
     },
@@ -2351,6 +2628,7 @@
       "url": "https://www.meteomatics.com",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Energy, climate and agriculture",
       "focus": "Weather",
       "notes": "Weather API, Meteodrones and AI forecast models"
     },
@@ -2359,6 +2637,7 @@
       "url": "https://luna.systems",
       "country": "Ireland",
       "country_code": "IE",
+      "sector": "Transport and supply chain",
       "focus": "Rider assistance",
       "notes": "On-device camera AI for cyclists and motorcyclists"
     },
@@ -2367,6 +2646,7 @@
       "url": "https://www.evercam.com",
       "country": "Ireland",
       "country_code": "IE",
+      "sector": "Construction and real estate",
       "focus": "Construction",
       "notes": "Site cameras with AI progress tracking"
     },
@@ -2375,6 +2655,7 @@
       "url": "https://conmeet.io",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Construction and real estate",
       "focus": "Construction",
       "notes": "AI operating system for building trades"
     },
@@ -2383,6 +2664,7 @@
       "url": "https://www.reebuild.com",
       "country": "Austria",
       "country_code": "AT",
+      "sector": "Construction and real estate",
       "focus": "Construction",
       "notes": "Back-office automation for construction and property"
     },
@@ -2391,6 +2673,7 @@
       "url": "https://www.volvetech.com",
       "country": "Norway",
       "country_code": "NO",
+      "sector": "Construction and real estate",
       "focus": "Construction",
       "notes": "Reads tender packages to price and bid"
     },
@@ -2399,6 +2682,7 @@
       "url": "https://biomatter.ai",
       "country": "Lithuania",
       "country_code": "LT",
+      "sector": "Health and life sciences",
       "focus": "Biology",
       "notes": "AI-designed enzymes for industrial customers"
     },
@@ -2407,6 +2691,7 @@
       "url": "https://ipercept.io",
       "country": "Sweden",
       "country_code": "SE",
+      "sector": "Manufacturing and materials",
       "focus": "Manufacturing",
       "notes": "Mechanical health monitoring for CNC machine tools"
     },
@@ -2415,6 +2700,7 @@
       "url": "https://www.spoor.ai",
       "country": "Norway",
       "country_code": "NO",
+      "sector": "Energy, climate and agriculture",
       "focus": "Biodiversity",
       "notes": "Camera vision tracks birds around wind farms"
     },
@@ -2423,6 +2709,7 @@
       "url": "https://www.smartly.io",
       "country": "Finland",
       "country_code": "FI",
+      "sector": "Retail and marketing",
       "focus": "Advertising",
       "notes": "Paid social creative automation, Providence majority-owned since 2019"
     },
@@ -2431,6 +2718,7 @@
       "url": "https://www.adverity.com",
       "country": "Austria",
       "country_code": "AT",
+      "sector": "Retail and marketing",
       "focus": "Marketing data",
       "notes": "Marketing data integration and AI analytics"
     },
@@ -2439,6 +2727,7 @@
       "url": "https://peec.ai",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Retail and marketing",
       "focus": "Brand visibility",
       "notes": "Tracks how brands appear in AI search answers"
     },
@@ -2447,6 +2736,7 @@
       "url": "https://www.kpler.com",
       "country": "Belgium",
       "country_code": "BE",
+      "sector": "Transport and supply chain",
       "focus": "Maritime data",
       "notes": "Cargo and vessel flow intelligence for commodity traders"
     },
@@ -2455,6 +2745,7 @@
       "url": "https://hefringmarine.com",
       "country": "Iceland",
       "country_code": "IS",
+      "sector": "Transport and supply chain",
       "focus": "Maritime",
       "notes": "Onboard speed and safety guidance for vessels"
     },
@@ -2463,6 +2754,7 @@
       "url": "https://www.infobip.com",
       "country": "Croatia",
       "country_code": "HR",
+      "sector": "Customer service and business software",
       "focus": "Customer engagement",
       "notes": "AgentOS platform for autonomous customer conversations"
     },
@@ -2471,6 +2763,7 @@
       "url": "https://flinn.ai",
       "country": "Austria",
       "country_code": "AT",
+      "sector": "Health and life sciences",
       "focus": "Medtech compliance",
       "notes": "Regulatory and quality automation for medical devices"
     },
@@ -2479,6 +2772,7 @@
       "url": "https://fonio.ai",
       "country": "Austria",
       "country_code": "AT",
+      "sector": "Customer service and business software",
       "focus": "Voice agents",
       "notes": "AI phone agents for small businesses"
     },
@@ -2487,6 +2781,7 @@
       "url": "https://ed.ai",
       "country": "France",
       "country_code": "FR",
+      "sector": "Education and HR",
       "focus": "Education",
       "notes": "Grading assistant for school teachers"
     },
@@ -2495,6 +2790,7 @@
       "url": "https://gizmo.ai",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Education and HR",
       "focus": "Education",
       "notes": "AI flashcards and quizzes from study material"
     },
@@ -2503,6 +2799,7 @@
       "url": "https://www.mona-ai.de",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Education and HR",
       "focus": "Recruiting",
       "notes": "AI agents for sourcing and screening candidates"
     },
@@ -2511,6 +2808,7 @@
       "url": "https://www.visor.ai",
       "country": "Portugal",
       "country_code": "PT",
+      "sector": "Finance and insurance",
       "focus": "Customer service",
       "notes": "Conversational agents for banking and insurance"
     },
@@ -2519,6 +2817,7 @@
       "url": "https://kopa.ai",
       "country": "Lithuania",
       "country_code": "LT",
+      "sector": "Retail and marketing",
       "focus": "E-commerce",
       "notes": "AI agents for online store operations"
     },
@@ -2527,6 +2826,7 @@
       "url": "https://tryholo.ai",
       "country": "Lithuania",
       "country_code": "LT",
+      "sector": "Retail and marketing",
       "focus": "Marketing",
       "notes": "Campaign automation for small businesses"
     },
@@ -2535,6 +2835,7 @@
       "url": "https://plumerai.com",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Security and identity",
       "focus": "Computer vision",
       "notes": "On-device people detection for smart cameras"
     },
@@ -2543,6 +2844,7 @@
       "url": "https://www.ubotica.com",
       "country": "Ireland",
       "country_code": "IE",
+      "sector": "Space and earth observation",
       "focus": "Space",
       "notes": "Onboard satellite AI for Earth observation"
     },
@@ -2551,6 +2853,7 @@
       "url": "https://iridalabs.com",
       "country": "Greece",
       "country_code": "GR",
+      "sector": "Manufacturing and materials",
       "focus": "Computer vision",
       "notes": "Edge vision AI, Renesas subsidiary since 2026"
     },
@@ -2559,6 +2862,7 @@
       "url": "https://www.voize.ai",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Health and life sciences",
       "focus": "Healthcare",
       "notes": "Speech documentation for nurses and care homes"
     },
@@ -2567,6 +2871,7 @@
       "url": "https://mediantechnologies.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Health and life sciences",
       "focus": "Medical imaging",
       "notes": "eyonis LCS lung cancer screening software"
     },
@@ -2575,6 +2880,7 @@
       "url": "https://hexafarms.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Energy, climate and agriculture",
       "focus": "Agriculture",
       "notes": "AI greenhouse monitoring, yield forecasting and pest detection"
     },
@@ -2583,6 +2889,7 @@
       "url": "https://www.computomics.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Energy, climate and agriculture",
       "focus": "Agriculture",
       "notes": "Machine learning for climate-smart plant breeding"
     },
@@ -2591,6 +2898,7 @@
       "url": "https://bbleap.com",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Energy, climate and agriculture",
       "focus": "Agriculture",
       "notes": "Plant-level precision spraying retrofits for sprayers"
     },
@@ -2599,6 +2907,7 @@
       "url": "https://www.cergenx.com",
       "country": "Ireland",
       "country_code": "IE",
+      "sector": "Health and life sciences",
       "focus": "Neonatal care",
       "notes": "Wave screens newborn brain injury from EEG"
     },
@@ -2607,6 +2916,7 @@
       "url": "https://gridbeyond.com",
       "country": "Ireland",
       "country_code": "IE",
+      "sector": "Energy, climate and agriculture",
       "focus": "Demand response",
       "notes": "Flexibility and demand-side management for industrial energy users"
     },
@@ -2615,6 +2925,7 @@
       "url": "https://enode.com",
       "country": "Norway",
       "country_code": "NO",
+      "sector": "Energy, climate and agriculture",
       "focus": "Energy APIs",
       "notes": "One API for EVs, chargers, inverters and batteries"
     },
@@ -2623,6 +2934,7 @@
       "url": "https://rogervoice.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Language and speech",
       "focus": "Accessibility",
       "notes": "Real-time call captioning for deaf users"
     },
@@ -2631,6 +2943,7 @@
       "url": "https://www.tobii.com",
       "country": "Sweden",
       "country_code": "SE",
+      "sector": "Manufacturing and materials",
       "focus": "Eye tracking",
       "notes": "Gaze interaction and attention computing, Nasdaq listed"
     },
@@ -2639,6 +2952,7 @@
       "url": "https://phrase.com",
       "country": "Czechia",
       "country_code": "CZ",
+      "sector": "Language and speech",
       "focus": "Localisation",
       "notes": "Translation management, Carlyle majority-owned since 2020"
     },
@@ -2647,6 +2961,7 @@
       "url": "https://crowdin.com",
       "country": "Estonia",
       "country_code": "EE",
+      "sector": "Language and speech",
       "focus": "Localisation",
       "notes": "AI localisation platform for apps and games"
     },
@@ -2655,6 +2970,7 @@
       "url": "https://www.interprefy.com",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Language and speech",
       "focus": "Interpreting",
       "notes": "Live captions, interpreting and AI meeting summaries"
     },
@@ -2663,6 +2979,7 @@
       "url": "https://satim.co",
       "country": "Poland",
       "country_code": "PL",
+      "sector": "Defence",
       "focus": "Defence",
       "notes": "OREC engine classifies objects in SAR imagery"
     },
@@ -2671,6 +2988,7 @@
       "url": "https://intelic.ai",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Defence",
       "focus": "Defence",
       "notes": "Nexus autonomy layer for unmanned systems, formerly Avalor AI"
     },
@@ -2679,6 +2997,7 @@
       "url": "https://www.sinequa.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Customer service and business software",
       "focus": "Enterprise search",
       "notes": "RAG-based enterprise search, ChapsVision subsidiary since 2024"
     },
@@ -2687,6 +3006,7 @@
       "url": "https://exein.io",
       "country": "Italy",
       "country_code": "IT",
+      "sector": "Security and identity",
       "focus": "Cybersecurity",
       "notes": "Kernel-level runtime security for connected devices"
     },
@@ -2695,6 +3015,7 @@
       "url": "https://quointelligence.eu",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Security and identity",
       "focus": "Cybersecurity",
       "notes": "Threat intelligence for NIS2 and DORA compliance"
     },
@@ -2703,6 +3024,7 @@
       "url": "https://www.qevlar.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Security and identity",
       "focus": "Cybersecurity",
       "notes": "Agentic AI for security operations centre investigations"
     },
@@ -2711,6 +3033,7 @@
       "url": "https://escape.tech",
       "country": "France",
       "country_code": "FR",
+      "sector": "Security and identity",
       "focus": "Cybersecurity",
       "notes": "AI offensive security testing for APIs"
     },
@@ -2719,6 +3042,7 @@
       "url": "https://www.mimicrobotics.com",
       "country": "Switzerland",
       "country_code": "CH",
+      "sector": "Robotics",
       "focus": "Robotics",
       "notes": "Dexterous robot hands for industrial automation"
     },
@@ -2727,6 +3051,7 @@
       "url": "https://www.rob.co",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Robotics",
       "focus": "Robotics",
       "notes": "Modular industrial robots for mid-sized manufacturers"
     },
@@ -2735,6 +3060,7 @@
       "url": "https://www.spektr.com",
       "country": "Denmark",
       "country_code": "DK",
+      "sector": "Finance and insurance",
       "focus": "Compliance",
       "notes": "AI agents for KYC, KYB and transaction monitoring"
     },
@@ -2743,6 +3069,7 @@
       "url": "https://www.scisports.com",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Media, creative and sports",
       "focus": "Sports",
       "notes": "Football data and scouting, VANAD-owned since 2024"
     },
@@ -2751,6 +3078,7 @@
       "url": "https://sportlight.ai",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Media, creative and sports",
       "focus": "Sports",
       "notes": "LiDAR athlete tracking for Premier League stadiums"
     },
@@ -2759,6 +3087,7 @@
       "url": "https://36zerovision.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Manufacturing and materials",
       "focus": "Manufacturing",
       "notes": "Visual inspection trained on few sample images"
     },
@@ -2767,6 +3096,7 @@
       "url": "https://www.sensorfact.eu",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Manufacturing and materials",
       "focus": "Manufacturing",
       "notes": "Machine energy monitoring, ABB subsidiary since 2025"
     },
@@ -2775,6 +3105,7 @@
       "url": "https://synthflow.ai",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Customer service and business software",
       "focus": "Voice agents",
       "notes": "No-code phone agents for enterprises"
     },
@@ -2783,6 +3114,7 @@
       "url": "https://phonexia.com",
       "country": "Czechia",
       "country_code": "CZ",
+      "sector": "Security and identity",
       "focus": "Voice biometrics",
       "notes": "Speaker identification and deepfake detection, Crescendo-owned since 2025"
     },
@@ -2791,6 +3123,7 @@
       "url": "https://www.cleafy.com",
       "country": "Italy",
       "country_code": "IT",
+      "sector": "Finance and insurance",
       "focus": "Banking fraud",
       "notes": "Detects account takeover and banking malware"
     },
@@ -2799,6 +3132,7 @@
       "url": "https://gradient-labs.ai",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Finance and insurance",
       "focus": "Financial services",
       "notes": "Support agents for regulated financial firms"
     },
@@ -2807,6 +3141,7 @@
       "url": "https://www.expert.ai",
       "country": "Italy",
       "country_code": "IT",
+      "sector": "Language and speech",
       "focus": "NLP",
       "notes": "Hybrid language platform, listed on Euronext Growth Milan"
     },
@@ -2815,6 +3150,7 @@
       "url": "https://indigo.ai",
       "country": "Italy",
       "country_code": "IT",
+      "sector": "Customer service and business software",
       "focus": "AI agents",
       "notes": "No-code support assistants, Vedrai majority-owned since 2022"
     },
@@ -2823,6 +3159,7 @@
       "url": "https://fernride.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Transport and supply chain",
       "focus": "Logistics",
       "notes": "Driverless terminal tractors, Quantum Systems subsidiary since 2025"
     },
@@ -2831,6 +3168,7 @@
       "url": "https://port-xchange.com",
       "country": "Netherlands",
       "country_code": "NL",
+      "sector": "Transport and supply chain",
       "focus": "Shipping",
       "notes": "AI port call predictions for just-in-time arrivals"
     },
@@ -2839,6 +3177,7 @@
       "url": "https://conlio.com",
       "country": "Germany",
       "country_code": "DE",
+      "sector": "Transport and supply chain",
       "focus": "Logistics",
       "notes": "Checks road freight documents before payment"
     },
@@ -2847,6 +3186,7 @@
       "url": "https://endra.ai",
       "country": "Sweden",
       "country_code": "SE",
+      "sector": "Construction and real estate",
       "focus": "Construction",
       "notes": "AI for mechanical, electrical and plumbing design"
     },
@@ -2855,6 +3195,7 @@
       "url": "https://greenly.earth",
       "country": "France",
       "country_code": "FR",
+      "sector": "Energy, climate and agriculture",
       "focus": "Carbon accounting",
       "notes": "EcoPilot assistant for emissions reporting, acquired Normative"
     },
@@ -2863,6 +3204,7 @@
       "url": "https://rainbow.ai",
       "country": "Poland",
       "country_code": "PL",
+      "sector": "Energy, climate and agriculture",
       "focus": "Weather",
       "notes": "Minute-level nowcasting from radar and satellite"
     },
@@ -2871,6 +3213,7 @@
       "url": "https://www.maritimerobotics.com",
       "country": "Norway",
       "country_code": "NO",
+      "sector": "Transport and supply chain",
       "focus": "Maritime autonomy",
       "notes": "Uncrewed surface vessels with autonomous navigation"
     },
@@ -2879,6 +3222,7 @@
       "url": "https://conveo.ai",
       "country": "Belgium",
       "country_code": "BE",
+      "sector": "Retail and marketing",
       "focus": "Consumer research",
       "notes": "AI-moderated video interviews at survey scale"
     },
@@ -2887,6 +3231,7 @@
       "url": "https://veesion.io",
       "country": "France",
       "country_code": "FR",
+      "sector": "Retail and marketing",
       "focus": "Retail",
       "notes": "Gesture recognition flags shoplifting in store video"
     },
@@ -2895,6 +3240,7 @@
       "url": "https://www.vusion.com",
       "country": "France",
       "country_code": "FR",
+      "sector": "Retail and marketing",
       "focus": "Retail",
       "notes": "Shelf cameras and digital labels for stores"
     },
@@ -2903,6 +3249,7 @@
       "url": "https://depict.ai",
       "country": "Sweden",
       "country_code": "SE",
+      "sector": "Retail and marketing",
       "focus": "E-commerce",
       "notes": "Search and recommendations for fashion retailers"
     },
@@ -2911,6 +3258,7 @@
       "url": "https://www.rtbhouse.com",
       "country": "Poland",
       "country_code": "PL",
+      "sector": "Retail and marketing",
       "focus": "Advertising",
       "notes": "Deep learning retargeting and retail media"
     },
@@ -2919,6 +3267,7 @@
       "url": "https://www.threatmark.com",
       "country": "Czechia",
       "country_code": "CZ",
+      "sector": "Finance and insurance",
       "focus": "Fraud",
       "notes": "Behavioural biometrics against account takeover and scams"
     },
@@ -2927,6 +3276,7 @@
       "url": "https://www.ximilar.com",
       "country": "Czechia",
       "country_code": "CZ",
+      "sector": "Retail and marketing",
       "focus": "Computer vision",
       "notes": "Visual search and custom image recognition models"
     },
@@ -2935,6 +3285,7 @@
       "url": "https://www.brainomix.com",
       "country": "UK",
       "country_code": "GB",
+      "sector": "Health and life sciences",
       "focus": "Stroke imaging",
       "notes": "e-Stroke and e-Lung analysis, Oxford spin-out"
     },
@@ -2943,6 +3294,7 @@
       "url": "https://idoven.ai",
       "country": "Spain",
       "country_code": "ES",
+      "sector": "Health and life sciences",
       "focus": "Cardiology",
       "notes": "Willem AI-ECG platform, CE-marked Class IIa"
     }

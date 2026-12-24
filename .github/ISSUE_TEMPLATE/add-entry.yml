@@ -9,9 +9,24 @@ body:
       label: Category
       options:
         - Company - Foundation models
-        - Company - Applied AI
         - Company - AI infrastructure
         - Company - AI tools
+        - Applied AI - Construction and real estate
+        - Applied AI - Customer service and business software
+        - Applied AI - Defence
+        - Applied AI - Education and HR
+        - Applied AI - Energy, climate and agriculture
+        - Applied AI - Finance and insurance
+        - Applied AI - Health and life sciences
+        - Applied AI - Language and speech
+        - Applied AI - Legal, tax and public sector
+        - Applied AI - Manufacturing and materials
+        - Applied AI - Media, creative and sports
+        - Applied AI - Retail and marketing
+        - Applied AI - Robotics
+        - Applied AI - Security and identity
+        - Applied AI - Space and earth observation
+        - Applied AI - Transport and supply chain
         - Research lab
         - Open source project
         - Regulation resource
