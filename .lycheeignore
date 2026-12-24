@@ -9,7 +9,6 @@ https://github.com/jmbarrancoml/awesome-european-ai/stargazers
 # (www.silo.ai redirects to amd.com, which serves 200 to browsers and blocks bots)
 https://www.silo.ai
 https://ecosia.org
-https://eigentech.com
 https://sherpa.ai
 https://onfido.com
 https://turing.ac.uk
@@ -38,8 +37,12 @@ https://www.appliedai.de
 # CHE-275.566.226, active
 https://www.vshn.ch
 
+# Answers 520, a Cloudflare origin error, on some requests and 200 on others
+# since November 2026. Seen from the runner and from a home connection on
+# 24 December 2026. Wayve Technologies Ltd is active, Companies House 10924127
+https://wayve.ai
+
 # Sites with temporary network issues (verified manually)
-https://builder.ai
 https://ellis.eu
 https://tuta.com
 https://xwiki.com

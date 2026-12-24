@@ -113,12 +113,12 @@
       "notes": "Sovereign models, leads EU EUROPA consortium, formerly iGenius"
     },
     {
-      "name": "Almawave",
-      "url": "https://www.almawave.com",
+      "name": "Almawave Labs",
+      "url": "https://www.almawavelabs.com",
       "country": "Italy",
       "country_code": "IT",
       "focus": "LLMs",
-      "notes": "Velvet open-weight models, Almaviva subsidiary since 2025"
+      "notes": "Velvet open-weight models, Almaviva R&D company since 2026"
     },
     {
       "name": "Tilde",
@@ -265,14 +265,6 @@
       "country_code": "SE",
       "focus": "Legal",
       "notes": "AI legal assistant, formerly Leya"
-    },
-    {
-      "name": "Robin AI",
-      "url": "https://robinai.com",
-      "country": "UK",
-      "country_code": "GB",
-      "focus": "Legal",
-      "notes": "AI contract review"
     },
     {
       "name": "Noxtua",
@@ -532,7 +524,7 @@
     },
     {
       "name": "Quibim",
-      "url": "https://quibim.com",
+      "url": "https://quibim.ai",
       "country": "Spain",
       "country_code": "ES",
       "focus": "Medical imaging",
@@ -990,7 +982,7 @@
     },
     {
       "name": "Fractile",
-      "url": "https://fractile.ai",
+      "url": "https://fractile.com",
       "country": "UK",
       "country_code": "GB",
       "focus": "Hardware",
