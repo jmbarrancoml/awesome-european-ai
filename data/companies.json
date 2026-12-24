@@ -1027,6 +1027,14 @@
       "country_code": "DK",
       "focus": "Inference",
       "notes": "Flat-rate OpenAI-compatible API, EU GPUs, prompts not stored"
+    },
+    {
+      "name": "NEOXIS",
+      "url": "https://neoxis.ai",
+      "country": "Bulgaria",
+      "country_code": "BG",
+      "focus": "Cloud",
+      "notes": "Dedicated 8x RTX PRO 6000 GPU servers near Sofia, rented monthly"
     }
   ],
   "tools": [

@@ -184,6 +184,7 @@ Companies building infrastructure for AI workloads.
 | [Standard Compute](https://standardcompute.com) | 🇳🇴 Norway | Inference | OpenAI-compatible LLM gateway that routes each step to the cheapest capable model, opt-in Europe/US processing rules |
 | [Gcore](https://gcore.com) | 🇱🇺 Luxembourg | Inference | GPU cloud and serverless inference across 210+ edge locations |
 | [Vora Compute](https://voracompute.com/inference) | 🇩🇰 Denmark | Inference | Flat-rate OpenAI-compatible API, EU GPUs, prompts not stored |
+| [NEOXIS](https://neoxis.ai) | 🇧🇬 Bulgaria | Cloud | Dedicated 8x RTX PRO 6000 GPU servers near Sofia, rented monthly |
 
 ### AI tools
 
