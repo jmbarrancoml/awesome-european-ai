@@ -86,6 +86,36 @@
       "url": "https://www.vinnova.se/en/",
       "scope": "Sweden",
       "focus": "Swedish innovation agency"
+    },
+    {
+      "name": "Innosuisse",
+      "url": "https://www.innosuisse.admin.ch/en",
+      "scope": "Switzerland",
+      "focus": "Swiss innovation agency, grants and startup coaching"
+    },
+    {
+      "name": "Business Finland",
+      "url": "https://www.businessfinland.fi/en",
+      "scope": "Finland",
+      "focus": "Finnish innovation agency, AI and LUMI compute calls"
+    },
+    {
+      "name": "Sovereign Tech Agency",
+      "url": "https://sovereign.tech",
+      "scope": "Germany",
+      "focus": "Public funding for open source infrastructure"
+    },
+    {
+      "name": "Research Ireland",
+      "url": "https://www.researchireland.ie",
+      "scope": "Ireland",
+      "focus": "Irish research and innovation grants"
+    },
+    {
+      "name": "WASP",
+      "url": "https://wasp-sweden.org",
+      "scope": "Sweden",
+      "focus": "Wallenberg AI and autonomous systems research programme"
     }
   ],
   "events": [
@@ -158,6 +188,48 @@
       "location": "Rotating, Europe",
       "when": "September",
       "focus": "European machine learning research conference"
+    },
+    {
+      "name": "European Big Data Value Forum",
+      "url": "https://european-big-data-value-forum.eu",
+      "location": "Rotating, Europe",
+      "when": "Autumn",
+      "focus": "EU data and AI policy, run by BDVA"
+    },
+    {
+      "name": "AI.SUMMIT",
+      "url": "https://ai.hamburg",
+      "location": "Hamburg, Germany",
+      "when": "November",
+      "focus": "Applied AI, organised by AI.HAMBURG"
+    },
+    {
+      "name": "EurIPS",
+      "url": "https://eurips.cc",
+      "location": "Rotating, Europe",
+      "when": "December",
+      "focus": "NeurIPS satellite co-developed with ELLIS"
+    },
+    {
+      "name": "ECAI",
+      "url": "https://eurai.org/ecai",
+      "location": "Rotating, Europe",
+      "when": "Varies",
+      "focus": "EurAI's European AI conference"
+    },
+    {
+      "name": "ECCV",
+      "url": "https://eccv.ecva.net",
+      "location": "Rotating, Europe",
+      "when": "September",
+      "focus": "European computer vision conference, held biennially"
+    },
+    {
+      "name": "EEML",
+      "url": "https://www.eeml.eu",
+      "location": "Rotating, Europe",
+      "when": "July",
+      "focus": "Eastern European machine learning summer school"
     }
   ],
   "job_boards": [
@@ -195,6 +267,11 @@
       "name": "AI Expat Jobs",
       "url": "https://aiexpatjobs.com",
       "focus": "UK, Dutch and German AI jobs for visa seekers"
+    },
+    {
+      "name": "No Fluff Jobs",
+      "url": "https://nofluffjobs.com",
+      "focus": "Polish IT jobs with salary ranges, Grupa Pracuj-owned"
     }
   ],
   "communities": [
@@ -263,6 +340,36 @@
       "url": "https://mvepoint.github.io/ki-eu-verzeichnis/",
       "platform": "Website",
       "focus": "German directory of EU-hosted AI tools for SMBs"
+    },
+    {
+      "name": "AIC4NL",
+      "url": "https://aic4nl.nl/en/",
+      "platform": "Website",
+      "focus": "Dutch national AI coalition, merged NL AIC and AiNed"
+    },
+    {
+      "name": "AI Austria",
+      "url": "https://aiaustria.com",
+      "platform": "Website",
+      "focus": "Austrian AI association and ecosystem mapping"
+    },
+    {
+      "name": "AIxIA",
+      "url": "https://aixia.it/en/",
+      "platform": "Website",
+      "focus": "Italian AI association, annual research conference"
+    },
+    {
+      "name": "BDVA",
+      "url": "https://bdva.eu",
+      "platform": "Website",
+      "focus": "European data and AI industry association"
+    },
+    {
+      "name": "APPIA",
+      "url": "https://www.appia.pt",
+      "platform": "Website",
+      "focus": "Portuguese AI association, runs the EPIA conference"
     }
   ],
   "learning": [
@@ -293,6 +400,41 @@
       "country": "Belgium",
       "country_code": "BE",
       "type": "Free course from eleven European universities"
+    },
+    {
+      "name": "Ethics of AI",
+      "url": "https://ethics-of-ai.mooc.fi",
+      "country": "Finland",
+      "country_code": "FI",
+      "type": "Free AI ethics course from Helsinki"
+    },
+    {
+      "name": "KI-Campus",
+      "url": "https://ki-campus.org",
+      "country": "Germany",
+      "country_code": "DE",
+      "type": "Free AI courses from the Stifterverband"
+    },
+    {
+      "name": "Probabilistic ML lectures",
+      "url": "https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/methoden-des-maschinellen-lernens/lehre/probabilistic-machine-learning/",
+      "country": "Germany",
+      "country_code": "DE",
+      "type": "Recorded Bayesian ML course from Tübingen"
+    },
+    {
+      "name": "ÚFAL Deep Learning",
+      "url": "https://ufal.mff.cuni.cz/courses/npfl138",
+      "country": "Czechia",
+      "country_code": "CZ",
+      "type": "Recorded deep learning course from Prague"
+    },
+    {
+      "name": "The Turing Way",
+      "url": "https://book.the-turing-way.org",
+      "country": "UK",
+      "country_code": "GB",
+      "type": "Open handbook for reproducible data science"
     }
   ]
 }

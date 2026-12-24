@@ -552,6 +552,11 @@ Programmes supporting AI research and startups in Europe.
 | [European Research Council](https://erc.europa.eu) | 🇪🇺 EU | Frontier research grants |
 | [CDTI](https://www.cdti.es) | 🇪🇸 Spain | Spanish R&D grants and soft loans |
 | [Vinnova](https://www.vinnova.se/en/) | 🇸🇪 Sweden | Swedish innovation agency |
+| [Innosuisse](https://www.innosuisse.admin.ch/en) | 🇨🇭 Switzerland | Swiss innovation agency, grants and startup coaching |
+| [Business Finland](https://www.businessfinland.fi/en) | 🇫🇮 Finland | Finnish innovation agency, AI and LUMI compute calls |
+| [Sovereign Tech Agency](https://sovereign.tech) | 🇩🇪 Germany | Public funding for open source infrastructure |
+| [Research Ireland](https://www.researchireland.ie) | 🇮🇪 Ireland | Irish research and innovation grants |
+| [WASP](https://wasp-sweden.org) | 🇸🇪 Sweden | Wallenberg AI and autonomous systems research programme |
 
 ---
 
@@ -571,6 +576,12 @@ Major AI events in Europe.
 | [World Summit AI](https://worldsummit.ai) | 🇳🇱 Amsterdam | October | Enterprise AI, ethics and policy |
 | [ai-PULSE](https://www.ai-pulse.eu) | 🇫🇷 Paris | October | AI infrastructure, hosted at Station F |
 | [ECML PKDD](https://ecmlpkdd.org) | 🇪🇺 Rotating | September | European machine learning research conference |
+| [European Big Data Value Forum](https://european-big-data-value-forum.eu) | 🇪🇺 Rotating | Autumn | EU data and AI policy, run by BDVA |
+| [AI.SUMMIT](https://ai.hamburg) | 🇩🇪 Hamburg | November | Applied AI, organised by AI.HAMBURG |
+| [EurIPS](https://eurips.cc) | 🇪🇺 Rotating | December | NeurIPS satellite co-developed with ELLIS |
+| [ECAI](https://eurai.org/ecai) | 🇪🇺 Rotating | Varies | EurAI's European AI conference |
+| [ECCV](https://eccv.ecva.net) | 🇪🇺 Rotating | September | European computer vision conference, held biennially |
+| [EEML](https://www.eeml.eu) | 🇪🇺 Rotating | July | Eastern European machine learning summer school |
 
 ---
 
@@ -587,6 +598,7 @@ Places to find AI jobs in Europe.
 | [EU Data Jobs](https://eudatajobs.com) | AI and data jobs in Europe |
 | [EURAXESS](https://euraxess.ec.europa.eu) | Research positions across Europe, run by the Commission |
 | [AI Expat Jobs](https://aiexpatjobs.com) | UK, Dutch and German AI jobs for visa seekers |
+| [No Fluff Jobs](https://nofluffjobs.com) | Polish IT jobs with salary ranges, Grupa Pracuj-owned |
 
 ---
 
@@ -607,6 +619,11 @@ Online communities focused on European AI.
 | [AI Sweden](https://www.ai.se/en) | Website | Swedish national centre for applied AI |
 | [Data Science Society](https://www.datasciencesociety.net) | Website | Bulgarian data science community and datathons |
 | [KI-EU-Verzeichnis](https://mvepoint.github.io/ki-eu-verzeichnis/) | Website | German directory of EU-hosted AI tools for SMBs |
+| [AIC4NL](https://aic4nl.nl/en/) | Website | Dutch national AI coalition, merged NL AIC and AiNed |
+| [AI Austria](https://aiaustria.com) | Website | Austrian AI association and ecosystem mapping |
+| [AIxIA](https://aixia.it/en/) | Website | Italian AI association, annual research conference |
+| [BDVA](https://bdva.eu) | Website | European data and AI industry association |
+| [APPIA](https://www.appia.pt) | Website | Portuguese AI association, runs the EPIA conference |
 
 ---
 
@@ -620,6 +637,11 @@ European-originated courses and materials.
 | [scikit-learn MOOC](https://inria.github.io/scikit-learn-mooc/) | 🇫🇷 France | Free machine learning course from Inria |
 | [UvA Deep Learning Tutorials](https://uvadlc-notebooks.readthedocs.io) | 🇳🇱 Netherlands | Course notebooks from Amsterdam |
 | [Una Europa AI in Society](https://www.una-europa.eu/study/mooc-ai-society) | 🇧🇪 Belgium | Free course from eleven European universities |
+| [Ethics of AI](https://ethics-of-ai.mooc.fi) | 🇫🇮 Finland | Free AI ethics course from Helsinki |
+| [KI-Campus](https://ki-campus.org) | 🇩🇪 Germany | Free AI courses from the Stifterverband |
+| [Probabilistic ML lectures](https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/methoden-des-maschinellen-lernens/lehre/probabilistic-machine-learning/) | 🇩🇪 Germany | Recorded Bayesian ML course from Tübingen |
+| [ÚFAL Deep Learning](https://ufal.mff.cuni.cz/courses/npfl138) | 🇨🇿 Czechia | Recorded deep learning course from Prague |
+| [The Turing Way](https://book.the-turing-way.org) | 🇬🇧 UK | Open handbook for reproducible data science |
 
 ---
 
