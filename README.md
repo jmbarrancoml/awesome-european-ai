@@ -327,6 +327,95 @@ Companies applying AI to specific domains.
 | [guardsix](https://guardsix.com) | 🇩🇰 Denmark | Cybersecurity | SIEM, NDR and SOAR platform, formerly Logpoint |
 | [Tines](https://www.tines.com) | 🇮🇪 Ireland | Security automation | No-code workflow automation for security teams |
 | [Kili Technology](https://kili-technology.com) | 🇫🇷 France | Data labelling | Annotation and LLM evaluation for enterprises |
+| [Toloka](https://toloka.ai) | 🇳🇱 Netherlands | Data labelling | Human data for model training and evaluation |
+| [Humans in the Loop](https://humansintheloop.org) | 🇧🇬 Bulgaria | Data labelling | Annotation work for conflict-affected communities |
+| [Trapview](https://trapview.com) | 🇸🇮 Slovenia | Agriculture | Automated insect traps with AI pest forecasting |
+| [Synerise](https://synerise.com) | 🇵🇱 Poland | Customer data | Behavioural AI for retail, banking and telecom |
+| [Wandelbots](https://wandelbots.com) | 🇩🇪 Germany | Robotics | NOVA robot programming platform and TracePen teaching device |
+| [Generative Bionics](https://gbionics.ai) | 🇮🇹 Italy | Robotics | GENE.01 humanoid with tactile skin, IIT spin-off |
+| [Ominimo](https://ominimo.ai) | 🇭🇺 Hungary | Insurance | Machine learning pricing for motor insurance |
+| [Dixa](https://dixa.com) | 🇩🇰 Denmark | Customer service | Agentic support platform with the Mim AI agent |
+| [telli](https://telli.com) | 🇩🇪 Germany | Customer operations | AI voice and chat agents for consumer brands |
+| [Reson8](https://www.reson8.dev) | 🇳🇱 Netherlands | Speech | Customisable speech recognition for European languages |
+| [Klang](https://klang.ai) | 🇸🇪 Sweden | Speech | Conversation transcription, open Nordic speech-to-text models |
+| [Entalpic](https://entalpic.ai) | 🇫🇷 France | Materials | AI materials discovery for chemistry and semiconductors |
+| [Molecule.one](https://molecule.one) | 🇵🇱 Poland | Chemistry | Retrosynthesis AI with high-throughput experimentation lab |
+| [Skyfora](https://skyfora.com) | 🇫🇮 Finland | Weather | GNSS weather sensing from telecom networks |
+| [Meteomatics](https://www.meteomatics.com) | 🇨🇭 Switzerland | Weather | Weather API, Meteodrones and AI forecast models |
+| [Luna Systems](https://luna.systems) | 🇮🇪 Ireland | Rider assistance | On-device camera AI for cyclists and motorcyclists |
+| [Evercam](https://www.evercam.com) | 🇮🇪 Ireland | Construction | Site cameras with AI progress tracking |
+| [conmeet](https://conmeet.io) | 🇩🇪 Germany | Construction | AI operating system for building trades |
+| [reebuild](https://www.reebuild.com) | 🇦🇹 Austria | Construction | Back-office automation for construction and property |
+| [Volve](https://www.volvetech.com) | 🇳🇴 Norway | Construction | Reads tender packages to price and bid |
+| [Biomatter](https://biomatter.ai) | 🇱🇹 Lithuania | Biology | AI-designed enzymes for industrial customers |
+| [IPercept](https://ipercept.io) | 🇸🇪 Sweden | Manufacturing | Mechanical health monitoring for CNC machine tools |
+| [Spoor](https://www.spoor.ai) | 🇳🇴 Norway | Biodiversity | Camera vision tracks birds around wind farms |
+| [Smartly](https://www.smartly.io) | 🇫🇮 Finland | Advertising | Paid social creative automation, Providence majority-owned since 2019 |
+| [Adverity](https://www.adverity.com) | 🇦🇹 Austria | Marketing data | Marketing data integration and AI analytics |
+| [Peec AI](https://peec.ai) | 🇩🇪 Germany | Brand visibility | Tracks how brands appear in AI search answers |
+| [Kpler](https://www.kpler.com) | 🇧🇪 Belgium | Maritime data | Cargo and vessel flow intelligence for commodity traders |
+| [Hefring Marine](https://hefringmarine.com) | 🇮🇸 Iceland | Maritime | Onboard speed and safety guidance for vessels |
+| [Infobip](https://www.infobip.com) | 🇭🇷 Croatia | Customer engagement | AgentOS platform for autonomous customer conversations |
+| [Flinn](https://flinn.ai) | 🇦🇹 Austria | Medtech compliance | Regulatory and quality automation for medical devices |
+| [fonio.ai](https://fonio.ai) | 🇦🇹 Austria | Voice agents | AI phone agents for small businesses |
+| [Ed.ai](https://ed.ai) | 🇫🇷 France | Education | Grading assistant for school teachers |
+| [Gizmo](https://gizmo.ai) | 🇬🇧 UK | Education | AI flashcards and quizzes from study material |
+| [MONA AI](https://www.mona-ai.de) | 🇩🇪 Germany | Recruiting | AI agents for sourcing and screening candidates |
+| [Visor.ai](https://www.visor.ai) | 🇵🇹 Portugal | Customer service | Conversational agents for banking and insurance |
+| [Kopa.ai](https://kopa.ai) | 🇱🇹 Lithuania | E-commerce | AI agents for online store operations |
+| [Holo](https://tryholo.ai) | 🇱🇹 Lithuania | Marketing | Campaign automation for small businesses |
+| [Plumerai](https://plumerai.com) | 🇬🇧 UK | Computer vision | On-device people detection for smart cameras |
+| [Ubotica](https://www.ubotica.com) | 🇮🇪 Ireland | Space | Onboard satellite AI for Earth observation |
+| [Irida Labs](https://iridalabs.com) | 🇬🇷 Greece | Computer vision | Edge vision AI, Renesas subsidiary since 2026 |
+| [voize](https://www.voize.ai) | 🇩🇪 Germany | Healthcare | Speech documentation for nurses and care homes |
+| [Median Technologies](https://mediantechnologies.com) | 🇫🇷 France | Medical imaging | eyonis LCS lung cancer screening software |
+| [hexafarms](https://hexafarms.com) | 🇩🇪 Germany | Agriculture | AI greenhouse monitoring, yield forecasting and pest detection |
+| [Computomics](https://www.computomics.com) | 🇩🇪 Germany | Agriculture | Machine learning for climate-smart plant breeding |
+| [BBLeap](https://bbleap.com) | 🇳🇱 Netherlands | Agriculture | Plant-level precision spraying retrofits for sprayers |
+| [CergenX](https://www.cergenx.com) | 🇮🇪 Ireland | Neonatal care | Wave screens newborn brain injury from EEG |
+| [GridBeyond](https://gridbeyond.com) | 🇮🇪 Ireland | Demand response | Flexibility and demand-side management for industrial energy users |
+| [Enode](https://enode.com) | 🇳🇴 Norway | Energy APIs | One API for EVs, chargers, inverters and batteries |
+| [RogerVoice](https://rogervoice.com) | 🇫🇷 France | Accessibility | Real-time call captioning for deaf users |
+| [Tobii](https://www.tobii.com) | 🇸🇪 Sweden | Eye tracking | Gaze interaction and attention computing, Nasdaq listed |
+| [Phrase](https://phrase.com) | 🇨🇿 Czechia | Localisation | Translation management, Carlyle majority-owned since 2020 |
+| [Crowdin](https://crowdin.com) | 🇪🇪 Estonia | Localisation | AI localisation platform for apps and games |
+| [Interprefy](https://www.interprefy.com) | 🇨🇭 Switzerland | Interpreting | Live captions, interpreting and AI meeting summaries |
+| [SATIM](https://satim.co) | 🇵🇱 Poland | Defence | OREC engine classifies objects in SAR imagery |
+| [Intelic](https://intelic.ai) | 🇳🇱 Netherlands | Defence | Nexus autonomy layer for unmanned systems, formerly Avalor AI |
+| [Sinequa](https://www.sinequa.com) | 🇫🇷 France | Enterprise search | RAG-based enterprise search, ChapsVision subsidiary since 2024 |
+| [Exein](https://exein.io) | 🇮🇹 Italy | Cybersecurity | Kernel-level runtime security for connected devices |
+| [QuoIntelligence](https://quointelligence.eu) | 🇩🇪 Germany | Cybersecurity | Threat intelligence for NIS2 and DORA compliance |
+| [Qevlar AI](https://www.qevlar.com) | 🇫🇷 France | Cybersecurity | Agentic AI for security operations centre investigations |
+| [Escape](https://escape.tech) | 🇫🇷 France | Cybersecurity | AI offensive security testing for APIs |
+| [Mimic Robotics](https://www.mimicrobotics.com) | 🇨🇭 Switzerland | Robotics | Dexterous robot hands for industrial automation |
+| [RobCo](https://www.rob.co) | 🇩🇪 Germany | Robotics | Modular industrial robots for mid-sized manufacturers |
+| [spektr](https://www.spektr.com) | 🇩🇰 Denmark | Compliance | AI agents for KYC, KYB and transaction monitoring |
+| [SciSports](https://www.scisports.com) | 🇳🇱 Netherlands | Sports | Football data and scouting, VANAD-owned since 2024 |
+| [Sportlight](https://sportlight.ai) | 🇬🇧 UK | Sports | LiDAR athlete tracking for Premier League stadiums |
+| [36ZERO Vision](https://36zerovision.com) | 🇩🇪 Germany | Manufacturing | Visual inspection trained on few sample images |
+| [Sensorfact](https://www.sensorfact.eu) | 🇳🇱 Netherlands | Manufacturing | Machine energy monitoring, ABB subsidiary since 2025 |
+| [Synthflow](https://synthflow.ai) | 🇩🇪 Germany | Voice agents | No-code phone agents for enterprises |
+| [Phonexia](https://phonexia.com) | 🇨🇿 Czechia | Voice biometrics | Speaker identification and deepfake detection, Crescendo-owned since 2025 |
+| [Cleafy](https://www.cleafy.com) | 🇮🇹 Italy | Banking fraud | Detects account takeover and banking malware |
+| [Gradient Labs](https://gradient-labs.ai) | 🇬🇧 UK | Financial services | Support agents for regulated financial firms |
+| [expert.ai](https://www.expert.ai) | 🇮🇹 Italy | NLP | Hybrid language platform, listed on Euronext Growth Milan |
+| [indigo.ai](https://indigo.ai) | 🇮🇹 Italy | AI agents | No-code support assistants, Vedrai majority-owned since 2022 |
+| [Fernride](https://fernride.com) | 🇩🇪 Germany | Logistics | Driverless terminal tractors, Quantum Systems subsidiary since 2025 |
+| [PortXchange](https://port-xchange.com) | 🇳🇱 Netherlands | Shipping | AI port call predictions for just-in-time arrivals |
+| [Conlio](https://conlio.com) | 🇩🇪 Germany | Logistics | Checks road freight documents before payment |
+| [Endra](https://endra.ai) | 🇸🇪 Sweden | Construction | AI for mechanical, electrical and plumbing design |
+| [Greenly](https://greenly.earth) | 🇫🇷 France | Carbon accounting | EcoPilot assistant for emissions reporting, acquired Normative |
+| [Rainbow Weather](https://rainbow.ai) | 🇵🇱 Poland | Weather | Minute-level nowcasting from radar and satellite |
+| [Maritime Robotics](https://www.maritimerobotics.com) | 🇳🇴 Norway | Maritime autonomy | Uncrewed surface vessels with autonomous navigation |
+| [Conveo](https://conveo.ai) | 🇧🇪 Belgium | Consumer research | AI-moderated video interviews at survey scale |
+| [Veesion](https://veesion.io) | 🇫🇷 France | Retail | Gesture recognition flags shoplifting in store video |
+| [Vusion](https://www.vusion.com) | 🇫🇷 France | Retail | Shelf cameras and digital labels for stores |
+| [Depict](https://depict.ai) | 🇸🇪 Sweden | E-commerce | Search and recommendations for fashion retailers |
+| [RTB House](https://www.rtbhouse.com) | 🇵🇱 Poland | Advertising | Deep learning retargeting and retail media |
+| [ThreatMark](https://www.threatmark.com) | 🇨🇿 Czechia | Fraud | Behavioural biometrics against account takeover and scams |
+| [Ximilar](https://www.ximilar.com) | 🇨🇿 Czechia | Computer vision | Visual search and custom image recognition models |
+| [Brainomix](https://www.brainomix.com) | 🇬🇧 UK | Stroke imaging | e-Stroke and e-Lung analysis, Oxford spin-out |
+| [Idoven](https://idoven.ai) | 🇪🇸 Spain | Cardiology | Willem AI-ECG platform, CE-marked Class IIa |
 
 ### AI infrastructure
 
