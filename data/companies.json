@@ -1019,6 +1019,14 @@
       "country_code": "LU",
       "focus": "Inference",
       "notes": "GPU cloud and serverless inference across 210+ edge locations"
+    },
+    {
+      "name": "Vora Compute",
+      "url": "https://voracompute.com/inference",
+      "country": "Denmark",
+      "country_code": "DK",
+      "focus": "Inference",
+      "notes": "Flat-rate OpenAI-compatible API, EU GPUs, prompts not stored"
     }
   ],
   "tools": [
