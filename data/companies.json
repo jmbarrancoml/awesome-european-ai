@@ -933,6 +933,14 @@
       "notes": "European AI gateway, 700+ models through one EU-hosted API"
     },
     {
+      "name": "Decision Models",
+      "url": "https://decisionmodels.io/?utm_source=github&utm_medium=listing&utm_campaign=listing-awesome-european-ai",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Inference",
+      "notes": "EU-hosted Jev-compatible decision API"
+    },
+    {
       "name": "Axelera AI",
       "url": "https://axelera.ai",
       "country": "Netherlands",

@@ -172,6 +172,7 @@ Companies building infrastructure for AI workloads.
 | [2BA.AI](https://2ba.ai) | 🇪🇺 EU | Inference | EU-hosted OpenAI-compatible API for coding agents, flat pricing, no prompt logging |
 | [Nextbit](https://www.nextbit256.com) | 🇪🇸 Spain | Inference | Open-weight LLM API with EU-only endpoint |
 | [Opper](https://opper.ai) | 🇸🇪 Sweden | Inference | European AI gateway, 700+ models through one EU-hosted API |
+| [Decision Models](https://decisionmodels.io/?utm_source=github&utm_medium=listing&utm_campaign=listing-awesome-european-ai) | 🇩🇪 Germany | Inference | EU-hosted Jev-compatible decision API |
 | [Axelera AI](https://axelera.ai) | 🇳🇱 Netherlands | Hardware | Europa edge inference chips, €211M raised |
 | [Innatera](https://www.innatera.com) | 🇳🇱 Netherlands | Hardware | Neuromorphic microcontrollers for the sensor edge |
 | [SEMRON](https://semron.com) | 🇩🇪 Germany | Hardware | 3D memcapacitive chips for on-device inference |
