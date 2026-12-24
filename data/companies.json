@@ -331,6 +331,14 @@
       "notes": "Customer service assistants over the phone"
     },
     {
+      "name": "Helia",
+      "url": "https://helia-voice.com/en",
+      "country": "Italy",
+      "country_code": "IT",
+      "focus": "Voice agents",
+      "notes": "Answers business calls inside the existing PBX"
+    },
+    {
       "name": "Owkin",
       "url": "https://www.owkin.com",
       "country": "France",
