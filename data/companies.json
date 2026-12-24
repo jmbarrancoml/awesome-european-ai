@@ -785,6 +785,14 @@
       "country_code": "FR",
       "focus": "Video surveillance",
       "notes": "Noviscan: local face recognition for existing IP cameras"
+    },
+    {
+      "name": "MimikFlow",
+      "url": "https://mimikflow.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Sales",
+      "notes": "AI SDR that finds buying-signal leads, follows up on LinkedIn, email and WhatsApp, books meetings"
     }
   ],
   "infrastructure": [
