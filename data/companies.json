@@ -979,6 +979,14 @@
       "country_code": "NO",
       "focus": "Inference",
       "notes": "OpenAI-compatible LLM gateway that routes each step to the cheapest capable model, opt-in Europe/US processing rules"
+    },
+    {
+      "name": "Gcore",
+      "url": "https://gcore.com",
+      "country": "Luxembourg",
+      "country_code": "LU",
+      "focus": "Inference",
+      "notes": "GPU cloud and serverless inference across 210+ edge locations"
     }
   ],
   "tools": [
