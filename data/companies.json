@@ -223,8 +223,8 @@
       "url": "https://secuveri.com",
       "country": "Switzerland",
       "country_code": "CH",
-      "focus": "Identity verification",
-      "notes": "Document, NFC chip, face and liveness checks via API, own models, data stored in the EU"
+      "focus": "Identity",
+      "notes": "Document, NFC chip, face and liveness checks by API"
     },
     {
       "name": "Photoroom",
@@ -803,12 +803,20 @@
       "notes": "Noviscan: local face recognition for existing IP cameras"
     },
     {
+      "name": "Discontinue",
+      "url": "https://discontinue.dev",
+      "country": "Austria",
+      "country_code": "AT",
+      "focus": "Hospitality",
+      "notes": "AI automation platform for hotels with EU data residency"
+    },
+    {
       "name": "MimikFlow",
       "url": "https://mimikflow.com",
       "country": "France",
       "country_code": "FR",
       "focus": "Sales",
-      "notes": "AI SDR that finds buying-signal leads, follows up on LinkedIn, email and WhatsApp, books meetings"
+      "notes": "AI sales prospecting across LinkedIn, email and WhatsApp"
     },
     {
       "name": "Indaga AI",
@@ -816,7 +824,7 @@
       "country": "Netherlands",
       "country_code": "NL",
       "focus": "Genomics",
-      "notes": "Reads a DNA test file or a whole genome into a cited wellness report, held on a server in the Netherlands"
+      "notes": "Turns raw DNA files into cited wellness reports"
     }
   ],
   "infrastructure": [
@@ -922,7 +930,7 @@
       "country": "EU",
       "country_code": "EU",
       "focus": "Inference",
-      "notes": "EU-hosted OpenAI-compatible API for coding agents, flat monthly pricing, prompts not logged or used for training"
+      "notes": "EU-hosted OpenAI-compatible API for coding agents, flat pricing"
     },
     {
       "name": "Nextbit",
@@ -942,11 +950,11 @@
     },
     {
       "name": "Decision Models",
-      "url": "https://decisionmodels.io/?utm_source=github&utm_medium=listing&utm_campaign=listing-awesome-european-ai",
+      "url": "https://decisionmodels.io",
       "country": "Germany",
       "country_code": "DE",
       "focus": "Inference",
-      "notes": "EU-hosted Jev-compatible decision API"
+      "notes": "EU-hosted decision API with typed answers and probabilities"
     },
     {
       "name": "Axelera AI",
@@ -1026,19 +1034,19 @@
       "country": "Norway",
       "country_code": "NO",
       "focus": "Inference",
-      "notes": "OpenAI-compatible LLM gateway that routes each step to the cheapest capable model, opt-in Europe/US processing rules"
+      "notes": "AI gateway with model routing and European processing"
     },
     {
       "name": "Gcore",
       "url": "https://gcore.com",
       "country": "Luxembourg",
       "country_code": "LU",
-      "focus": "Inference",
-      "notes": "GPU cloud and serverless inference across 210+ edge locations"
+      "focus": "Cloud",
+      "notes": "GPU cloud, content delivery and serverless inference"
     },
     {
       "name": "Vora Compute",
-      "url": "https://voracompute.com/inference",
+      "url": "https://voracompute.com",
       "country": "Denmark",
       "country_code": "DK",
       "focus": "Inference",
@@ -1050,7 +1058,7 @@
       "country": "Bulgaria",
       "country_code": "BG",
       "focus": "Cloud",
-      "notes": "Dedicated 8x RTX PRO 6000 GPU servers near Sofia, rented monthly"
+      "notes": "Dedicated GPU servers hosted near Sofia"
     }
   ],
   "tools": [
@@ -1215,6 +1223,14 @@
       "notes": "LLM evaluation and red teaming"
     },
     {
+      "name": "Your Company OS",
+      "url": "https://yourcompanyos.app",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "AI agents",
+      "notes": "Links business tools to AI agents for SMEs"
+    },
+    {
       "name": "Langfuse",
       "url": "https://langfuse.com",
       "country": "Germany",
@@ -1236,7 +1252,7 @@
       "country": "Lithuania",
       "country_code": "LT",
       "focus": "Website builder",
-      "notes": "AI website builder for small businesses, with an MCP server for Claude and ChatGPT"
+      "notes": "AI websites for small businesses, with an MCP server"
     },
     {
       "name": "YPipe",
@@ -1248,11 +1264,11 @@
     },
     {
       "name": "NYMPHAR.AI",
-      "url": "https://lead-scorer.com/mcp-server",
+      "url": "https://lead-scorer.com",
       "country": "France",
       "country_code": "FR",
-      "focus": "B2B marketing and sales",
-      "notes": "Lead Scorer connects AI agents to B2B acquisition workflows"
+      "focus": "Sales",
+      "notes": "Lead Scorer connects AI agents to B2B prospecting"
     },
     {
       "name": "Zedar",
@@ -1260,7 +1276,7 @@
       "country": "Estonia",
       "country_code": "EE",
       "focus": "Private AI",
-      "notes": "AI agents on EU servers or on-premise, every answer cites its source"
+      "notes": "AI agents on EU servers or on-premise"
     }
   ]
 }

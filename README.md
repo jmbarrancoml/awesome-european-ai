@@ -75,7 +75,7 @@ Companies applying AI to specific domains.
 | [Seedtag](https://seedtag.com) | 🇪🇸 Spain | Advertising | Contextual AI for in-image advertising |
 | [Sherpa.ai](https://sherpa.ai) | 🇪🇸 Spain | Assistants | Predictive AI assistant, federated learning |
 | [FacePhi](https://facephi.com) | 🇪🇸 Spain | Biometrics | Facial recognition for banking/KYC |
-| [secuveri](https://secuveri.com) | 🇨🇭 Switzerland | Identity verification | Document, NFC chip, face and liveness checks via API, own models, data stored in the EU |
+| [secuveri](https://secuveri.com) | 🇨🇭 Switzerland | Identity | Document, NFC chip, face and liveness checks by API |
 | [Photoroom](https://photoroom.com) | 🇫🇷 France | Image editing | AI background removal and editing |
 | [Synthesia](https://synthesia.io) | 🇬🇧 UK | Video | AI video generation with avatars |
 | [Sana Labs](https://sanalabs.com) | 🇸🇪 Sweden | Education | AI-powered learning platform, acquired by Workday |
@@ -148,9 +148,9 @@ Companies applying AI to specific domains.
 | [ai-coustics](https://ai-coustics.com) | 🇩🇪 Germany | Audio | Real-time speech enhancement for voice AI |
 | [ImagineYourBook](https://www.imagineyourbook.com) | 🇩🇪 Germany | Book writing | Plans and drafts full manuscripts chapter by chapter |
 | [Secufor](https://secufor.net/) | 🇫🇷 France | Video surveillance | Noviscan: local face recognition for existing IP cameras |
-| [Discontinue](https://discontinue.dev) | 🇦🇹 Austria | Hospitality / Agents | AI automation platform for hotels with EU data residency |
-| [MimikFlow](https://mimikflow.com) | 🇫🇷 France | Sales | AI SDR that finds buying-signal leads, follows up on LinkedIn, email and WhatsApp, books meetings |
-| [Indaga AI](https://indaga.ai) | 🇳🇱 Netherlands | Genomics | Reads a DNA test file or a whole genome into a cited wellness report, held on a server in the Netherlands |
+| [Discontinue](https://discontinue.dev) | 🇦🇹 Austria | Hospitality | AI automation platform for hotels with EU data residency |
+| [MimikFlow](https://mimikflow.com) | 🇫🇷 France | Sales | AI sales prospecting across LinkedIn, email and WhatsApp |
+| [Indaga AI](https://indaga.ai) | 🇳🇱 Netherlands | Genomics | Turns raw DNA files into cited wellness reports |
 
 ### AI infrastructure
 
@@ -170,10 +170,10 @@ Companies building infrastructure for AI workloads.
 | [VSHN](https://www.vshn.ch) | 🇨🇭 Switzerland | Cloud | Swiss cloud, Kubernetes for AI |
 | [Berget AI](https://berget.ai) | 🇸🇪 Sweden | Cloud | Sovereign AI infrastructure, GDPR-compliant |
 | [Cortecs](https://cortecs.ai) | 🇪🇺 EU | Inference | European AI gateway, LLM routing |
-| [2BA.AI](https://2ba.ai) | 🇪🇺 EU | Inference | EU-hosted OpenAI-compatible API for coding agents, flat pricing, no prompt logging |
+| [2BA.AI](https://2ba.ai) | 🇪🇺 EU | Inference | EU-hosted OpenAI-compatible API for coding agents, flat pricing |
 | [Nextbit](https://www.nextbit256.com) | 🇪🇸 Spain | Inference | Open-weight LLM API with EU-only endpoint |
 | [Opper](https://opper.ai) | 🇸🇪 Sweden | Inference | European AI gateway, 700+ models through one EU-hosted API |
-| [Decision Models](https://decisionmodels.io/?utm_source=github&utm_medium=listing&utm_campaign=listing-awesome-european-ai) | 🇩🇪 Germany | Inference | EU-hosted Jev-compatible decision API |
+| [Decision Models](https://decisionmodels.io) | 🇩🇪 Germany | Inference | EU-hosted decision API with typed answers and probabilities |
 | [Axelera AI](https://axelera.ai) | 🇳🇱 Netherlands | Hardware | Europa edge inference chips, €211M raised |
 | [Innatera](https://www.innatera.com) | 🇳🇱 Netherlands | Hardware | Neuromorphic microcontrollers for the sensor edge |
 | [SEMRON](https://semron.com) | 🇩🇪 Germany | Hardware | 3D memcapacitive chips for on-device inference |
@@ -183,10 +183,10 @@ Companies building infrastructure for AI workloads.
 | [Qdrant](https://qdrant.tech) | 🇩🇪 Germany | Vector search | Open source vector database in Rust |
 | [Weaviate](https://weaviate.io) | 🇳🇱 Netherlands | Vector search | Vector database with built-in vectorisation |
 | [Verda](https://verda.com) | 🇫🇮 Finland | Cloud | GPU cloud with own datacentres, formerly DataCrunch |
-| [Standard Compute](https://standardcompute.com) | 🇳🇴 Norway | Inference | OpenAI-compatible LLM gateway that routes each step to the cheapest capable model, opt-in Europe/US processing rules |
-| [Gcore](https://gcore.com) | 🇱🇺 Luxembourg | Inference | GPU cloud and serverless inference across 210+ edge locations |
-| [Vora Compute](https://voracompute.com/inference) | 🇩🇰 Denmark | Inference | Flat-rate OpenAI-compatible API, EU GPUs, prompts not stored |
-| [NEOXIS](https://neoxis.ai) | 🇧🇬 Bulgaria | Cloud | Dedicated 8x RTX PRO 6000 GPU servers near Sofia, rented monthly |
+| [Standard Compute](https://standardcompute.com) | 🇳🇴 Norway | Inference | AI gateway with model routing and European processing |
+| [Gcore](https://gcore.com) | 🇱🇺 Luxembourg | Cloud | GPU cloud, content delivery and serverless inference |
+| [Vora Compute](https://voracompute.com) | 🇩🇰 Denmark | Inference | Flat-rate OpenAI-compatible API, EU GPUs, prompts not stored |
+| [NEOXIS](https://neoxis.ai) | 🇧🇬 Bulgaria | Cloud | Dedicated GPU servers hosted near Sofia |
 
 ### AI tools
 
@@ -214,13 +214,13 @@ Companies building AI-powered developer and productivity tools.
 | [Rossum](https://rossum.ai) | 🇨🇿 Czechia | Documents | AI document processing, acquired by Coupa |
 | [n8n](https://n8n.io) | 🇩🇪 Germany | Automation | Fair-code workflow and agent builder |
 | [Giskard](https://www.giskard.ai) | 🇫🇷 France | Testing | LLM evaluation and red teaming |
-| [Your Company OS](https://yourcompanyos.app) | 🇳🇱 Netherlands | SME AI OS | European AI operating system by Match-AI B.V. connecting 1,500+ business tools into one shared company memory with AI colleagues and human-in-the-loop approval |
+| [Your Company OS](https://yourcompanyos.app) | 🇳🇱 Netherlands | AI agents | Links business tools to AI agents for SMEs |
 | [Langfuse](https://langfuse.com) | 🇩🇪 Germany | LLM observability | Open source tracing, owned by ClickHouse |
 | [LatticeFlow AI](https://latticeflow.ai) | 🇨🇭 Switzerland | AI governance | EU AI Act evaluation, creators of COMPL-AI |
-| [Ginta](https://ginta.app) | 🇱🇹 Lithuania | Website builder | AI website builder for small businesses, with an MCP server for Claude and ChatGPT |
+| [Ginta](https://ginta.app) | 🇱🇹 Lithuania | Website builder | AI websites for small businesses, with an MCP server |
 | [YPipe](https://ypipe.com) | 🇩🇪 Germany | Local AI | Local-first neuro-symbolic AI workflow platform by iunera |
-| [NYMPHAR.AI](https://lead-scorer.com/mcp-server) | 🇫🇷 France | B2B marketing and sales | Lead Scorer connects AI agents to B2B acquisition workflows |
-| [Zedar](https://zedar.host) | 🇪🇪 Estonia | Private AI | AI agents on EU servers or on-premise, every answer cites its source |
+| [NYMPHAR.AI](https://lead-scorer.com) | 🇫🇷 France | Sales | Lead Scorer connects AI agents to B2B prospecting |
+| [Zedar](https://zedar.host) | 🇪🇪 Estonia | Private AI | AI agents on EU servers or on-premise |
 
 ---
 
@@ -326,7 +326,7 @@ The EU AI Act is the world's first comprehensive AI regulation framework.
 | [AI Act Explorer](https://artificialintelligenceact.eu/) | Searchable database |
 | [European AI Office](https://digital-strategy.ec.europa.eu/en/policies/ai-office) | Enforcement body |
 | [AI Act compliance checker](https://artificialintelligenceact.eu/assessment/eu-ai-act-compliance-checker/) | Self-assessment tool |
-| [InEUyet](https://ineuyet.com/) | Live tracker of which US-launched AI features (OpenAI, Google, Anthropic, Meta, Apple and others) are available in the EU, with the vendor's own source for every status |
+| [InEUyet](https://ineuyet.com/) | Tracks which US-launched AI features reach the EU |
 
 ---
 
@@ -431,7 +431,7 @@ Alternatives to Google Search.
 | [Mullvad](https://mullvad.net) | 🇸🇪 Sweden | Paid | Anonymous accounts, WireGuard |
 | [IVPN](https://ivpn.net) | 🇬🇮 Gibraltar | Paid | Privacy-focused, audited |
 | [Passbolt](https://passbolt.com) | 🇱🇺 Luxembourg | Open source | Team password manager |
-| [Titanward](https://titanward.eu) | 🇧🇬 Bulgaria | Freemium | Zero-secret website/server security checks, NIS2 supplier monitoring & PQC readiness (EU-hosted) |
+| [Titanward](https://titanward.eu) | 🇧🇬 Bulgaria | Freemium | Website and server security checks for small businesses |
 
 ---
 
@@ -486,7 +486,7 @@ Places to find AI jobs in Europe.
 | [Landing.jobs](https://landing.jobs) | European tech jobs |
 | [EU Data Jobs](https://eudatajobs.com) | AI and data jobs in Europe |
 | [EURAXESS](https://euraxess.ec.europa.eu) | Research positions across Europe, run by the Commission |
-| [AI Expat Jobs](https://aiexpatjobs.com) | UK and Dutch AI jobs at registered visa sponsors |
+| [AI Expat Jobs](https://aiexpatjobs.com) | UK, Dutch and German AI jobs for visa seekers |
 
 ---
 
