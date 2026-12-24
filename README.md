@@ -148,6 +148,7 @@ Companies applying AI to specific domains.
 | [Secufor](https://secufor.net/) | 🇫🇷 France | Video surveillance | Noviscan: local face recognition for existing IP cameras |
 | [Discontinue](https://discontinue.dev) | 🇦🇹 Austria | Hospitality / Agents | AI automation platform for hotels with EU data residency |
 | [MimikFlow](https://mimikflow.com) | 🇫🇷 France | Sales | AI SDR that finds buying-signal leads, follows up on LinkedIn, email and WhatsApp, books meetings |
+| [Indaga AI](https://indaga.ai) | 🇳🇱 Netherlands | Genomics | Reads a DNA test file or a whole genome into a cited wellness report, held on a server in the Netherlands |
 
 ### AI infrastructure
 
