@@ -15,19 +15,41 @@ on:
 jobs:
   check-links:
     runs-on: ubuntu-latest
+    env:
+      LYCHEE_ARGS: >-
+        --verbose --no-progress --exclude-file .lycheeignore
+        --accept 200,202,206,403,429,503 --max-retries 4 --timeout 60
+        --max-concurrency 4 --retry-wait-time 5
+        --user-agent "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)
+        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
     steps:
       - uses: actions/checkout@v4
 
       - name: Check links
+        id: first
         uses: lycheeverse/lychee-action@v2
         with:
-          args: >-
-            --verbose --no-progress --exclude-file .lycheeignore
-            --accept 200,202,206,403,429,503 --max-retries 4 --timeout 60
-            --max-concurrency 4 --retry-wait-time 5
-            --user-agent "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)
-            AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-            '*.md'
+          args: ${{ env.LYCHEE_ARGS }} '*.md'
+          fail: false
+
+      # Some sites time out or drop the connection on one run and answer on the
+      # next, so a link has to fail twice, three minutes apart.
+      - name: List the links that failed
+        if: steps.first.outputs.exit_code != 0
+        shell: bash
+        run: |
+          if grep '\] <file:' lychee/out.md; then
+            echo "A link to a file in this repository is broken."
+            exit 1
+          fi
+          grep -oE '\] <https?://[^>]+' lychee/out.md | cut -c4- | sort -u | tee failed-links.txt
+          sleep 180
+
+      - name: Check them again
+        if: steps.first.outputs.exit_code != 0
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: ${{ env.LYCHEE_ARGS }} failed-links.txt
           fail: true
 
       - name: Create issue on failure
