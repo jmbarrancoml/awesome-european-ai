@@ -355,5 +355,12 @@
     "country": "Portugal",
     "country_code": "PT",
     "description": "Open LLM for European Portuguese, Apache 2.0"
+  },
+  {
+    "name": "Oversia AI Notice",
+    "url": "https://github.com/sentinel-governance/ai-notice",
+    "country": "UK",
+    "country_code": "GB",
+    "description": "One-line AI Act chatbot notice in 35 languages"
   }
 ]
