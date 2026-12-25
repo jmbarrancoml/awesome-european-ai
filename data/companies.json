@@ -3788,6 +3788,14 @@
       "country_code": "LT",
       "focus": "Web data",
       "notes": "Public web data collection for AI training"
+    },
+    {
+      "name": "Zama",
+      "url": "https://www.zama.ai",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Encryption",
+      "notes": "Fully homomorphic encryption, Concrete ML for encrypted inference"
     }
   ],
   "tools": [

@@ -609,6 +609,7 @@ Companies building infrastructure for AI workloads.
 | [Graphwise](https://graphwise.ai) | 🇧🇬 Bulgaria | Knowledge graphs | GraphDB and PoolParty, formerly Ontotext, majority Oakley-owned |
 | [CrateDB](https://cratedb.com) | 🇦🇹 Austria | Database | Real-time analytics with vector search, Liechtenstein holding since 2026 |
 | [Oxylabs](https://oxylabs.io) | 🇱🇹 Lithuania | Web data | Public web data collection for AI training |
+| [Zama](https://www.zama.ai) | 🇫🇷 France | Encryption | Fully homomorphic encryption, Concrete ML for encrypted inference |
 
 ### AI tools
 
