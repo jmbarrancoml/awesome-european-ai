@@ -3297,6 +3297,15 @@
       "sector": "Health and life sciences",
       "focus": "Cardiology",
       "notes": "Willem AI-ECG platform, CE-marked Class IIa"
+    },
+    {
+      "name": "NeuralTrust",
+      "url": "https://neuraltrust.ai",
+      "country": "Spain",
+      "country_code": "ES",
+      "sector": "Security and identity",
+      "focus": "AI security",
+      "notes": "Guardrails and red teaming for LLM agents"
     }
   ],
   "infrastructure": [

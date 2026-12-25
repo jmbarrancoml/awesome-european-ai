@@ -481,6 +481,7 @@ Cybersecurity, identity checks, biometrics and security cameras.
 | [Qevlar AI](https://www.qevlar.com) | 🇫🇷 France | Cybersecurity | Agentic AI for security operations centre investigations |
 | [Escape](https://escape.tech) | 🇫🇷 France | Cybersecurity | AI offensive security testing for APIs |
 | [Phonexia](https://phonexia.com) | 🇨🇿 Czechia | Voice biometrics | Speaker identification and deepfake detection, Crescendo-owned since 2025 |
+| [NeuralTrust](https://neuraltrust.ai) | 🇪🇸 Spain | AI security | Guardrails and red teaming for LLM agents |
 
 #### Space and earth observation
 
