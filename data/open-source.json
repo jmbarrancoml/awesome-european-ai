@@ -355,5 +355,12 @@
     "country": "Portugal",
     "country_code": "PT",
     "description": "Open LLM for European Portuguese, Apache 2.0"
+  },
+  {
+    "name": "Superaligned",
+    "url": "https://github.com/superaligned-to/superaligned",
+    "country": "Italy",
+    "country_code": "IT",
+    "description": "Self-hosted memory shared by AI coding tools over MCP"
   }
 ]
