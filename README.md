@@ -125,6 +125,7 @@ Phone and chat agents, documents, search, meetings and data work for any industr
 | [Sinequa](https://www.sinequa.com) | 🇫🇷 France | Enterprise search | RAG-based enterprise search, ChapsVision subsidiary since 2024 |
 | [Synthflow](https://synthflow.ai) | 🇩🇪 Germany | Voice agents | No-code phone agents for enterprises |
 | [indigo.ai](https://indigo.ai) | 🇮🇹 Italy | AI agents | No-code support assistants, Vedrai majority-owned since 2022 |
+| [Superscribe](https://superscribe.io) | 🇪🇪 Estonia | Call notes | Transcribes and summarises calls on an existing mobile number |
 
 #### Defence
 
