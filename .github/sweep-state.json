@@ -1,8 +1,7 @@
 {
   "comment": "Written by the daily sweep routine. It fires hourly from 08:00 Europe/Madrid and stops as soon as last_success matches today, so a failed run gets retried and a finished one does not repeat.",
-  "last_success": "2026-12-24",
+  "last_success": "2026-12-25",
   "history": [
-    { "date": "2026-11-25", "checked": 25, "proposed": 9, "angle": "drug discovery and computational biology", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/124" },
     { "date": "2026-11-26", "checked": 25, "proposed": 5, "angle": "AI silicon and photonic compute hardware", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/125" },
     { "date": "2026-11-27", "checked": 25, "proposed": 8, "angle": "agriculture and food-systems AI", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/126" },
     { "date": "2026-11-28", "checked": 25, "proposed": 4, "angle": "Ireland, Greece and Bulgaria", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/128" },
@@ -31,6 +30,7 @@
     { "date": "2026-12-21", "checked": 25, "proposed": 7, "angle": "Czechia, Austria and Slovakia", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/167" },
     { "date": "2026-12-22", "checked": 25, "proposed": 8, "angle": "the Baltic states", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/169" },
     { "date": "2026-12-23", "checked": 25, "proposed": 5, "angle": "Portugal, Romania, Hungary and Croatia", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/170" },
-    { "date": "2026-12-24", "checked": 25, "proposed": 5, "angle": "healthcare and medical imaging AI", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/174" }
+    { "date": "2026-12-24", "checked": 25, "proposed": 5, "angle": "healthcare and medical imaging AI", "pr": "https://github.com/jmbarrancoml/awesome-european-ai/pull/174" },
+    { "date": "2026-12-25", "checked": 25, "proposed": 2, "angle": "AI governance and EU AI Act compliance tooling", "branch": "sweep/2026-W52" }
   ]
 }
