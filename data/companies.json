@@ -3297,6 +3297,15 @@
       "sector": "Health and life sciences",
       "focus": "Cardiology",
       "notes": "Willem AI-ECG platform, CE-marked Class IIa"
+    },
+    {
+      "name": "Superscribe",
+      "url": "https://superscribe.io",
+      "country": "Estonia",
+      "country_code": "EE",
+      "sector": "Customer service and business software",
+      "focus": "Call notes",
+      "notes": "Transcribes and summarises calls on an existing mobile number"
     }
   ],
   "infrastructure": [
