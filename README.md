@@ -608,6 +608,7 @@ Companies building infrastructure for AI workloads.
 | [Graphwise](https://graphwise.ai) | 🇧🇬 Bulgaria | Knowledge graphs | GraphDB and PoolParty, formerly Ontotext, majority Oakley-owned |
 | [CrateDB](https://cratedb.com) | 🇦🇹 Austria | Database | Real-time analytics with vector search, Liechtenstein holding since 2026 |
 | [Oxylabs](https://oxylabs.io) | 🇱🇹 Lithuania | Web data | Public web data collection for AI training |
+| [Apidly Cloud](https://apidly.com) | 🇬🇧 UK | Cloud | Managed GPU servers for AI, billed by the second, with API, CLI and MCP server |
 
 ### AI tools
 
