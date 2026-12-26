@@ -3779,6 +3779,14 @@
       "country_code": "LT",
       "focus": "Web data",
       "notes": "Public web data collection for AI training"
+    },
+    {
+      "name": "Apidly Cloud",
+      "url": "https://apidly.com",
+      "country": "UK",
+      "country_code": "GB",
+      "focus": "Cloud",
+      "notes": "Managed GPU servers for AI, billed by the second, with API, CLI and MCP server"
     }
   ],
   "tools": [
