@@ -3297,6 +3297,15 @@
       "sector": "Health and life sciences",
       "focus": "Cardiology",
       "notes": "Willem AI-ECG platform, CE-marked Class IIa"
+    },
+    {
+      "name": "R0 by ReactiveZero",
+      "url": "https://reactivezero.ai",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "sector": "Security and identity",
+      "focus": "Cybersecurity",
+      "notes": "On-premises autonomous penetration testing with a local AI model"
     }
   ],
   "infrastructure": [
