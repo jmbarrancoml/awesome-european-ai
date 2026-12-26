@@ -98,6 +98,7 @@ Building sites, building design, property valuation and building operation.
 | [Volve](https://www.volvetech.com) | 🇳🇴 Norway | Construction | Reads tender packages to price and bid |
 | [Endra](https://endra.ai) | 🇸🇪 Sweden | Construction | AI for mechanical, electrical and plumbing design |
 | [Kuro](https://www.kuro.technology) | 🇩🇪 Germany | Construction | Reads project documents to estimate and flag risks |
+| [Visoid](https://visoid.com) | 🇳🇴 Norway | Architecture | Turns architects' 3D models into visualisations |
 
 #### Customer service and business software
 

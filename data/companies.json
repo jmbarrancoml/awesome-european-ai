@@ -3315,6 +3315,15 @@
       "sector": "Construction and real estate",
       "focus": "Construction",
       "notes": "Reads project documents to estimate and flag risks"
+    },
+    {
+      "name": "Visoid",
+      "url": "https://visoid.com",
+      "country": "Norway",
+      "country_code": "NO",
+      "sector": "Construction and real estate",
+      "focus": "Architecture",
+      "notes": "Turns architects' 3D models into visualisations"
     }
   ],
   "infrastructure": [
