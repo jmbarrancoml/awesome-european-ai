@@ -3306,6 +3306,15 @@
       "sector": "Security and identity",
       "focus": "AI security",
       "notes": "Guardrails and red teaming for LLM agents"
+    },
+    {
+      "name": "Kuro",
+      "url": "https://www.kuro.technology",
+      "country": "Germany",
+      "country_code": "DE",
+      "sector": "Construction and real estate",
+      "focus": "Construction",
+      "notes": "Reads project documents to estimate and flag risks"
     }
   ],
   "infrastructure": [
