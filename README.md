@@ -173,6 +173,7 @@ Schools, courses, skills, recruitment and staff.
 | [Gizmo](https://gizmo.ai) | 🇬🇧 UK | Education | AI flashcards and quizzes from study material |
 | [MONA AI](https://www.mona-ai.de) | 🇩🇪 Germany | Recruiting | AI agents for sourcing and screening candidates |
 | [Orbio](https://orbioai.co) | 🇪🇸 Spain | HR | AI agents for frontline hiring and onboarding |
+| [Spott](https://spott.io) | 🇧🇪 Belgium | Recruitment | AI-native applicant tracking for recruitment agencies |
 
 #### Energy, climate and agriculture
 

@@ -3333,6 +3333,15 @@
       "sector": "Education and HR",
       "focus": "HR",
       "notes": "AI agents for frontline hiring and onboarding"
+    },
+    {
+      "name": "Spott",
+      "url": "https://spott.io",
+      "country": "Belgium",
+      "country_code": "BE",
+      "sector": "Education and HR",
+      "focus": "Recruitment",
+      "notes": "AI-native applicant tracking for recruitment agencies"
     }
   ],
   "infrastructure": [
