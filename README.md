@@ -564,6 +564,7 @@ Companies building infrastructure for AI workloads.
 | [Nextbit](https://www.nextbit256.com) | 🇪🇸 Spain | Inference | Open-weight LLM API with EU-only endpoint |
 | [Opper](https://opper.ai) | 🇸🇪 Sweden | Inference | European AI gateway, 700+ models through one EU-hosted API |
 | [Decision Models](https://decisionmodels.io) | 🇩🇪 Germany | Inference | EU-hosted decision API with typed answers and probabilities |
+| [GreenPT](https://greenpt.com/api) | 🇳🇱 Netherlands | Inference | OpenAI-compatible API for open-weight models, EU by default |
 | [Axelera AI](https://axelera.ai) | 🇳🇱 Netherlands | Hardware | Europa edge inference chips |
 | [Innatera](https://www.innatera.com) | 🇳🇱 Netherlands | Hardware | Neuromorphic microcontrollers for the sensor edge |
 | [SEMRON](https://semron.com) | 🇩🇪 Germany | Hardware | 3D memcapacitive chips for on-device inference |
