@@ -3324,6 +3324,15 @@
       "sector": "Construction and real estate",
       "focus": "Architecture",
       "notes": "Turns architects' 3D models into visualisations"
+    },
+    {
+      "name": "Orbio",
+      "url": "https://orbioai.co",
+      "country": "Spain",
+      "country_code": "ES",
+      "sector": "Education and HR",
+      "focus": "HR",
+      "notes": "AI agents for frontline hiring and onboarding"
     }
   ],
   "infrastructure": [

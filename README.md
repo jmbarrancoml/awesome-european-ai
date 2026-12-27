@@ -172,6 +172,7 @@ Schools, courses, skills, recruitment and staff.
 | [Ed.ai](https://ed.ai) | 🇫🇷 France | Education | Grading assistant for school teachers |
 | [Gizmo](https://gizmo.ai) | 🇬🇧 UK | Education | AI flashcards and quizzes from study material |
 | [MONA AI](https://www.mona-ai.de) | 🇩🇪 Germany | Recruiting | AI agents for sourcing and screening candidates |
+| [Orbio](https://orbioai.co) | 🇪🇸 Spain | HR | AI agents for frontline hiring and onboarding |
 
 #### Energy, climate and agriculture
 
