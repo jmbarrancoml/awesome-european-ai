@@ -867,7 +867,7 @@ Alternatives to Slack, Microsoft Teams, Zoom.
 |---------|---------|------|-------|
 | [Element](https://element.io) | 🇬🇧 UK | Open source | Matrix protocol, used by NATO/governments |
 | [Wire](https://wire.com) | 🇨🇭 Switzerland | Freemium | E2E encrypted, enterprise focus |
-| [Threema Work](https://threema.com) | 🇨🇭 Switzerland | Paid | Anonymous messaging, no phone required |
+| [Threema Work](https://threema.com) | 🇨🇭 Switzerland | Paid | Anonymous messaging, no phone number, Comitis-owned since 2026 |
 | [Rocket.Chat](https://www.rocketchat.com) | 🇧🇷/🇪🇺 Brazil/EU | Open source | Self-hosted Slack alternative |
 | [Mattermost](https://mattermost.com) | 🇺🇸/🇪🇺 US/EU | Open source | Self-hosted, EU data centers |
 | [Nextcloud Talk](https://nextcloud.com) | 🇩🇪 Germany | Open source | Video calls, integrated with Nextcloud |
