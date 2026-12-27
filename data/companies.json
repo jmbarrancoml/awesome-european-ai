@@ -3779,6 +3779,14 @@
       "country_code": "LT",
       "focus": "Web data",
       "notes": "Public web data collection for AI training"
+    },
+    {
+      "name": "Syncal",
+      "url": "https://www.syncal.fr/en",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Cloud",
+      "notes": "GPU cloud whose servers heat private homes, pre-launch"
     }
   ],
   "tools": [
