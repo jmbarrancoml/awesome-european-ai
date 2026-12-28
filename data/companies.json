@@ -3306,6 +3306,15 @@
       "sector": "Legal, tax and public sector",
       "focus": "Legal",
       "notes": "Enterprise search across law firm document systems"
+    },
+    {
+      "name": "Orbisk",
+      "url": "https://orbisk.com",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "sector": "Retail and marketing",
+      "focus": "Hospitality",
+      "notes": "Camera and scale log food waste in kitchens"
     }
   ],
   "infrastructure": [

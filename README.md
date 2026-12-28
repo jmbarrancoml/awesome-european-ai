@@ -429,6 +429,7 @@ Shops, online stores, hotels, advertising, sales and customer research.
 | [Depict](https://depict.ai) | 🇸🇪 Sweden | E-commerce | Search and recommendations for fashion retailers |
 | [RTB House](https://www.rtbhouse.com) | 🇵🇱 Poland | Advertising | Deep learning retargeting and retail media |
 | [Ximilar](https://www.ximilar.com) | 🇨🇿 Czechia | Computer vision | Visual search and custom image recognition models |
+| [Orbisk](https://orbisk.com) | 🇳🇱 Netherlands | Hospitality | Camera and scale log food waste in kitchens |
 
 #### Robotics
 
