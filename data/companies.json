@@ -3297,6 +3297,15 @@
       "sector": "Health and life sciences",
       "focus": "Cardiology",
       "notes": "Willem AI-ECG platform, CE-marked Class IIa"
+    },
+    {
+      "name": "DeepJudge",
+      "url": "https://www.deepjudge.ai",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "sector": "Legal, tax and public sector",
+      "focus": "Legal",
+      "notes": "Enterprise search across law firm document systems"
     }
   ],
   "infrastructure": [

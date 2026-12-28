@@ -332,6 +332,7 @@ Law firms, legal teams, accountants, tax and public administrations.
 | [GovRadar](https://www.govradar.net) | 🇩🇪 Germany | Public procurement | Drafts public tender documents, statewide licence in NRW |
 | [Citymind](https://www.citymind.tech) | 🇨🇿 Czechia | Citizen services | AI agents for municipal websites and helplines |
 | [Repodo](https://www.repodo.com) | 🇩🇰 Denmark | Audit | AI-native audit firm for small businesses |
+| [DeepJudge](https://www.deepjudge.ai) | 🇨🇭 Switzerland | Legal | Enterprise search across law firm document systems |
 
 #### Manufacturing and materials
 
