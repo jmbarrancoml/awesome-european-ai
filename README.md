@@ -399,6 +399,7 @@ Images, video, music, books, games, newsrooms and sports data.
 | [Twipe](https://www.twipemobile.com) | 🇧🇪 Belgium | Publishing | Reader personalisation for digital newspaper editions |
 | [SciSports](https://www.scisports.com) | 🇳🇱 Netherlands | Sports | Football data and scouting, VANAD-owned since 2024 |
 | [Sportlight](https://sportlight.ai) | 🇬🇧 UK | Sports | LiDAR athlete tracking for Premier League stadiums |
+| [KDPanda](https://kdpanda.com) | 🇵🇱 Poland | Publishing | Turns one idea into a print-ready book |
 
 #### Retail and marketing
 
