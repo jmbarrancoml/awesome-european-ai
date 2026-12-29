@@ -786,6 +786,7 @@ Notable open source AI projects from European developers or companies.
 | [Moshi](https://github.com/kyutai-labs/moshi) | 🇫🇷 France | Full-duplex speech-text model from Kyutai |
 | [Lightpanda](https://github.com/lightpanda-io/browser) | 🇫🇷 France | Headless browser for AI agents, written in Zig |
 | [AMALIA](https://huggingface.co/amalia-llm) | 🇵🇹 Portugal | Open LLM for European Portuguese, Apache 2.0 |
+| [Superaligned](https://github.com/superaligned-to/superaligned) | 🇮🇹 Italy | Self-hosted memory shared by AI coding tools over MCP |
 
 ---
 
