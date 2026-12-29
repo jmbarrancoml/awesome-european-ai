@@ -4224,6 +4224,14 @@
       "country_code": "GB",
       "focus": "Spec-driven coding",
       "notes": "Skills registry and agentic code review"
+    },
+    {
+      "name": "OpsMill",
+      "url": "https://opsmill.com",
+      "country": "France",
+      "country_code": "FR",
+      "focus": "Infrastructure data",
+      "notes": "Infrahub: graph-based infrastructure data platform with MCP server"
     }
   ]
 }
