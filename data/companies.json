@@ -3119,6 +3119,15 @@
       "notes": "Speaker identification and deepfake detection, Crescendo-owned since 2025"
     },
     {
+      "name": "Trivore",
+      "url": "https://www.trivore.com",
+      "country": "Finland",
+      "country_code": "FI",
+      "sector": "Security and identity",
+      "focus": "Identity",
+      "notes": "Identity and access management with controls for AI agents"
+    },
+    {
       "name": "Cleafy",
       "url": "https://www.cleafy.com",
       "country": "Italy",
