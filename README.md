@@ -204,6 +204,7 @@ Power grids, batteries, weather, emissions, nature and farming.
 | [Enode](https://enode.com) | 🇳🇴 Norway | Energy APIs | One API for EVs, chargers, inverters and batteries |
 | [Greenly](https://greenly.earth) | 🇫🇷 France | Carbon accounting | EcoPilot assistant for emissions reporting, acquired Normative |
 | [Rainbow Weather](https://rainbow.ai) | 🇵🇱 Poland | Weather | Minute-level nowcasting from radar and satellite |
+| [Greyparrot](https://www.greyparrot.ai) | 🇬🇧 UK | Recycling | Camera analytics measure waste composition on sorting lines |
 
 #### Finance and insurance
 

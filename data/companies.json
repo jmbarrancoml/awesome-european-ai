@@ -3324,6 +3324,15 @@
       "sector": "Retail and marketing",
       "focus": "Hospitality",
       "notes": "Camera and scale log food waste in kitchens"
+    },
+    {
+      "name": "Greyparrot",
+      "url": "https://www.greyparrot.ai",
+      "country": "UK",
+      "country_code": "GB",
+      "sector": "Energy, climate and agriculture",
+      "focus": "Recycling",
+      "notes": "Camera analytics measure waste composition on sorting lines"
     }
   ],
   "infrastructure": [
