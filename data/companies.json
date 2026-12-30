@@ -3333,6 +3333,15 @@
       "sector": "Energy, climate and agriculture",
       "focus": "Recycling",
       "notes": "Camera analytics measure waste composition on sorting lines"
+    },
+    {
+      "name": "OptoScale",
+      "url": "https://optoscale.no",
+      "country": "Norway",
+      "country_code": "NO",
+      "sector": "Energy, climate and agriculture",
+      "focus": "Aquaculture",
+      "notes": "Underwater cameras measure salmon weight, lice and welfare"
     }
   ],
   "infrastructure": [

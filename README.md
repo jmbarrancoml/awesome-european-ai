@@ -205,6 +205,7 @@ Power grids, batteries, weather, emissions, nature and farming.
 | [Greenly](https://greenly.earth) | 🇫🇷 France | Carbon accounting | EcoPilot assistant for emissions reporting, acquired Normative |
 | [Rainbow Weather](https://rainbow.ai) | 🇵🇱 Poland | Weather | Minute-level nowcasting from radar and satellite |
 | [Greyparrot](https://www.greyparrot.ai) | 🇬🇧 UK | Recycling | Camera analytics measure waste composition on sorting lines |
+| [OptoScale](https://optoscale.no) | 🇳🇴 Norway | Aquaculture | Underwater cameras measure salmon weight, lice and welfare |
 
 #### Finance and insurance
 
