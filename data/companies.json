@@ -3429,6 +3429,14 @@
       "notes": "EU-hosted decision API with typed answers and probabilities"
     },
     {
+      "name": "GreenPT",
+      "url": "https://greenpt.com/api",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "focus": "Inference",
+      "notes": "OpenAI-compatible API for open-weight models, EU by default"
+    },
+    {
       "name": "Axelera AI",
       "url": "https://axelera.ai",
       "country": "Netherlands",
