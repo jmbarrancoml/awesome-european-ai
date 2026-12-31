@@ -283,6 +283,7 @@ Diagnosis, clinical work, drug discovery, biology and assistive devices.
 | [CergenX](https://www.cergenx.com) | 🇮🇪 Ireland | Neonatal care | Wave screens newborn brain injury from EEG |
 | [Brainomix](https://www.brainomix.com) | 🇬🇧 UK | Stroke imaging | e-Stroke and e-Lung analysis, Oxford spin-out |
 | [Idoven](https://idoven.ai) | 🇪🇸 Spain | Cardiology | Willem AI-ECG platform, CE-marked Class IIa |
+| [Advantis Medical Imaging](https://advantis.io) | 🇬🇷 Greece | Medical imaging | Automated brain and prostate MRI analysis in browser |
 
 #### Language and speech
 

@@ -3351,6 +3351,15 @@
       "sector": "Customer service and business software",
       "focus": "Conversational AI",
       "notes": "Voice and chat self-service for banks and telecoms"
+    },
+    {
+      "name": "Advantis Medical Imaging",
+      "url": "https://advantis.io",
+      "country": "Greece",
+      "country_code": "GR",
+      "sector": "Health and life sciences",
+      "focus": "Medical imaging",
+      "notes": "Automated brain and prostate MRI analysis in browser"
     }
   ],
   "infrastructure": [
