@@ -3342,6 +3342,15 @@
       "sector": "Energy, climate and agriculture",
       "focus": "Aquaculture",
       "notes": "Underwater cameras measure salmon weight, lice and welfare"
+    },
+    {
+      "name": "Omilia",
+      "url": "https://omilia.com",
+      "country": "Cyprus",
+      "country_code": "CY",
+      "sector": "Customer service and business software",
+      "focus": "Conversational AI",
+      "notes": "Voice and chat self-service for banks and telecoms"
     }
   ],
   "infrastructure": [
