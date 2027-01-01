@@ -332,6 +332,7 @@ Law firms, legal teams, accountants, tax and public administrations.
 | [GovRadar](https://www.govradar.net) | 🇩🇪 Germany | Public procurement | Drafts public tender documents, statewide licence in NRW |
 | [Citymind](https://www.citymind.tech) | 🇨🇿 Czechia | Citizen services | AI agents for municipal websites and helplines |
 | [Repodo](https://www.repodo.com) | 🇩🇰 Denmark | Audit | AI-native audit firm for small businesses |
+| [ContentBeak](https://www.contentbeak.com/) | 🇩🇰 Denmark | Compliance | AI greenwashing and environmental claims auditing for EU Directive 2024/825 |
 
 #### Manufacturing and materials
 
@@ -428,6 +429,7 @@ Shops, online stores, hotels, advertising, sales and customer research.
 | [Depict](https://depict.ai) | 🇸🇪 Sweden | E-commerce | Search and recommendations for fashion retailers |
 | [RTB House](https://www.rtbhouse.com) | 🇵🇱 Poland | Advertising | Deep learning retargeting and retail media |
 | [Ximilar](https://www.ximilar.com) | 🇨🇿 Czechia | Computer vision | Visual search and custom image recognition models |
+| [PIMplify](https://www.pimplify.com/) | 🇩🇰 Denmark | Product data / PIM | AI product data enrichment for ETIM, GS1 GDSN and ecommerce PIM systems |
 
 #### Robotics
 
