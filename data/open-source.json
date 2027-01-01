@@ -362,5 +362,12 @@
     "country": "Spain",
     "country_code": "ES",
     "description": "Basque open models and evaluation suite from HiTZ"
+  },
+  {
+    "name": "Poro",
+    "url": "https://huggingface.co/LumiOpen",
+    "country": "Finland",
+    "country_code": "FI",
+    "description": "Finnish open models by TurkuNLP and AMD Silo AI"
   }
 ]

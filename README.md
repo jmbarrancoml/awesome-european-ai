@@ -795,6 +795,7 @@ Notable open source AI projects from European developers or companies.
 | [Lightpanda](https://github.com/lightpanda-io/browser) | 🇫🇷 France | Headless browser for AI agents, written in Zig |
 | [AMALIA](https://huggingface.co/amalia-llm) | 🇵🇹 Portugal | Open LLM for European Portuguese, Apache 2.0 |
 | [Latxa](https://huggingface.co/HiTZ) | 🇪🇸 Spain | Basque open models and evaluation suite from HiTZ |
+| [Poro](https://huggingface.co/LumiOpen) | 🇫🇮 Finland | Finnish open models by TurkuNLP and AMD Silo AI |
 
 ---
 
