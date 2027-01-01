@@ -3297,6 +3297,24 @@
       "sector": "Health and life sciences",
       "focus": "Cardiology",
       "notes": "Willem AI-ECG platform, CE-marked Class IIa"
+    },
+    {
+      "name": "PIMplify",
+      "url": "https://www.pimplify.com/",
+      "country": "Denmark",
+      "country_code": "DK",
+      "sector": "Retail and marketing",
+      "focus": "Product data / PIM",
+      "notes": "AI product data enrichment for ETIM, GS1 GDSN and ecommerce PIM systems"
+    },
+    {
+      "name": "ContentBeak",
+      "url": "https://www.contentbeak.com/",
+      "country": "Denmark",
+      "country_code": "DK",
+      "sector": "Legal, tax and public sector",
+      "focus": "Compliance",
+      "notes": "AI greenwashing and environmental claims auditing for EU Directive 2024/825"
     }
   ],
   "infrastructure": [
