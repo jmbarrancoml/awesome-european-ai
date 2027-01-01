@@ -636,6 +636,7 @@ Companies building AI-powered developer and productivity tools.
 | [Langfuse](https://langfuse.com) | 🇩🇪 Germany | LLM observability | Open source tracing, owned by ClickHouse |
 | [LatticeFlow AI](https://latticeflow.ai) | 🇨🇭 Switzerland | AI governance | EU AI Act evaluation, creators of COMPL-AI |
 | [Ginta](https://ginta.app) | 🇱🇹 Lithuania | Website builder | AI websites for small businesses, with an MCP server |
+| [Everpop](https://everpop.app) | 🇧🇬 Bulgaria | Video clipping | Flat per-video AI clipping to Shorts/Reels, FCPXML/EDL exports & remote MCP server |
 | [YPipe](https://ypipe.com) | 🇩🇪 Germany | Local AI | Local-first neuro-symbolic AI workflow platform by iunera |
 | [NYMPHAR.AI](https://lead-scorer.com) | 🇫🇷 France | Sales | Lead Scorer connects AI agents to B2B prospecting |
 | [Zedar](https://zedar.host) | 🇪🇪 Estonia | Private AI | AI agents on EU servers or on-premise |
