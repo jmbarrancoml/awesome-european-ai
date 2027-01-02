@@ -820,6 +820,7 @@ The EU AI Act is the world's first comprehensive AI regulation framework.
 | [European AI Office](https://digital-strategy.ec.europa.eu/en/policies/ai-office) | Enforcement body |
 | [AI Act compliance checker](https://artificialintelligenceact.eu/assessment/eu-ai-act-compliance-checker/) | Self-assessment tool |
 | [InEUyet](https://ineuyet.com/) | Tracks which US-launched AI features reach the EU |
+| [Liebreich EU AI Act Risk Classifier](https://liebreichsoftware.com/tools/eu-ai-act-compliance-check/) | Client-side Art. 5, Annex III, GPAI & Art. 50 classifier (zero upload, DE) |
 
 ---
 
