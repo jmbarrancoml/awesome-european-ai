@@ -675,6 +675,7 @@ Companies building AI-powered developer and productivity tools.
 | [Diffblue](https://www.diffblue.com) | 🇬🇧 UK | Test generation | Autonomous Java and Python unit tests, Oxford spin-out |
 | [Tessl](https://tessl.io) | 🇬🇧 UK | Spec-driven coding | Skills registry and agentic code review |
 | [OpsMill](https://opsmill.com) | 🇫🇷 France | Infrastructure data | Infrahub: graph-based infrastructure data platform with MCP server |
+| [Agenta](https://agenta.ai) | 🇩🇪 Germany | LLMOps | Open source prompt management, evaluation and observability |
 
 ---
 

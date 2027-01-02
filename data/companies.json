@@ -4268,6 +4268,14 @@
       "country_code": "FR",
       "focus": "Infrastructure data",
       "notes": "Infrahub: graph-based infrastructure data platform with MCP server"
+    },
+    {
+      "name": "Agenta",
+      "url": "https://agenta.ai",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "LLMOps",
+      "notes": "Open source prompt management, evaluation and observability"
     }
   ]
 }
