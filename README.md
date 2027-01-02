@@ -317,7 +317,7 @@ Law firms, legal teams, accountants, tax and public administrations.
 | Company | Country | Focus | Notes |
 |---------|---------|-------|-------|
 | [Legora](https://legora.com) | 🇸🇪 Sweden | Legal | AI legal assistant, formerly Leya |
-| [Noxtua](https://noxtua.com) | 🇩🇪 Germany | Legal | Sovereign legal AI for German and EU law |
+| [Noxtua](https://noxtua.com) | 🇩🇪 Germany | Legal | Sovereign legal AI for German law, C.H.BECK-majority since 2026 |
 | [SpecterAI](https://specterlaw.ai) | 🇷🇴 Romania | Legal | German legal AI grounded in cited statutes and case law |
 | [Jimini AI](https://www.jimini.ai) | 🇫🇷 France | Legal | AI copilot for law firms |
 | [Luminance](https://www.luminance.com) | 🇬🇧 UK | Legal | Contract analysis and legal diligence |
