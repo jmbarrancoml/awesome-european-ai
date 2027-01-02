@@ -676,6 +676,7 @@ Companies building AI-powered developer and productivity tools.
 | [Tessl](https://tessl.io) | 🇬🇧 UK | Spec-driven coding | Skills registry and agentic code review |
 | [OpsMill](https://opsmill.com) | 🇫🇷 France | Infrastructure data | Infrahub: graph-based infrastructure data platform with MCP server |
 | [Agenta](https://agenta.ai) | 🇩🇪 Germany | LLMOps | Open source prompt management, evaluation and observability |
+| [Rhesis AI](https://rhesis.ai) | 🇩🇪 Germany | Testing | Open source test generation and regression tracking for LLMs |
 
 ---
 

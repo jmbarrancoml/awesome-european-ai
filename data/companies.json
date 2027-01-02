@@ -4276,6 +4276,14 @@
       "country_code": "DE",
       "focus": "LLMOps",
       "notes": "Open source prompt management, evaluation and observability"
+    },
+    {
+      "name": "Rhesis AI",
+      "url": "https://rhesis.ai",
+      "country": "Germany",
+      "country_code": "DE",
+      "focus": "Testing",
+      "notes": "Open source test generation and regression tracking for LLMs"
     }
   ]
 }
